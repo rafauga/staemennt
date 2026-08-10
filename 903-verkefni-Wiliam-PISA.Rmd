@@ -1,0 +1,47 @@
+# Samanburður milli landa í stærðfræði {#samanburdur}
+
+Í þessum kafla er unnið með og út frá kafla Dylan Wiliam, *Learning about mathematics teaching from other countries* sem er að finna í bókinni *Debates in Mathematics Education, second edition* sem var ritstýrt af Ineson og Povey 2020. 
+
+Kaflinn fjallar um alþjóðlegar kannanir í stærðfræði og túlkanir á niðurstöðum þeirra. Sér í lagi er rætt um PISA (Programme for International Assessment) sem er á vegum OECD (Organisation for Economic Cooperation and Development) og TIMSS (Trends in Mathematics and Science Study) sem er á vegum IEA (International Association for the Evaluation of Educational Achievement). Kaflinn er skrifaður út frá sjónarmiði Bretlands, en það er hægt að sjá svipuð þemu í umræðum á Íslandi og mörgum öðrum löndum. 
+
+Markmið kaflans er að fá lesendur til að beita gagnrýnni hugsun um þessar kannanir og sérstaklega þá tilhneigingu fólks (stjórnmálafólks og hagaðila) til að fullyrða út frá þeim hverju ætti að breyta í þeirra landi til samræmis við önnur lönd sem ná hærri meðalárangri í slíkum könnunum. Í kaflanum er minnst á mörg atriði sem nefnd eru sem hugsanlegar skýringabreytur fyrir betri árangri. Til dæmis: 
+
+* Á hvaða aldri hefja nemendur formlegt skyldunám?
+* Að hvaða marki ganga börn í leikskóla á undan formlegu skyldunámi?
+* Er nemendum skipt eftir getu? Milli skóla og/eða innan skóla? Á hvaða aldri?
+* Hvert er menntunarstig kennara? Og í hverju eru þeir menntaðir? 
+* Hver er samfélagsleg staða kennara? Njóta þeir virðingar? Hvernig eru laun þeirra í samanburði við aðra hópa?
+* Fá nemendur alltaf að fara upp um bekk eða er þeim haldið aftur ef þeir ná ekki tilskildum árangri? (e. retention)
+
+
+```{exercise, exr-factors-success, name="Hvað þarf til að bæta árangur?"}
+
+Hvaða fleiri þætti gæti þurft að skoða í samanburði skólakerfa til að finna út hvernig hægt er að ná betri árangri?
+
+```
+<details class="hint">
+
+<summary>Vísbending</summary>
+
+Nokkur fleiri atriði gætu verið um fjölda skóladaga, kennslutíma í stundatöflum, gæði kennsluefnisins, hvort og á hvaða stigum séu samræmd próf, og hvernig námsmati er annars háttað, ...  
+
+</details>
+
+Wiliam bendir á vandkvæði þess að taka fyrir skólakerfi sem mælist hátt á PISA og reyna að finna út hvaða þættir það séu sem valda þessum góða árangri. Sá vandi kristallast í því sem kallast „val eftir útkomunni“ (sjá kafla \@ref(verk-selection-bias)). Hann tekur Finnland sérstaklega vegna þess að Finnland náði mjög góðum árangri á PISA á fyrstu PISA prófunum. 
+
+Samkvæmt kaflanum er fylgni milli gengis landa á PISA og TIMSS en þó eru dæmi um lönd sem lenda á töluvert öðrum stað í annarri könnuninni en hinni. PISA er ætlað að meta „læsi á stærðfræði“ og vera tiltölulega óháð sjálfu kennsluefninu í stærðfræði. Áherslan er þar meiri á það hvort nemendur geti nýtt sér stærðfræði í ýmsu „raunverulegu“ samhengi. TIMSS er hins vegar reynir meira á skólastærðfræði sem slíka. 
+Ísland hefur tekið þátt í PISA frá upphafi (árið 2000) og alltaf síðar, á þriggja ára fresti. Ísland tók þátt í fyrstu lotu TIMSS, árið 1995, en ekki síðar, en það stendur til að taka aftur þátt vorið 2027. Árangur Íslands á TIMSS 1995 þótti mjög slakur og kallað var eftir aðgerðum til úrbóta. 
+
+Wiliam fjallar einnig um tvær mikilvægar spurningar sem eru í örstuttu máli: 
+
+* Mæla prófin eitthvað sem skiptir miklu máli? Eða að hvaða leyti gera þau það? 
+* Eru prófin samanburðarhæf? Margt getur gert að verkum að próf á einu tungumáli í einu samfélagi og skólakerfi reynist ólíkt prófi í „sama efni“ í öðru samhengi. 
+
+Að lokum eru spurningarnar þá:
+
+* hvort það sé yfirhöfuð mögulegt að finna út hvaða þættir það eru nákvæmlega sem skipta mestu máli fyrir árangur í alþjóðlegum könnunum; 
+* hvort það sé hægt að flytja þá þætti milli landa og
+* hvort það sé í raun og veru gott markmið að ná góðum árangri á slíkum könnunum? 
+
+Þetta eru spurningar fyrir lesendur. 
+

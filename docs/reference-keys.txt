@@ -1,4 +1,6 @@
 fig:reitir
+exr:exr-thinar-astaedur
+exr:exr-stae-thinum-huga
 exr:exr-summa-mismunur
 exr:exr-verkefni-namskra-lockhart
 exr:exr-samhverfur-jafna
@@ -8,6 +10,8 @@ fig:fig-almenn-stae-jofnur
 fig:fig-Thales-teikn
 exr:exr-thales-pappir
 exr:exr-thales-geogebra
+exr:exr-selection-morgunmatur
+exr:exr-factors-success
 umtextann
 notkun-tungumal
 skilning
@@ -54,7 +58,6 @@ gagnryni_heimildir
 undrun
 pythagoras
 naudsyn_venjur
-abitrary-necessary
 forsendur-staemenntunar
 thinar-astaedur
 hvernig-stae
@@ -67,3 +70,5 @@ namskra-lockhart
 samhverfur
 kennsluefni-jofnur
 lockhart-thales
+verk-selection-bias
+samanburdur

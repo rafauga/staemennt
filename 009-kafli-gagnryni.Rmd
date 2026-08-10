@@ -23,7 +23,7 @@ Hvorutveggja eru merkingar sem eru vissulega tengdar hugtakinu sem orðið gagnr
 
 ## Gagnrýni á stærðfræðikennslu {#gagnryni_kennslu}
 
-Gagnrýnar nálganir á stærðfræðikennslu leiða til dæmis í ljós að stærðfræðikennsla getur valdið persónulegum skaða, getur viðhaldið ójöfnuði með hlutverki sínu sem útilokandi skólafag og hliðvörður inn á ýmsar námsbrautir og starfsferla, og getur með lúmskum hætti stuðlað að ofurvaldi *tæknilegrar rökvísi* (tæknilegrar orðræðu, e. instrumental reason). Tæknileg rökvísi/orðræða gengur út á að orða alla mannlega starfsemi og tilveru sem verkefnið að finna skilvirkustu og hagkvæmustu leiðirnar að einhverjum markmiðum án þess að hægt sé að ræða um réttmæti markmiðanna sjálfra. Stærðfræði gegnir oft veigamiklu hlutverki vegna þess að skilvirkni og hagkvæmni eru oft reiknuð út með einhverjum hætti, og metin á einhvern mælikværða. Gagnrýni getur þá falist í að afhjúpa forsendur, hagsmuni og valdatengsl sem eru byggð inn í skilgreiningar á breytistærðum, formúlum og mælikvörðum. Stærðfræði getur líka veitt skilaboðum vísindalegt, virðulegt eða fræðilegt yfirbragð, og unnið þannig sem hluti af áróðri. 
+Gagnrýnar nálganir á stærðfræðikennslu leiða til dæmis í ljós að stærðfræðikennsla getur valdið persónulegum skaða, getur viðhaldið ójöfnuði með hlutverki sínu sem útilokandi skólafag og hliðvörður inn á ýmsar námsbrautir og starfsferla, og getur með lúmskum hætti stuðlað að ofurvaldi *tæknilegrar rökvísi* (tæknilegrar orðræðu, e. instrumental reason). Tæknileg rökvísi/orðræða gengur út á að sjá og orða alla mannlega starfsemi og tilveru sem verkefnið að finna skilvirkustu og hagkvæmustu leiðirnar að einhverjum markmiðum án þess að hægt sé að ræða um réttmæti markmiðanna sjálfra. Stærðfræði gegnir oft veigamiklu hlutverki vegna þess að skilvirkni og hagkvæmni eru oft reiknuð út með einhverjum hætti, og metin á einhvern mælikværða. Gagnrýni getur þá falist í að afhjúpa forsendur, hagsmuni og valdatengsl sem eru byggð inn í skilgreiningar á breytistærðum, formúlum og mælikvörðum. Stærðfræði getur líka veitt skilaboðum vísindalegt, virðulegt eða fræðilegt yfirbragð, og unnið þannig sem hluti af áróðri. 
 
 ## Gagnrýni á stærðfræði {#gagnryni_a_stae}
 
@@ -53,7 +53,7 @@ Hér gæti spurning fyrir nemendur verið: er fullyrðing Björns Inga rétt? Og
 
 Annað dæmi úr loftslagsumræðu þar sem stærðfræðileg þekking getur skipt máli er eftirfarandi fullyrðing Hannesar Hólmsteins Gissurarsonar:
 
-![Tilvitnun](images/hhg1.png)
+![Lesbók Morgunblaðsins 6. október, 2007](images/hhg1.png)
 
 Það mætti þá varpa upp þessari fullyrðingu fyrir eða eftir að nemendur hafa fengist við verkefni sem leiðir í ljós hvernig hugtakið „meðalhiti jarðar“ hefur einmitt mjög skýra merkingu, sem vissulega er stærðfræðileg smíð. Í einfaldaðri lýsingu, fyrir áhugasöm, er það gert svona: 
 
@@ -84,4 +84,5 @@ Guðni Elísson. (2008). Efahyggja og afneitun. *Ritið, 8*(2), 77–114.
 
 Renert, M. (2011). Mathematics For Life: Sustainable Mathematics Education. *For the Learning of Mathematics, 31*(1), 20–26.
 
+Má minnast á Ernest, The dark side
 

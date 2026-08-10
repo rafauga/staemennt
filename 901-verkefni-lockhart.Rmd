@@ -2,7 +2,7 @@
 
 Í þessum kafla er unnið með og út frá grein Paul Lockhart, [A Mathematician’s Lament](https://archive.org/details/AMathematiciansLament). Lockhart er stærðfræðingur og var (eða er) stærðfræðikennari í bandarískum „high school“ (nemendur á aldrinum 14-18 ára). Hann hefur gefið út nokkrar bækur eftir að textinn hans sem hér er rædd kom fyrst út. Textinn var skrifaður 2002 og gekk manna á milli þangað til að hann birtist opinberlega á netinu 2008. 
 
-Textinn Lockhart er ekki fræðigrein og er ekki byggður upp sem slík. Hún hefst til dæmis ekki á samantekt á þekktum niðurstöðum eða kenningum og segir ekki frá skipulagðri rannsókn. En hún er líklega aðallega skrifuð fyrir stærðfræðinga og þess vegna er víða vísað í sígildar stærðfræðilegar niðurstöður og röksemdafærslur og í sögu stærðfræði og vísinda. Það þarf töluverða stærðfræðiþekkingu til að skilja sum af þessum stærðfræðihugtökum. Dæmi um það eru hugtök eins og *óræð tala* (e. irrational number), *samhverfa* (e. symmetry), *lengdarmál ferla* (e. measuring curves), *tæmingaraðferð* (e. method of exhaustion), *torræðni* $\pi$ (e. the transcendence of $\pi$.) Gott er fyrir lesandann að vera tilbúinn að fletta upp hugtökum á stöku stað og líka að nöfnum eins og Euclid (Evklíð með íslenskri ritun), Eudoxus, Archimedes (Arkímedes), Hardy, Pythagoras (Pýþagóras) til að sjá fyrir hvað þau nöfn standa. Sama á við um staðar, tíma- og atburðavísanir eins og í *Mesopotamian tablet problems* eða *the Renaissance algebraists*. Lestur greinarinnar er því upplagt tækifæri til þess að kynna sér örlítið um sögu stærðfræði og stærðfræðimenntunar en það er þó líklega hægt að takast á við megininntakið án mikillar fræðivinnu. 
+Texti Lockhart er ekki fræðigrein og er ekki byggður upp sem slík. Hún hefst til dæmis ekki á samantekt á þekktum niðurstöðum eða kenningum og segir ekki frá skipulagðri rannsókn. En hún er líklega aðallega skrifuð fyrir stærðfræðinga og þess vegna er víða vísað í sígildar stærðfræðilegar niðurstöður og röksemdafærslur og í sögu stærðfræði og vísinda. Það þarf töluverða stærðfræðiþekkingu til að skilja sum af þessum stærðfræðihugtökum. Dæmi um það eru hugtök eins og *óræð tala* (e. irrational number), *samhverfa* (e. symmetry), *lengdarmál ferla* (e. measuring curves), *tæmingaraðferð* (e. method of exhaustion), *torræðni* $\pi$ (e. the transcendence of $\pi$.) Gott er fyrir lesandann að vera tilbúinn að fletta upp hugtökum á stöku stað og líka að nöfnum eins og Euclid (Evklíð með íslenskri ritun), Eudoxus, Archimedes (Arkímedes), Hardy, Pythagoras (Pýþagóras) til að sjá fyrir hvað þau nöfn standa. Sama á við um staðar, tíma- og atburðavísanir eins og í *Mesopotamian tablet problems* eða *the Renaissance algebraists*. Lestur greinarinnar er því upplagt tækifæri til þess að kynna sér örlítið um sögu stærðfræði og stærðfræðimenntunar en það er þó líklega hægt að takast á við megininntakið án mikillar fræðivinnu. 
 
 ## Algebra og daglegt líf {#algebra-daglegt-lif}
 
@@ -29,7 +29,7 @@ Gerið strik sem táknar summu, til dæmis $A+B$. Merkið svo inn stað fyrir $A
 
 ```{exercise, exr-verkefni-namskra-lockhart, name="Námskrá og Lockhart"}
 
-Skoðið textann um stærðfræði í [Aðalnámskrá grunnskóla](https://www.adalnamskra.is/grunnskoli/kafli-25-staerdfraedi-2024). Finnið fullyrðingu í námskránnni um stærðfræði sem Lockhart væri sammála og fullyrðingu sem Lockhart væri ósammála.
+Skoðið textann um stærðfræði í [Aðalnámskrá grunnskóla](https://www.adalnamskra.is/grunnskoli/kafli-25-staerdfraedi-2024). Finnið fullyrðingu í námskránni um stærðfræði sem Lockhart væri sammála og fullyrðingu sem Lockhart væri ósammála.
 ```
 
 ## Samhverfur og breytileiki {#samhverfur}
@@ -92,7 +92,7 @@ Hana má kynna á mismunandi vegu og hér verða gefnar nokkrar hugmyndir.
 Teiknið eða sjáið fyrir ykkur hálfhring. Hálfhring er hægt að búa til með því að gera fyrst hring og draga svo miðstreng, sem er strik gegnum miðju hringsins með báða endapunkta á hringferlinum. Teiknið svo eða sjáið fyrir ykkur punkt á boganum og strik frá þessum punkti að sínum hvorum endapunktum miðstrengsins. Hve stórt er hornið sem myndast milli þessara tveggja strika?
 ```
 
-Á kviku myndinni hér fyrir neðan er hálfhringur (brotin ferill) og miðþverill hans milli tveggja punkta. Á myndinni er einnig frjáls punktur, $C$, og mælitala hornsins sem myndast milli strikanna frá endapunktum miðstrengsins og $C$. Hægt er að hreyfa punktinn $C$ á skjánum.
+Á kviku myndinni hér fyrir neðan er hálfhringur (brotin ferill) og miðþverill hans milli tveggja punkta. Á myndinni er einnig frjáls punktur, C, og mælitala hornsins sem myndast milli strikanna frá endapunktum miðstrengsins og C. Hægt er að hreyfa punktinn C á skjánum.
 
 <div style="margin-bottom: 1.5em;">
 <iframe scrolling="no" title="Regla Þalesar I" src="https://www.geogebra.org/material/iframe/id/a3r5dxzd/width/600/height/417/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/false/ctl/false" width="600px" height="417px" style="border:2px;">

@@ -1,0 +1,47 @@
+# Um nauðynleg sannindi og tilfallandi sannindi {#naudsyn_venjur}
+
+Þessi kafli er byggður á hugmyndum Dave Hewitt [@hewitt1999] um tvískiptingu: annars vegar það sem er óhjákvæmilegt, eða (samkvæmt málvenju um rökfræði) nauðsynlegt (e. necessary), og hins vegar það sem er tilfallandi (e. arbitrary).
+
+Hugsum okkur eftirfarandi samtal:
+
+> Nemandi: Hvað hefur ferningur margar hliðar?
+> Kennari: Fjórar.
+> Nemandi: Af hverju?
+
+Eina ástæðan fyrir því að ferningur hefur fjórar hliðar er sú að einhvern tíma var tekin ákvörðun um að kalla tiltekið form með ákveðna eiginleika (þar með talið að hafa fjórar hliðar) „ferninga“.
+Það er ekkert við formið sem segir að það verði að kallast ferningur.
+Þetta sama form hefur líka önnur nöfn á öðrum tungumálum.
+Annað dæmi, ekki úr stærðfræði gæti litið svona út:
+
+> Nemandi: Hvar er París höfuðborg?
+> Kennari: Í Frakklandi.
+> Nemandi: Af hverju?
+
+Hér er freistandi að svara: „af því þannig er það bara“.
+Það vill svo til að París er heitið sem við notum um höfuðborgina í Frakklandi.
+En það gæti verið öðruvísi.
+Það má alveg ímynda sér heim þar sem höfuðborgin í Frakklandi héti eitthvað annað og það má ímynda sér heim þar sem höfuðborgin í Noregi héti París.
+Það er ekki hægt að horfa yfir París eða skoða myndir þaðan og draga þá ályktun að hún hljóti að heita París (nema að einhverjar myndirnar séu með borgarnafnið einhvers staðar).
+Staðreyndir sem byggja á samkomulagsatriðum og ákvörðunum fólks getum við kallað *tilfallandi* (e. arbitrary), eða *tilfallandi sannindi*.
+Í stærðfræði á þetta einkum við um skilgreiningar og rithátt.
+
+Berið ofangreinda sögu saman við spurningu eins og
+
+> Nemandi: Ef ég legg saman tvær oddatölur kemur þá út slétt tala eða oddatala?
+> Kennari: Slétt tala.
+> Nemandi: Af hverju?
+
+Hér er ekki um að ræða *tilfallandi sannindi*.
+Ef við notum hugtökin slétta tölu og oddatölu eins og venja er (það hvað sléttar tölur og oddatölur eru, eru vissulega tilfallandi sannindi), þá eru það óhjákvæmlega þannig að summa tveggja oddatalna er slétt tala.
+Við getum kallað það *nauðsynleg sannindi* (e. necessary).
+Það er hægt að rannsaka tölur og komast að því að svona verður það að vera.
+
+Í kennslu verður kennarinn að láta nemendur vita um þá hluti sem eru tilfallandi.
+Hann verður einfaldlega að segja þeim frá því hvað fyrirbæri heita og hvernig þau eru skrifuð og skráð.
+Það er samt ekki víst að það sé best að hefja kennslu á því: oft er hægt að byrja á fyrirbærunum sjálfum og láta nemendur átta sig á þeim, áður en þau eru skilgreind.
+Það sem er tilfallandi þarf að festa í minni -- það er ekki hægt að finna hlutina út.
+Ef það er hægt að finna þá út eru þeir nauðsynlegir.
+
+Nemendur geta (stundum) sjálfir áttað sig á nauðsynlegum sannindum, því sem er óhjákvæmilegt.
+Þá þarf ekki endilega að festa í minni vegna þess að það er hægt að komast að þeim með því að beita rökum.
+Það þarf ekki að leggja á minnið að summa tveggja oddatalna sé slétt tala vegna þess að við umhugsun getum við dregið þá ályktun sjálf, hvort sem við munum regluna eða ekki.

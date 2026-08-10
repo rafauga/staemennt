@@ -1,0 +1,24 @@
+# Valbjögun: val eftir útkomunni {#verk-selection-bias}
+
+Ein leið sem er okkur töm þegar við viljum finna „hvað virkar“ eða hvað stuðli að góðum árangri (á hvaða sviði sem er), er að finna tilvik eða einstaklinga sem hafa náð góðum árangri og skoða hvað þeir gera eða hvaða einkennir þá.
+
+```{exercise, exr-selection-morgunmatur, name="Morgunmatur meistarans"}
+
+Við viljum komast að því hvort morgunmatur hjálpi nemendum að fá háar einkunnir. Við veljum því 100 nemendur sem fengu 9 eða 10 á lokaprófi og spyrjum þá hvort þeir hafi borðað morgunmat á prófdeginum. Svörin voru að 80 borðuðu morgunmat en 20 borðuðu ekki morgunmat. Við sjáum að 80% afreksnemenda borðuðu morgunmat. Og við ályktum því að morgunmatur auki líkurnar á að fá háa einkunn. 
+
+a. Er þetta réttmæt ályktun?
+a. Búið til tölur um þá nemendur sem fengu *ekki* 9 eða 10 á lokaprófi þannig að það sé nákvæmlega jafn líklegt að fá 9 eða 10 hvort sem nemandi borðar morgunmat eða ekki. 
+
+```
+<details class="hint">
+
+<summary>Vísbending</summary>
+
+Til dæmis: segjum að fjöldi nemenda í skólanum sé 1000. Af þeim 900 sem fengu *ekki* 9 eða 10 borðuðu 720 morgunmat en 180 borðuðu ekki morgunmat.  
+
+</details>
+
+Sögur af velgengni og skýringar sem byggja á rökum sem þessum eru algengar og er ein tegund af því sem hefur verið nefnt *valbjögun* á íslensku en *selection bias* á ensku. Nánar tiltekið er um að ræða það að velja háðu breytuna eftir útkomunni eða *selection on the dependent variable* á ensku. Oft velur stjórnmálafólk eða hagsmunaaðilar tilteknar skýringabreytur sem væru hliðstæðar við morgunmats-breytuna í verkefninu. 
+
+Það getur verið gott og mikilvægt að skoða tilvik eftir útkomunni en ef markmiðið er að finna líklegar orsakir fyrir einhverju eða hvað greinir á milli tilvika þar sem útkoman er ólík þarf líka að bera saman við tilvik með ólíkri útkomu. Til dæmis: Ef við viljum komast að því hvað eykur líkurnar á brotthvarfi úr skóla, nægir ekki að skrá einungis einindi þeirra sem hættu í skóla -- við þurfum líka að skoða þau sem ekki hættu í skóla.
+
