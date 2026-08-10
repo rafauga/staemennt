@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999994 (TeX Live 2022) (preloaded format=xelatex 2022.5.4)  10 AUG 2026 15:33
+This is XeTeX, Version 3.141592653-2.6-0.999994 (TeX Live 2022) (preloaded format=xelatex 2022.5.4)  10 AUG 2026 16:46
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1202,9 +1202,9 @@ Kafli 14.
 Kafli 15.
 [61
 
-] [62] [63
+] [62] [63] [64
 
-] [64] (./staemennt.aux)
+] [65] [66] (./staemennt.aux)
 Package logreq Info: Writing requests to 'staemennt.run.xml'.
 \openout1 = `staemennt.run.xml'.
 
@@ -1218,4 +1218,4 @@ Here is how much of TeX's memory you used:
  1348 hyphenation exceptions out of 8191
  86i,7n,121p,1594b,5027s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on staemennt.pdf (64 pages).
+Output written on staemennt.pdf (66 pages).
