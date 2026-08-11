@@ -29,7 +29,7 @@ Nokkur fleiri atriði gætu verið um fjölda skóladaga, kennslutíma í stunda
 
 Wiliam bendir á vandkvæði þess að taka fyrir skólakerfi sem mælist hátt á PISA og reyna að finna út hvaða þættir það séu sem valda þessum góða árangri. Sá vandi kristallast í því sem kallast „val eftir útkomunni“ (sjá kafla \@ref(verk-selection-bias)). Hann tekur Finnland sérstaklega vegna þess að Finnland náði mjög góðum árangri á PISA á fyrstu PISA prófunum. 
 
-Samkvæmt kaflanum er fylgni milli gengis landa á PISA og TIMSS en þó eru dæmi um lönd sem lenda á töluvert öðrum stað í annarri könnuninni en hinni. PISA er ætlað að meta „læsi á stærðfræði“ og vera tiltölulega óháð sjálfu kennsluefninu í stærðfræði. Áherslan er þar meiri á það hvort nemendur geti nýtt sér stærðfræði í ýmsu „raunverulegu“ samhengi. TIMSS er hins vegar reynir meira á skólastærðfræði sem slíka. 
+Samkvæmt kaflanum er fylgni milli gengis landa á PISA og TIMSS en þó eru dæmi um lönd sem lenda á töluvert öðrum stað í annarri könnuninni en hinni. PISA er ætlað að meta „læsi á stærðfræði“ og vera tiltölulega óháð sjálfu kennsluefninu í stærðfræði. Áherslan er þar meiri á það hvort nemendur geti nýtt sér stærðfræði í ýmsu „raunverulegu“ samhengi. TIMSS hins vegar reynir meira á skólastærðfræði sem slíka. 
 Ísland hefur tekið þátt í PISA frá upphafi (árið 2000) og alltaf síðar, á þriggja ára fresti. Ísland tók þátt í fyrstu lotu TIMSS, árið 1995, en ekki síðar, en það stendur til að taka aftur þátt vorið 2027. Árangur Íslands á TIMSS 1995 þótti mjög slakur og kallað var eftir aðgerðum til úrbóta. 
 
 Wiliam fjallar einnig um tvær mikilvægar spurningar sem eru í örstuttu máli: 

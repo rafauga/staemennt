@@ -12,6 +12,7 @@ exr:exr-thales-pappir
 exr:exr-thales-geogebra
 exr:exr-selection-morgunmatur
 exr:exr-factors-success
+exr:exr-factors-harm
 umtextann
 notkun-tungumal
 skilning
@@ -72,3 +73,4 @@ kennsluefni-jofnur
 lockhart-thales
 verk-selection-bias
 samanburdur
+dark-side

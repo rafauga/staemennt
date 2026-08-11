@@ -1,0 +1,24 @@
+# Skuggahliðar stærðfræðinnar {#dark-side}
+
+Í þessum nótum er annars staðar kafli um gagnrýna hugsun í stærðfræðimenntun (sjá kafla \@ref(gagnryni)). Hér er fjallað um skylt efni, skuggahliðar stærðfræðinnar, út frá kafla Paul Ernest, *The Dark Side of Mathematics: Damaging Effects of the Overvaluation of Mathematics* sem er að finna í bókinni *Debates in Mathematics Education, second edition* sem var ritstýrt af Ineson og Povey 2020. Umtalsverð samvirkni er milli þessara kafla og er lesanda bent á að skoða líka kafla \@ref(gagnryni).
+
+Paul Ernest, höfundur kaflans hefur skrifað margar fræðilegar greinar og bækur um heimspeki stærðfræðimenntunar. Hann er stofnandi tímaritsins *Philosophy of Mathematics Education*. Á seinni árum hefur hann skrifað töluvert um siðferði og siðfræði í tengslum við stærðfræðimenntun. Í kaflanum rökstyður Ernest að stærðfræði sé of mikils metin í samfélaginu og að það leiði til neikvæðra afleiðinga: 
+
+* Stærðfræðinám getur valdið nemendum persónulegum skaða
+* Stærðfræði virkar eins og sía og útilokar þar með fólk frá jöfnum tækifærum
+* Stærðfræði getur leitt fólk út í hugsunarhátt sem er skaðlegur þegar honum er beitt á fólk og samfélagsleg málefni. 
+
+```{exercise, exr-factors-harm, name="Hvernig getur stærðfræði verið skaðleg?"}
+
+Hluti af virkum lestri er að ígrunda sjálf efni textans um leið og lesið er, og reyna að sjá fyrir hvað höfundurinn gæti ætlað að segja. Hvernig getið þið séð fyrir ykkur að ofmat á stærðfræði leiði til þessara neikvæðu afleiðinga? Hvernig og hvar birtist þetta ofmat? Er stærðfræði jákvætt afl í þínu lífi eða hefur hún líka haft neikvæðar hliðar?
+
+```
+
+Eitt af því sem einkennir nútíma stefnumótun, stjórnsýslu og viðskipti, er hugmyndin um nytsemi, skilvirkni eða hagkvæmni (e. utility). Stærðfræði er þá notuð þannig að raunveruleikinn er smættaður niður í tölur sem tákna kostnað og ábata og svo er hlutfallið þar á milli reiknað út. Þess vegna eru allar skrifstofur fyrirtækja og stofnanna fullar af tölvum sem keyra töflureikna (eins og Excel) þar sem svona reikningur fer fram. Þannig leikur stærðfræði stórt hlutverk. En eins og Ernest bendir á þá þýðir þetta ekki endilega að það þurfi margt fólk til að útbúa og vinna með Excelskjölin. Það sem hins vegar er varað við í kaflanum er að þessi hugsunarháttur getur leitt til þess að við horfum framhjá mörgum mikilvægum hlutum tilverunnar sem henta ekki til útreikninga. Tilvera okkar felur í sér tilfinningar, tengsl, upplifanir og gildi (siðferði) sem ekki er hægt að mæla eða reikna út. Skynsemi sem leggur alla áherslu á nytsemi hefur verið nefnd *tæknileg rökvísi* (eða tæknileg orðræða, e. instrumental reason), og um hana er fjallað meira í undirkaflanum um gagnrýna hugsun í stærðfræðimenntun, sjá kafla \@ref(gagnryni_kennslu).
+
+Í lok kaflans setur Ernest fram eftirfarandi spurningar til lesandans: 
+
+* Eru ýkjur að halda því fram að stærðfræðin eigi sér skuggahliðar?
+* Ertu sammála því að þrenns konar falin áhrif stærðfræðinnar á samfélagið séu hugsanlega skaðleg?
+* Telur þú að stærðfræði sé oft beitt án þess að hugsað sé um siðferðislegar afleiðingar hennar? 
+* Hvað gætum við gert til að bæta úr þessu?

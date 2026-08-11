@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999994 (TeX Live 2022) (preloaded format=xelatex 2022.5.4)  10 AUG 2026 16:46
+This is XeTeX, Version 3.141592653-2.6-0.999994 (TeX Live 2022) (preloaded format=xelatex 2022.5.4)  11 AUG 2026 10:53
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1204,18 +1204,22 @@ Kafli 15.
 
 ] [62] [63] [64
 
-] [65] [66] (./staemennt.aux)
+]
+Kafli 16.
+[65] [66] [67
+
+] [68] (./staemennt.aux)
 Package logreq Info: Writing requests to 'staemennt.run.xml'.
 \openout1 = `staemennt.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 26799 strings out of 476179
- 508325 string characters out of 5809545
- 1401267 words of memory out of 5000000
- 47199 multiletter control sequences out of 15000+600000
+ 26802 strings out of 476179
+ 508364 string characters out of 5809545
+ 1401390 words of memory out of 5000000
+ 47202 multiletter control sequences out of 15000+600000
  475718 words of font info for 82 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  86i,7n,121p,1594b,5027s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on staemennt.pdf (66 pages).
+Output written on staemennt.pdf (68 pages).
