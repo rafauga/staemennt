@@ -1,0 +1,27 @@
+# Starfskenning stærðfræðikennarans {#starfskenning-staekennara}
+
+Orðið *starfskenning* er stundum haft um hugmyndirnar sem liggja að baki athöfnum í starfi hjá hverjum og einum. Hver kennari gengur út frá einhvers konar kenningu um nám og kennslu sem hefur áhrif á það hvað hann gerir sínu starfi en þessi „kenning“ er auðvitað í stöðugri þróun alla starfsævina. Starfskenningin felur líka í sér þau hugtök sem við notum til að hugsa og tjá sig með og á hvaða eða hvers konar orsakaskýringar við trúum. Við getum líka notað hugtök eins og *kennarasjálf* eða *kennslusýn* til að tala um þetta: forsendurnar fyrir því hvað við gerum sem kennarar. 
+
+* Almennt gildismat, tilgangur náms, viðhorf til lífs og samfélags. Fyrir hvað stend ég?
+* Forsendur um nám og kennslu. Hvernig lærir fólk? Hvernig er hægt að styðja fólk til að læra? Á hverju byggi ég hugmyndir mínar um nám og kennslu?
+* Viðhorf til stærðfræði Hvað er stærðfræði? Hver er kjarni greinarinnar? Hvað er dásamlegast? Hverju ættu nemendur að kynnast og af hverju?
+
+Nátengt starfskenningu er svo það sem kallað er *kennslufræðileg fagþekking* eða *kennslufræðileg inntaksþekking* sem er um það hvernig nemendur þróa skilning sinn á tilteknum atriðum og hliðum stærðfræði. 
+
+```{exercise, exr-starfskenning, name="Kennarar með ólíkar starfskenningar"}
+
+Eftirfarandi eru örstuttar lýsingar þriggja kennara á því hvernig þeir kenna. Hvaða forsendur eru að baki um nám og kennslu hjá hverjum þeirra? Með hverjum samsamar þú þig best? 
+
+a. Ég byrja á að útskýra hugtök og fyrirbæri vel og sýni svo hvernig á að leysa verkefnin. Þannig læra nemendur auðveldast og ruglast síður.
+b. Ég fæ nemendur fyrst til að orða sínar eigin hugmyndir um fyrirbærin og reyna sig við verkefni áður en ég leiði þau áfram með fleiri spurningum eða segi þeim frá fræðilegum hugtökum og aðferðum sem gagnast til að leysa verkefnin.
+c. Ég byrja á að reyna að vekja með nemendum undrun og knýjandi löngun til þess að skilja og ná valdi á hugtökum og aðferðum. 
+```
+
+<details class="hint">
+
+<summary>Vísbending</summary>
+
+Hér er auðvitað margt hægt að segja. Sumir telja að nám snúist um að leggja hluti rétt á minnið og að það sé ekki gott fyrir nám að nemendur geri mistök, aðrir telja að mistök séu námstækifæri. Sumir telja að skipti miklu máli að nemendur fái áhuga á námsefninu sjálfu en aðrir telja að það skipti litlu máli. Greiningin hér heldur áfram og er í raun undirstaða að heilu fræðigreinunum. 
+
+</details>
+

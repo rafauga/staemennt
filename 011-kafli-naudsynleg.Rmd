@@ -1,11 +1,11 @@
 # Um nauðynleg sannindi og tilfallandi sannindi {#naudsyn_venjur}
 
-Þessi kafli er byggður á hugmyndum Dave Hewitt [@hewitt1999] um tvískiptingu: annars vegar það sem er óhjákvæmilegt, eða (samkvæmt málvenju um rökfræði) nauðsynlegt (e. necessary), og hins vegar það sem er tilfallandi (e. arbitrary).
+Þessi kafli er byggður á hugmyndum Dave Hewitt [@hewitt1999] um eftirfarandi tvískiptingu: annars vegar það sem er óhjákvæmilegt, það er að segja rökfræðilega nauðsynlegt (e. necessary), og hins vegar það sem er tilfallandi (e. arbitrary).
 
 Hugsum okkur eftirfarandi samtal:
 
-> Nemandi: Hvað hefur ferningur margar hliðar?
-> Kennari: Fjórar.
+> Nemandi: Hvað hefur ferningur margar hliðar? \
+> Kennari: Fjórar. \
 > Nemandi: Af hverju?
 
 Eina ástæðan fyrir því að ferningur hefur fjórar hliðar er sú að einhvern tíma var tekin ákvörðun um að kalla tiltekið form með ákveðna eiginleika (þar með talið að hafa fjórar hliðar) „ferninga“.
@@ -13,8 +13,8 @@ Eina ástæðan fyrir því að ferningur hefur fjórar hliðar er sú að einhv
 Þetta sama form hefur líka önnur nöfn á öðrum tungumálum.
 Annað dæmi, ekki úr stærðfræði gæti litið svona út:
 
-> Nemandi: Hvar er París höfuðborg?
-> Kennari: Í Frakklandi.
+> Nemandi: Hvar er París höfuðborg? \
+> Kennari: Í Frakklandi. \
 > Nemandi: Af hverju?
 
 Hér er freistandi að svara: „af því þannig er það bara“.
@@ -27,11 +27,11 @@ Staðreyndir sem byggja á samkomulagsatriðum og ákvörðunum fólks getum vi�
 
 Berið ofangreinda sögu saman við spurningu eins og
 
-> Nemandi: Ef ég legg saman tvær oddatölur kemur þá út slétt tala eða oddatala?
-> Kennari: Slétt tala.
-> Nemandi: Af hverju?
+> Nemandi: Ef ég legg saman tvær oddatölur kemur þá út slétt tala eða oddatala? \
+> Kennari: Slétt tala. \
+> Nemandi: Af hverju? \
 
-Hér er ekki um að ræða *tilfallandi sannindi*.
+Hér er **ekki** um að ræða *tilfallandi sannindi*.
 Ef við notum hugtökin slétta tölu og oddatölu eins og venja er (það hvað sléttar tölur og oddatölur eru, eru vissulega tilfallandi sannindi), þá eru það óhjákvæmlega þannig að summa tveggja oddatalna er slétt tala.
 Við getum kallað það *nauðsynleg sannindi* (e. necessary).
 Það er hægt að rannsaka tölur og komast að því að svona verður það að vera.

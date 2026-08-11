@@ -1,6 +1,7 @@
 fig:reitir
 exr:exr-thinar-astaedur
 exr:exr-stae-thinum-huga
+exr:exr-starfskenning
 exr:exr-summa-mismunur
 exr:exr-verkefni-namskra-lockhart
 exr:exr-samhverfur-jafna
@@ -60,11 +61,13 @@ undrun
 pythagoras
 naudsyn_venjur
 forsendur-staemenntunar
+af-hverju-stae
 thinar-astaedur
 hvernig-stae
 hvad-stae
 stae-thinum-huga
 staemennt-statements
+starfskenning-staekennara
 sorgarsongur
 algebra-daglegt-lif
 namskra-lockhart

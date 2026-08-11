@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999994 (TeX Live 2022) (preloaded format=xelatex 2022.5.4)  11 AUG 2026 11:08
+This is XeTeX, Version 3.141592653-2.6-0.999994 (TeX Live 2022) (preloaded format=xelatex 2022.5.4)  11 AUG 2026 15:10
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1176,50 +1176,59 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 Kafli 11.
 [47
 
-] [48]
+]
+Underfull \hbox (badness 10000) in paragraph at lines 977--980
+
+ []
+
+[48]
 Kafli 12.
 [49
 
 ] [50] [51] [52]
 Kafli 13.
+[53
+
+] [54]
+Kafli 14.
 
 Underfull \vbox (badness 2435) has occurred while \output is active []
 
-[53
+[55
 
-] [54] [55]
+] [56] [57]
 File: images/Stika_jafna.pdf Graphic file (type pdf)
 <use images/Stika_jafna.pdf>
 File: images/Almenn_stae_jofnur.pdf Graphic file (type pdf)
 <use images/Almenn_stae_jofnur.pdf>
 File: images/Thales-teikn.png Graphic file (type bmp)
 <images/Thales-teikn.png>
-[56] [57] [58]
-Kafli 14.
-[59
-
-] [60]
+[58] [59] [60]
 Kafli 15.
 [61
 
-] [62] [63] [64
+] [62]
+Kafli 16.
+[63
+
+] [64] [65] [66
 
 ]
-Kafli 16.
-[65] [66] [67
+Kafli 17.
+[67] [68] [69
 
-] [68] (./staemennt.aux)
+] [70] (./staemennt.aux)
 Package logreq Info: Writing requests to 'staemennt.run.xml'.
 \openout1 = `staemennt.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 26802 strings out of 476179
- 508364 string characters out of 5809545
- 1401390 words of memory out of 5000000
- 47202 multiletter control sequences out of 15000+600000
+ 26807 strings out of 476179
+ 508442 string characters out of 5809545
+ 1401584 words of memory out of 5000000
+ 47207 multiletter control sequences out of 15000+600000
  475718 words of font info for 82 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  86i,7n,121p,1594b,5027s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on staemennt.pdf (68 pages).
+Output written on staemennt.pdf (70 pages).
