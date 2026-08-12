@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999994 (TeX Live 2022) (preloaded format=xelatex 2022.5.4)  11 AUG 2026 15:10
+This is XeTeX, Version 3.141592653-2.6-0.999994 (TeX Live 2022) (preloaded format=xelatex 2022.5.4)  12 AUG 2026 14:24
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1215,20 +1215,42 @@ Kafli 16.
 
 ]
 Kafli 17.
-[67] [68] [69
+[67] [68]
+Kafli 18.
+[69
 
-] [70] (./staemennt.aux)
+]
+Overfull \hbox (6.67673pt too wide) has occurred while \output is active
+\TU/lmr/m/n/10 70 []\TU/lmr/m/sl/10 KAFLI 18.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
+RÆÐIVERKEFNA[]
+ []
+
+[70] [71]
+Overfull \hbox (6.67673pt too wide) has occurred while \output is active
+\TU/lmr/m/n/10 72 []\TU/lmr/m/sl/10 KAFLI 18.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
+RÆÐIVERKEFNA[]
+ []
+
+[72] [73]
+Overfull \hbox (6.67673pt too wide) has occurred while \output is active
+\TU/lmr/m/n/10 74 []\TU/lmr/m/sl/10 KAFLI 18.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
+RÆÐIVERKEFNA[]
+ []
+
+[74
+
+] [75] [76] (./staemennt.aux)
 Package logreq Info: Writing requests to 'staemennt.run.xml'.
 \openout1 = `staemennt.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 26807 strings out of 476179
- 508442 string characters out of 5809545
- 1401584 words of memory out of 5000000
- 47207 multiletter control sequences out of 15000+600000
+ 26839 strings out of 476179
+ 509575 string characters out of 5809545
+ 1402279 words of memory out of 5000000
+ 47239 multiletter control sequences out of 15000+600000
  475718 words of font info for 82 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 86i,7n,121p,1594b,5027s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 86i,7n,121p,1594b,5051s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on staemennt.pdf (70 pages).
+Output written on staemennt.pdf (76 pages).

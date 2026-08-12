@@ -14,6 +14,12 @@ exr:exr-thales-geogebra
 exr:exr-selection-morgunmatur
 exr:exr-factors-success
 exr:exr-factors-harm
+exr:exr-verkefni-tilgangur
+exr:exr-verkefnagerd-eigin
+exr:exr-skali3b-21
+exr:exr-stae-adgerdir
+exr:exr-annarsstigsinntak
+exr:exr-skali3b-annarsstigsinntak
 umtextann
 notkun-tungumal
 skilning
@@ -77,3 +83,4 @@ lockhart-thales
 verk-selection-bias
 samanburdur
 dark-side
+task-design-1
