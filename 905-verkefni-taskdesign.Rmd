@@ -11,7 +11,7 @@ Hver er tilgangurinn með því að nemendur leysi stærðfræðiverkefni? Af hv
 
 <details class="hint">
 
-<summary>Punktar</summary>
+<summary>Athugasemdir</summary>
 
 Tilgangur stærðfræðiverkefna (eftir allra fyrstu bekki grunnskóla) er almennt alls ekki sá að nemendur læri að leysa tilteknar gerðir af verkefnum sem þeir muni svo þurfa að leysa síðar í lífinu utan skólans.
 
@@ -30,9 +30,9 @@ Hvernig flokkar þú stærðfræðiverkefni, til dæmis ef þú veltir fyrir þ�
 
 <details class="hint">
 
-<summary>Punktar</summary>
+<summary>Athugasemdir</summary>
 
-Ein flokkun sem kennarar beita sennilega oft (þó þeir hugsi það ekki sem formlega flokkun) er hvort verkefnið sé auðvelt eða erfitt (eða þar á milli). Fræðilegri útgáfa af þessu er í römmum um vitsmunalegar kröfur og áskoranir, sem lesa má um á íslensku í grein Jóhanns Arnar Sigurjónssonar og Berglindar Gísladóttur [@sigurjonsson2020]. Stundum flokkar fólk verkefni í annars vegar reiknisdæmi og hins vegar orðadæmi. Ein gróf flokkun sem byggir á þeim verkefnum sem raunverulega eru í kennslubókum fyrr og nú er eftirfarandi:
+Ein flokkun sem kennarar beita sennilega oft (þó þeir hugsi það ekki sem formlega flokkun) er hvort verkefnið sé auðvelt eða erfitt (eða þar á milli). Fræðilegri útgáfa af þessu er í römmum um vitsmunalegar kröfur og áskoranir, sem lesa má um á íslensku í grein Jóhanns Arnar Sigurjónssonar og Berglindar Gísladóttur (2020) [@sigurjonsson2020]. Stundum flokkar fólk verkefni í annars vegar reiknisdæmi og hins vegar orðadæmi. Ein gróf flokkun sem byggir á þeim verkefnum sem raunverulega eru í kennslubókum fyrr og nú er eftirfarandi:
 
 1.  Að endurtaka staðreyndir
 2.  Framkvæma hefðbundinn útreikning
@@ -68,7 +68,7 @@ Hvað gerum við þegar við fáumst við stærðfræði? Kannaðu þinn eigin o
 
 <details class="hint">
 
-<summary>Punktar</summary>
+<summary>Athugasemdir</summary>
 
 Watson og Thompson [@watson2015a] skipta aðgerðum í fimm flokka: *grunnaðgerðir* (e. basic actions), *umbreytandi* (e. transformative), *hugtakasmíði* (e. concept-building), *þrautalausn/sanna/beita* (e. problem-solving, proving, applying) og *þverfaglegar tengingar* (e. interdisciplinary connections). Skoðið nánar á bls. 37 í kafla McGrane og McCourt, eða í kaflanum í [bók Watson og Ohtani](https://link.springer.com/chapter/10.1007/978-3-319-09629-2_5) á bls. 173. Öll þessi bók er fáanleg í opnum aðgangi. 
 
@@ -83,12 +83,12 @@ Hvað þurfa nemendur að skilja og vita til að ná hæfni og tökum á annars 
 
 <details class="hint">
 
-<summary>Punktar</summary>
+<summary>Athugasemdir</summary>
 
 Á lista McGrane og McCourt er efst á lista það sama og tekið er fram í íslensku aðalnámskránni fyrir grunnskóla: að nemendur skilji og geti þýtt á milli framsetninga með algebru (jöfnum), töflu og grafs (línurits). Þetta er líklega eitt mikilvægasta þekkingaratriðið í allri grunn- og framhaldsskólastærðfræði. Næst orða þeir í raun og veru tengslin milli jöfnu og grafs: sérhvert hnit á grafinu er tilvik sem gerir jöfnuna sanna, það er að segja ef tölurnar, $x$-hnitið og $y$-hnitið, eru settar inn í jöfnuna fæst út sönn jafna. Fleiri atriði eru:
 
 * Umbreytingar (e. transformations) grafa, til dæmis hliðranir, víkkanir, speglanir
-* Almenna formið (e. general form) $y=ax^2+bx+c$ 
+* Staðalform (e. general form) $y=ax^2+bx+c$ 
 * Rætur og hvernig hægt er að finna þær 
 * Skurðpunktur við $y$-ás (e. $y$-intercept) og hvernig hægt er að finna hann 
 * Aðferðin til að fylla í ferninginn (e. completing the square) 

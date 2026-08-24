@@ -1,7 +1,10 @@
+exr:exr-kynning
 fig:reitir
 exr:exr-thinar-astaedur
 exr:exr-stae-thinum-huga
 exr:exr-starfskenning
+exr:exr-hvernigveistu
+exr:exr-planning-why
 exr:exr-summa-mismunur
 exr:exr-verkefni-namskra-lockhart
 exr:exr-samhverfur-jafna
@@ -21,6 +24,7 @@ exr:exr-stae-adgerdir
 exr:exr-annarsstigsinntak
 exr:exr-skali3b-annarsstigsinntak
 umtextann
+lestur_nam
 notkun-tungumal
 skilning
 vensla-taekni
@@ -74,6 +78,9 @@ hvad-stae
 stae-thinum-huga
 staemennt-statements
 starfskenning-staekennara
+sannanir
+hvad-er-sonnun
+lessonplans
 sorgarsongur
 algebra-daglegt-lif
 namskra-lockhart

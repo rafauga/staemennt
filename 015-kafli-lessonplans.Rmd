@@ -1,0 +1,24 @@
+# Undirbúningur kennslu og kennsluáætlanir {#lessonplans}
+
+Einn mikilvægur þáttur í starfi kennara er undirbúningur fyrir kennslu. En í hverju felst slíkur undirbúningur? Til hvers er hann?
+
+```{exercise, exr-planning-why, name="Hvað felst í að búa sig undir kennslu?"}
+
+Hvað getum við gert til að undirbúa kennslu og til hvers erum við að undirbúa okkur?  
+
+Skráið ykkar hugleiðingar um þetta.
+```
+<details class="hint">
+
+<summary>Vísbending</summary>
+
+Hér má nefna það að velja verkefni fyrir nemendur fyrirfram og setja sig inn í verkefnin fyrirfram. Það þýðir ekki bara að hafa skilið þau og hvernig hægt er að leysa þau heldur líka að sjá fyrir sér hvernig nemendur skilja eða túlka verkefnin og hvaða leiðir þeir muni hugsanlega reyna til að leysa þau, og hvaða mistök eða misskilningur geta líklega komið upp, hvað gæti þurft að rifja upp fyrirfram, og fleira.
+
+Fyrir góða kennara snýst undirbúningur ekki bara um staka tíma heldur ferli sem getur tekið yfir fleiri kennslustundir og miðar að því að láta nemendur kynnast eða auka skilning sinn á einhverjum efnisatriðum. Hann getur þá séð fyrir sér í hvaða röð gagnlegast sé að vinna: að byrja á að kynna hugtök eða byrja á áhugaverðu verkefni, einhverju sem kemur á óvart, hve mikla æfingu nemendur þurfi á milli, hvort, hvenær og hvernig nemendur vinni saman eða sjálfstætt, og fleira.
+
+Undirbúningur getur gefið okkur skipulag, gert okkur auðveldara að einbeita okkur að námi nemenda og samskiptum við þá, gert okkur frjálsari og ferskari í viðbrögðum við því sem nemendur gera og segja. Það væri ekki gagnlegt ef undirbúningurinn gerði okkur ósveigjanleg, ef við þyrftum að ríghalda okkur í það sem var fyrirfram ákveðið, eða ef við erum að reyna að fylgja einhverju handriti frá einhverjum öðrum, gervigreind eða manneskju, án þess að hafa hugsað það í gegn sjálf. 
+
+Meira verður sagt um allt þetta í kaflanum.
+</details>
+
+Samkvæmt 

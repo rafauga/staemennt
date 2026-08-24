@@ -1,0 +1,47 @@
+# Sannanir {#sannanir}
+
+Hvernig vitum við að eitthvað sé satt? 
+
+
+```{exercise, exr-hvernigveistu, name="Hvernig vitum við?"}
+
+1. Hvernig veistu að ef þú kastar bolta upp í loftið þá muni hann að lokum snúa aftur til jarðar?
+1. Hvernig veistu að sólin muni koma aftur upp á morgun?
+1. Hvernig veistu að ef þú leggur saman tvær oddatölur verði útkoman slétt tala?
+
+```
+
+<details class="hint">
+
+<summary>Vísbending</summary>
+
+Bolti: Ef til vill varð þér hugsað til þyngdarlögmálsins og þekkingar sem þú hefur úr náttúruvísindanámi, en líklegra er að þú hafir einfaldlega margreynt að hlutir falla til jarðar nema þeir séu með einhverja „vél“ eins og hreyfil eða blakandi vængi.  
+
+Sólin á morgun: Hér gæti líka verið þú hafir hugsað til geimvísinda eða þinnar hversdagslegu reynslu alla daga hingað til. Eða þú gætir hafa hugleitt það hvað „á morgun“ þýðir. Kannski felst í orðinu að sólin hljóti að hafa komið upp? Svo ef sólin kæmi ekki upp á venjulegum tíma, þá væri ekki rétt að segja að það yrði komið „á morgun“. 
+
+Tölur: Kannski byggirðu þekkingu þína á reynslu af samlagningu oddatalna (eða gerðir prófanir ef þú hafðir ekki hugsað út í þetta áður). Kannski sástu fyrir þér eitthvað út frá eiginleikum oddatalna sem veldur því að útkoman verður slétt tala. Það er hægt að rökstyðja að þetta hljóti nauðsynlega að vera satt. Grunnhugmyndin er að sérhver oddatala er nákvæmlega einum hærri tala en einhver slétt tala. Fullgerð röksemdafærsla á þessu myndum við kalla sönnun. 
+
+</details>
+
+## Hvað er sönnun? {#hvad-er-sonnun}
+
+Paul Lockhart (sem er stærðfræðingur) segir: (sjá meira í kafla [Sorgarsöngur stærðfræðings](#sorgarsongur))
+
+> Sönnun, það er að segja stærðfræðileg röksemdarfærsla, er skáldskapur, ljóð. Markmið hennar er að fullnægja. Falleg sönnun á að útskýra, og hún á að útskýra og vera skýr, djúp og glæsileg.
+
+Jarðbundnari texta finnum við í skýrslu sem gerð var fyrir Menntamálaráðuneytið árið 1998 [@menntamalaraduneytid1998]:
+
+> stærðfræðilegur texti er að mestu leyti ekkert annað en röksemdafærslur. Meginmunurinn á stærðfræði og flestum öðrum vísindagreinum er sá að allar niðurstöður stærðfræðinnar eru staðfestar með röksemdafærslum. [...] röksemdafærslur [eru] lífblóð stærðfræðinnar, og því má með sanni segja að þegar lítil áhersla er lögð á þær í stærðfræðikennslu eða þeim jafnvel alveg sleppt, þá sé alls ekki verið að kenna fólki stærðfræði, heldur eitthvað allt annað, til dæmis einhvers konar reiknitækni. 
+
+Í grein Michael de Villiers (1990), *The Role and Function of Proof in Mathematics* [@devilliers1990] er fjallað um hlutverk og virkni sannana í stærðfræði. Hér er einfaldaður listi byggður á þeirri grein. Sönnun er:
+
+- **Útskýring:** Með því að skoða sönnun á lesandi að geta skilið hvers vegna tiltekin regla er sönn.
+
+- **Samskiptaleið:** Sannanir eru eins konar opinber umræðuvettvangur um stærðfræði, þar sem hugmyndir koma fram og eru ræddar.
+
+- **Réttlæting fyrir skilgreiningum:** Hægt er að sýna fram á að stærðfræðileg skilgreining sé í samræmi við skilning okkar á því hvað tiltekið hugtak merkir með því að sanna að allir mikilvægir eiginleikar hugtaksins séu nauðsynlegar afleiðingar skilgreiningarinnar. Þetta er til dæmis aðalástæðan fyrir því að sanna reglur sem virðast hvort sem er „augljósar“.
+
+- **Rökstuðningur fyrir nýrri reglu:** Engin regla er samþykkt í stærðfræði nema fram hafi verið sett fullkomin sönnun, röksemdafærsla sem sýnir fram á með óyggjandi hætti að reglan sé raunverulega sönn.
+
+Síðasti punkturinn hér að ofan bendir á eftirfarandi: Í stærðfræði leika sannanir svipað hlutverk og tilraunir í náttúruvísindum. Til að staðfesta stærðfræðireglu er ekki nóg að prófa mörg tilvik, jafnvel þó þau væru þúsundir milljarða talsins (nema auðvitað ef við getum prófað hvert einasta tilvik sem getur komið upp). Staðfestingin fæst ekki nema með sönnun sem aðrir samþykkja. 
+

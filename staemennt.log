@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999994 (TeX Live 2022) (preloaded format=xelatex 2022.5.4)  12 AUG 2026 14:36
+This is XeTeX, Version 3.141592653-2.6-0.999994 (TeX Live 2022) (preloaded format=xelatex 2022.5.4)  24 AUG 2026 14:24
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1092,165 +1092,176 @@ LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
 (Font)              scaled to size 6.99925pt on input line 3.
 LaTeX Font Info:    Font shape `TU/latinmodern-math.otf(3)/m/n' will be
 (Font)              scaled to size 4.99947pt on input line 3.
-[3])
+[3] [4])
 \tf@toc=\write4
 \openout4 = `staemennt.toc'.
 
-[4]
-Kafli 1.
-[5
+[5] [6
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 140--143
+Kafli 1.
+[7]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+[8]
+Underfull \hbox (badness 10000) in paragraph at lines 154--157
 
  []
 
-[6]
-Kafli 2.
-[7
+[9] [10
 
-] [8]
+]
+Kafli 2.
+[11] [12]
 File: staemennt_files/figure-latex/reitir-1.pdf Graphic file (type pdf)
 <use staemennt_files/figure-latex/reitir-1.pdf>
-[9] [10]
+[13] [14]
 Kafli 3.
-[11
+[15
 
-] [12] [13] [14] [15] [16]
+] [16] [17] [18] [19] [20]
 Kafli 4.
-[17
+[21
 
 ]
 Underfull \vbox (badness 2698) has occurred while \output is active []
 
-[18]
+[22]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[19] [20] [21] [22
-
-]
-Kafli 5.
 [23] [24] [25] [26
 
 ]
+Kafli 5.
+[27] [28] [29] [30
+
+]
 Kafli 6.
-[27] [28] [29]
-Underfull \hbox (badness 10000) in paragraph at lines 702--704
+[31] [32] [33]
+Underfull \hbox (badness 10000) in paragraph at lines 718--720
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 715--717
+Underfull \hbox (badness 10000) in paragraph at lines 731--733
 
  []
 
-[30]
+[34]
 Kafli 7.
-[31
+[35
 
-] [32] [33] [34
+] [36] [37] [38
 
 ]
 Kafli 8.
-[35]
+[39]
 Overfull \hbox (5.77455pt too wide) has occurred while \output is active
-\TU/lmr/m/n/10 36 []\TU/lmr/m/sl/10 KAFLI 8.  SKÖPUN OG SKAPANDI HUGSUN Í STÆRÐ
+\TU/lmr/m/n/10 40 []\TU/lmr/m/sl/10 KAFLI 8.  SKÖPUN OG SKAPANDI HUGSUN Í STÆRÐ
 FRÆÐIMENNTUN[]
  []
 
-[36]
+[40]
 Kafli 9.
-[37
+[41
 
-] [38] [39] [40]
+] [42] [43] [44]
 File: images/hhg1.png Graphic file (type bmp)
 <images/hhg1.png>
-[41] [42] [43] [44
+[45] [46] [47] [48
 
 ]
 Kafli 10.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[45] [46]
+[49] [50]
 Kafli 11.
-[47
+[51
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 977--980
+Underfull \hbox (badness 10000) in paragraph at lines 993--996
 
  []
 
-[48]
+[52]
 Kafli 12.
-[49
-
-] [50] [51] [52]
-Kafli 13.
 [53
 
-] [54]
+] [54] [55] [56]
+Kafli 13.
+[57
+
+] [58]
 Kafli 14.
+[59
+
+] [60] [61] [62
+
+]
+Kafli 15.
+[63] [64]
+Kafli 16.
 
 Underfull \vbox (badness 2435) has occurred while \output is active []
 
-[55
+[65
 
-] [56] [57]
+] [66] [67]
 File: images/Stika_jafna.pdf Graphic file (type pdf)
 <use images/Stika_jafna.pdf>
 File: images/Almenn_stae_jofnur.pdf Graphic file (type pdf)
 <use images/Almenn_stae_jofnur.pdf>
 File: images/Thales-teikn.png Graphic file (type bmp)
 <images/Thales-teikn.png>
-[58] [59] [60]
-Kafli 15.
-[61
-
-] [62]
-Kafli 16.
-[63
-
-] [64] [65] [66
-
-]
+[68] [69] [70]
 Kafli 17.
-[67] [68]
+[71
+
+] [72]
 Kafli 18.
-[69
+[73
+
+] [74] [75] [76
+
+]
+Kafli 19.
+[77] [78]
+Kafli 20.
+[79
 
 ]
 Overfull \hbox (6.67673pt too wide) has occurred while \output is active
-\TU/lmr/m/n/10 70 []\TU/lmr/m/sl/10 KAFLI 18.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
+\TU/lmr/m/n/10 80 []\TU/lmr/m/sl/10 KAFLI 20.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
 RÆÐIVERKEFNA[]
  []
 
-[70] [71]
+[80] [81]
 Overfull \hbox (6.67673pt too wide) has occurred while \output is active
-\TU/lmr/m/n/10 72 []\TU/lmr/m/sl/10 KAFLI 18.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
+\TU/lmr/m/n/10 82 []\TU/lmr/m/sl/10 KAFLI 20.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
 RÆÐIVERKEFNA[]
  []
 
-[72] [73]
+[82] [83]
 Overfull \hbox (6.67673pt too wide) has occurred while \output is active
-\TU/lmr/m/n/10 74 []\TU/lmr/m/sl/10 KAFLI 18.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
+\TU/lmr/m/n/10 84 []\TU/lmr/m/sl/10 KAFLI 20.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
 RÆÐIVERKEFNA[]
  []
 
-[74
+[84
 
-] [75] [76] (./staemennt.aux)
+] [85] [86] (./staemennt.aux)
 Package logreq Info: Writing requests to 'staemennt.run.xml'.
 \openout1 = `staemennt.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 26839 strings out of 476179
- 509575 string characters out of 5809545
- 1402279 words of memory out of 5000000
- 47239 multiletter control sequences out of 15000+600000
+ 26870 strings out of 476179
+ 510555 string characters out of 5809545
+ 1402893 words of memory out of 5000000
+ 47270 multiletter control sequences out of 15000+600000
  475718 words of font info for 82 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 86i,7n,121p,1594b,5051s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 86i,7n,121p,1876b,5051s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on staemennt.pdf (76 pages).
+Output written on staemennt.pdf (86 pages).

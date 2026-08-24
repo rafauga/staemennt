@@ -93,7 +93,7 @@ Fyllið fyrst inn í eftirfarandi töflu. Það er búið að gera fyrstu röði
 
 | **Dæmi** | **Teiknaðu skýringamynd og segðu hvernig þú reiknar** | **Útreikningur** | **Svar** |
 |---|---|---|---|
-| **1.** Ég kaupi fjórar samstæður (fernur) af þremur jógúrtdollum. Hve margar dollur af jógúrt kaupi ég alls? | Ég reikna þrjá hópa af fjórum.<br><br><img src="images/4x3_box.png" alt="Þrjár fernur með fjórum jógúrtum í hverri" width="180"/> | 3 × 4<br>eða<br>4 × 3 | **12** |
+| **1.** Ég kaupi þrjár samstæður (fernur) af fjórum jógúrtdollum. Hve margar dollur af jógúrt kaupi ég alls? | Ég reikna þrjá hópa af fjórum.<br><br><img src="images/4x3_box.png" alt="Þrjár fernur með fjórum jógúrtum í hverri" width="180"/> | 3 × 4<br>eða<br>4 × 3 | **12** |
 | **2.** Tveimur pítsum er jafnt skipt á milli fimm manns. Hversu mikið fær hver einstaklingur? |  |  |  |
 | **3.** Max sker köku í þrjá jafna hluta. Hann borðar hálfan hluta. Hve stóran hluta (brot) af kökunni borðar hann? |  |  |  |
 | **4.** Búðu til þetta dæmi sjálfur! |  | 3 ÷ 1/2 |  |
@@ -108,6 +108,8 @@ Eftirfarandi er listi af algengum vandræðum. Verkefni ykkar er að útskýra �
 1. Nemandinn skrifar $1 \div 3 \div 2$ í spurningu 3.
 1. Nemandinn á erfitt með að gera skýringamynd.
 1. Nemandinn klárar verkefnið og þarf útvíkkun og áskorun.
+
+Verkefnið er að finna (ásamt fleiri verkefnum og ítarlegum kennsluleiðbeiningum) í kennslueiningunni  [Interpreting Multiplication and Division](https://www.map.mathshell.org/lessons.php?unit=6115&collection=8) á vefnum [Mathematics Assessment Project](https://www.map.mathshell.org/)
 
 ### Verkefni: Jafngild brot {#verkefni-jafngild}
 
