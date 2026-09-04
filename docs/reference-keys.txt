@@ -5,6 +5,8 @@ exr:exr-stae-thinum-huga
 exr:exr-starfskenning
 exr:exr-hvernigveistu
 exr:exr-planning-why
+exr:exr-verkefni-breytileika1
+exr:exr-verkefni-breytileika2
 exr:exr-summa-mismunur
 exr:exr-verkefni-namskra-lockhart
 exr:exr-samhverfur-jafna
@@ -30,8 +32,6 @@ skilning
 vensla-taekni
 skiln-dag-stae
 verkefni-dreifiregla
-breytileiki
-verkefni_breytileiki_1
 skyn
 talnaskyn
 daemi-talnaskyn
@@ -81,6 +81,10 @@ starfskenning-staekennara
 sannanir
 hvad-er-sonnun
 lessonplans
+breytileikakenning
+breytileiki_stae
+verkefni_breytileiki
+rme
 sorgarsongur
 algebra-daglegt-lif
 namskra-lockhart

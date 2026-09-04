@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999994 (TeX Live 2022) (preloaded format=xelatex 2022.5.4)  24 AUG 2026 14:24
+This is XeTeX, Version 3.141592653-2.6-0.999994 (TeX Live 2022) (preloaded format=xelatex 2022.5.4)  4 SEP 2026 15:46
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1115,11 +1115,11 @@ Kafli 2.
 [11] [12]
 File: staemennt_files/figure-latex/reitir-1.pdf Graphic file (type pdf)
 <use staemennt_files/figure-latex/reitir-1.pdf>
-[13] [14]
-Kafli 3.
-[15
+[13] [14
 
-] [16] [17] [18] [19] [20]
+]
+Kafli 3.
+[15] [16] [17] [18] [19] [20]
 Kafli 4.
 [21
 
@@ -1138,12 +1138,12 @@ Kafli 5.
 ]
 Kafli 6.
 [31] [32] [33]
-Underfull \hbox (badness 10000) in paragraph at lines 718--720
+Underfull \hbox (badness 10000) in paragraph at lines 697--699
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 731--733
+Underfull \hbox (badness 10000) in paragraph at lines 710--712
 
  []
 
@@ -1180,7 +1180,7 @@ Kafli 11.
 [51
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 993--996
+Underfull \hbox (badness 10000) in paragraph at lines 974--977
 
  []
 
@@ -1202,66 +1202,82 @@ Kafli 14.
 Kafli 15.
 [63] [64]
 Kafli 16.
+[65
+
+] [66]
+Kafli 17.
+[67
+
+] [68]
+Kafli 18.
 
 Underfull \vbox (badness 2435) has occurred while \output is active []
 
-[65
+[69
 
-] [66] [67]
+]
+
+LaTeX Warning: Reference `breytileiki' on page 70 undefined on input line 1360.
+
+
+[70] [71]
 File: images/Stika_jafna.pdf Graphic file (type pdf)
 <use images/Stika_jafna.pdf>
 File: images/Almenn_stae_jofnur.pdf Graphic file (type pdf)
 <use images/Almenn_stae_jofnur.pdf>
 File: images/Thales-teikn.png Graphic file (type bmp)
 <images/Thales-teikn.png>
-[68] [69] [70]
-Kafli 17.
-[71
-
-] [72]
-Kafli 18.
-[73
-
-] [74] [75] [76
-
-]
+[72] [73] [74]
 Kafli 19.
-[77] [78]
+[75
+
+] [76]
 Kafli 20.
-[79
+[77
+
+] [78] [79] [80
+
+]
+Kafli 21.
+[81] [82]
+Kafli 22.
+[83
 
 ]
 Overfull \hbox (6.67673pt too wide) has occurred while \output is active
-\TU/lmr/m/n/10 80 []\TU/lmr/m/sl/10 KAFLI 20.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
+\TU/lmr/m/n/10 84 []\TU/lmr/m/sl/10 KAFLI 22.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
 RÆÐIVERKEFNA[]
  []
 
-[80] [81]
+[84] [85]
 Overfull \hbox (6.67673pt too wide) has occurred while \output is active
-\TU/lmr/m/n/10 82 []\TU/lmr/m/sl/10 KAFLI 20.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
+\TU/lmr/m/n/10 86 []\TU/lmr/m/sl/10 KAFLI 22.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
 RÆÐIVERKEFNA[]
  []
 
-[82] [83]
+[86] [87]
 Overfull \hbox (6.67673pt too wide) has occurred while \output is active
-\TU/lmr/m/n/10 84 []\TU/lmr/m/sl/10 KAFLI 20.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
+\TU/lmr/m/n/10 88 []\TU/lmr/m/sl/10 KAFLI 22.  GREINING, AÐLÖGUN OG GERÐ STÆRÐF
 RÆÐIVERKEFNA[]
  []
 
-[84
+[88
 
-] [85] [86] (./staemennt.aux)
+] [89] [90] [91] (./staemennt.aux)
+
+LaTeX Warning: There were undefined references.
+
 Package logreq Info: Writing requests to 'staemennt.run.xml'.
 \openout1 = `staemennt.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 26870 strings out of 476179
- 510555 string characters out of 5809545
- 1402893 words of memory out of 5000000
- 47270 multiletter control sequences out of 15000+600000
+ 26888 strings out of 476179
+ 510981 string characters out of 5809545
+ 1403241 words of memory out of 5000000
+ 47288 multiletter control sequences out of 15000+600000
  475718 words of font info for 82 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  86i,7n,121p,1876b,5051s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on staemennt.pdf (86 pages).
+Output written on staemennt.pdf (91 pages).

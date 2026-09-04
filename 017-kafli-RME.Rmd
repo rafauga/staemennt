@@ -1,0 +1,16 @@
+# Enduruppgötvun með stuðningi (RME) {#rme}
+
+Þær hugmyndir sem ræddar eru hér eru byggðar á vinnu og rannsóknum hollenskra fræðimanna sem kalla nálgun sína „Realistic mathematics education“ (RME). Grunnhugmyndin er að nemendur læri stærðfræði með því að enduruppgötva hana með stuðningi. Vinnu nemenda má greina í tvo fasa (sem oft blandast saman): 
+
+1. **Lárétt stærðfræði** (e. horizontal mathematization): að finna leiðir til að setja fram aðstæður sem eru nemendum raunverulegar og skiljanlegar (þessar leiðir eru nauðsynlega stærðfræðilegar, vegna eðlis viðfangsefna og spurninga).
+1. **Lóðrétt stærðfræði** (e. vertical mathematization): að þróa stærðfræðina sem verður til, stærðfræðilega. Fókusinn færist hér frá tengslum „raunveruleikans“ við stærðfræði, yfir á stærðfræðina sjálfa. 
+
+Hugsunin er að nemendur sjálfir fáist bæði við að finna upp leiðir til þess að *setja fram* og *skrásetja* (þar verða stærðfræðihugtök til) og svo við að finna út nauðsynlegar afleiðingar af framsetningum sínum og eiginleika þeirra (þar verða stærðfræðireglur til). Hlutverk kennara er meðal annars að viðhalda hugsun nemenda, fá þá til þess að tjá hugmyndir sínar, setja sig inn í hugmyndir hinna, og ekki síður að benda á veikleika, spyrja krefjandi spurninga og samræma við viðtekin hugtök og framsetningar eins og þau eru í skólabókunum. Nokkrir punktar til að hafa í huga:
+
+(a) Upphaflegu verkefnin (í láréttu stærðfræðinni) eiga að vera á tungumáli sem nemendur skilja og kennarar verða að ganga úr skugga um að allir nemendur skilji þau. Þau eiga ekki að innihalda tæknileg hugtök eða orðalag sem nemendur skilja ekki. Ef um eitthvað slíkt er að ræða verður kennari að gera verkefnið *skiljanlegt* -- en alls ekki að gera verkefnið *einfaldara*. Verkefnin geta (og þurfa oft) innihaldið stærðfræðihugtök sem nemendur skilja. 
+(a) Kennari á ekki að sitja á hliðarlínunni heldur verður hann að vera virkur í því að draga fram hugsun nemenda og spyrja nemendur spurninga sem reyna á þá. Hann þarf líka að draga saman og tengja hugmyndir sem eru að verða til við aðrar og fyrri hugmyndir og fá nemendur til þess að vera nákvæmir. Einnig þarf hann á endanum að taka saman og setja hlutina fram eins og hefðin segir til um, kynna tæknileg heiti á hugtökum og svo framvegis.
+(a) Verkefnin eiga að vera raunveruleg fyrir nemendum en þau þurfa ekki að vera sótt í hversdagslegan eða efnislegan raunveruleika. Fyrir nemendur á miðstigi eða eldri eru tölur til dæmis yfirleitt jafn raunverulegar og áþreifanlegir hlutir.
+(a) Tilgangurinn er nemendur verði meðvitaðir um einhver stærðfræðileg tengsl sem þeir hafa ekki áður áttað sig á með því að leysa verkefni þar sem nemendur enduruppgötva stærðfræðina. Verkefnin eru hönnuð til þess að nemendur „neyðist“ til þess að átta sig á þessum tengslum.
+
+RME-nálgunin hefur haft mikil áhrif á það hvernig PISA lítur á stærðfræði. PISA-verkefnin eru hugsuð út frá verkefnum í anda RME. Lárétta stærðfræðin samsvarar vel líkanagerð, sérstaklega því sem við köllum *setja fram*, *túlka* og *meta*. Lóðrétta stærðfræðin samsvarar þó ekki endilega „beitingu“ því lóðrétta stærðfræðin leggur meiri áherslu á rökhugsun og sköpun, á meðan beiting getur falist í beinum reikningi.
+
