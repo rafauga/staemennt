@@ -14,9 +14,7 @@ Kenningin rímar vel við merkinguna sem við leggjum í hugtakið [skilning](#s
 
 Stærðfræðihugtök og setningar (niðurstöður) fela oft í sér að benda á eitthvað sem breytist á meðan annað er óbreytt. John Mason notar hugtökin *breytileikavíddir* (dimensions of possible variation) og *breytileikamörk* (range of permissible change) til að lýsa breytileika [@mason2005]. Hægt er að breyta tilteknum hlutum í einhverju verkefni þannig að það haldi áfram að vera dæmi um það sama, en það fer alltaf eftir því hvað við hugsum um sem „það sama“ í hverju tilfelli (og getur verið mismunandi eftir samhengi). Það getur verið gagnlegt að greina hverju er hægt að breyta (hverjar eru breytileikavíddirnar) og hvernig (hver eru breytileikamörkin) þannig að nákvæmlega sama aðferð virki áfram til að leysa verkefni. Við getum líka beitt þessum hugtökum á stærðfræðileg fyrirbæri út af fyrir sig. Til dæmis eru $5+7=12$ og $4+8=12$ og við getum velt fyrir okkur breytileikavíddum og breytileikamörkum. Hvað breytist og hvað er óbreytt í þessum jöfnum? Hverju má breyta til að fá fram fleiri „eins“ jöfnur? Hvernig?
 
-## Breytileikaverkefni {#verkefni_breytileiki}
-
-```{exercise, exr-verkefni-breytileika1, name="Breytileikaverkefni 1"}
+::: {#exr-verkefni-breytileika1}
 
 Segið um hverja röð hvað breytist og hvað breytist ekki. Undir hvaða hugtök falla öll dæmin (í sama lið)? Hér má nefna nokkur misjafnlega þröng hugtök. Bætið við fleiri dæmum um það sama. Það sem breytist endurspeglar breytileikavídd (hverju má breyta). Bætið svo við dæmum sem falla ekki undir þrengsta hugtakið, með öðrum orðum: búið til dæmi sem fer út fyrir eitthvað sem breytist ekki í þeim dæmum sem gefin eru. Ramminn endurspeglar breytileikamörk (hvernig má breyta).
 
@@ -25,10 +23,10 @@ Segið um hverja röð hvað breytist og hvað breytist ekki. Undir hvaða hugt�
 3.  $x+y=1$, $2x+2y=1$, $3x+3y=1$
 4.  $x+y=1$, $4x-2y=1$, $8x-6y=1$
 5.  $f(x)=x^2$, $f(x)=x^2+1$, $f(x)=x^2+2$
-```
 
+:::
 
-```{exercise, exr-verkefni-breytileika2, name="Breytileikaverkefni 2"}
+::: {#exr-verkefni-breytileika2}
 
 Hér fara á eftir tvær verkefnaraðir um frádrátt. Reiknið þær og hugleiðið svo hvaða námstækifæri hvor röðin um sig býður upp á. Önnur röðin er hönnuð út frá viðmiðum breytileikakenningar um nám. Hvor skyldi það vera, A eða B?
 
@@ -43,4 +41,5 @@ Hér fara á eftir tvær verkefnaraðir um frádrátt. Reiknið þær og huglei�
 
 Verkefnið er fengið úr kafla Anne Watson [@watson2020].
 
-```
+:::
+

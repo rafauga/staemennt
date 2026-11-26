@@ -1,0 +1,103 @@
+# Verkefni um samhnik {#verkefnisamhnik}
+
+Í þessum kafla eru nokkur verkefni sem hugsuð eru til þess að stuðla að samskiptanæmri stærðfræðikennslu. Nánar tiltekið eru verkefnin hugsuð út frá eftirfarandi atriðum (nánari útfærsla er kynnt síðar í kaflanum):
+
+1. Nemendur skoða gagnvirkt kvikt vinnublað (búið til í GeoGebra). Þeir reyna að átta sig á því hvað sé að gerast á skjánum og hvernig færsla á punktum hefur áhrif á staðsetningar annarra punkta. Gott er að nemendur vinni saman í pörum að þessu.
+2. Nemendur setja fram tilgátur um tengsl punktana sem kennarinn skráir. Hér eru nemendur að æfa sig í því að tala stærðfræðilega. Þeir munu finna þörf hjá sér til að nota stærðfræðihugtök sem þeir þekkja eða finna aðrar leiðir finna þörf fyrir ný hugtök. Kennarinn verður hér að knýja nemendur um sífellt meiri nákvæmni.
+3. Nemendur vinna úr því sem fram hefur komið, alhæfa og reyna að skrifa hvað þeir hafa lært. Við bestu aðstæður þar sem nemendur eru virkir í að nota sjálf GeoGebru ættu nemendur nú að geta gert markvissar breytingar á gagnvirku vinnublöðunum. Til þess þurfa nemendur að hafa beinan aðgang að GeoGebru forritinu (ekki aðeins tilbúnum vinnublöðum).
+
+Í þessum kafla, sem ætlaður er kennurum og kennaranemum, eru líka gefnar upplýsingar um möguleg svör nemenda og stærðfræðina sem er að baki. 
+
+## Verkefnin um samhnik {#samhniksverkefnin}
+
+### Samhnik 1 {#samhnik_1}
+
+<iframe scrolling="no" title="Samhnik 1 - spurningar" src="https://www.geogebra.org/material/iframe/id/q5dYSKxM/width/400/height/333/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/true/ld/false/sdz/true/ctl/false" width="400px" height="333px" style="border:0px;"> </iframe>
+
+1. Hvaða punkta er hægt að hreyfa? Hvaða punktar eru háðir öðrum punktum?
+1. Hvernig er punktur B háður punkti A? Ræðið og skrifið niður allt sem þið sjáið og reynið að vera eins nákvæm og þið getið.
+1. Hægt er að hægrismella á teikniborðið og fá fram hnitakerfið. Það gefur færi á að lýsa sambandi punktana með hnitum. Ákveðið nokkur hnit fyrir punktinn A og finnið samsvarandi hnit háða punktarins. Til dæmis: ef A = (5,3) þá er B = ...?
+1.Segið hvernig hægt er að finna hnit háða punktsins ef hnit óháða punktsins eru (x,y).
+1. Hvað einkennir alla punkta á milli A og B? Með öðrum orðum: lýsið því hvernig alltaf er hægt er að finna nýjan og nýjan punkt á mill A og B.
+
+Fyrir ykkur sem vinnið með GeoGebru:
+
+1. Búið til skjal í GeoGebru sem er eins og það sem er hér að ofan. Notið annaðhvort GeoGebru í tölvunni þinni eða vefútgáfuna hér. 
+Vísbendingar um það hvernig hægt er að búa það til:
+   a. Punkturinn A er frjáls.
+   a. Punkturinn B er búinn til með því að slá í Inntak: B=(0.5*x(A),0.5*y(A)). Hér eru notuð föllin x(A) sem gefur x-hnit punktsins A, og y(A) sem gefur y-hnit punktsins A. x(A) heitir ofanvarp A á x-ás, og y(A) heitir ofanvarp A á y-ás.
+   a. Punkturinn C er (0,0).
+1. Bætið við nýjum punkti í skjalið ykkar sem verður alltaf á milli punktanna A og B (hvernig sem maður hreyfir). Skilgreinið hann í orðum og með hnitaframsetningu. Bætið svo við enn öðrum punkti á milli A og B. Og enn öðrum.
+1. Bætið við nýjum punkti í skjalið ykkar sem er þannig að A verður á milli B og nýja punktarins (hvernig sem maður hreyfir).
+
+<details class="hint">
+
+<summary>Punktar</summary>
+
+Eitt og annað.
+
+</details>
+
+### Samhnik 2 {#samhnik_2}
+
+<iframe scrolling="no" title="Samhnik 2" src="https://www.geogebra.org/material/iframe/id/tRxXqkJZ/width/400/height/333/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/true/ld/false/sdz/false/ctl/false" width="400px" height="333px" style="border:0px;"> </iframe>
+
+1. Hvað sjáið þið? Dragið til frjálsa punkt(a) á myndinni. Hvernig er punkturinn B háður punktinum A? Reynið að segja það eins nákvæmlega og þið getið. Markmiðið er að geta lýst því hvar punkturinn B er ef vitað er hvar A er.
+
+2. Eftir umræður
+* Gefið að minnsta kosti **tvær** nákvæmar lýsingar á því hvernig punkturinn B er háður punktinum A.
+
+<details class="hint">
+
+<summary>Punktar</summary>
+
+Eitthvað um þetta
+
+</details>
+
+### Samhnik 3 {#samhnik_3}
+
+<iframe scrolling="no" title="Samhnik 3" src="https://www.geogebra.org/material/iframe/id/KBzrhFUR/width/400/height/263/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false" width="400px" height="263px" style="border:0px;"> </iframe>
+
+### Samhnik 4 {#samhnik_4}
+
+<iframe scrolling="no" title="Samhnik 4" src="https://www.geogebra.org/material/iframe/id/zvjm4s8m/width/400/height/263/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false" width="400px" height="263px" style="border:0px;"> </iframe>
+
+### Samhnik 5 {#samhnik_5}
+
+<iframe scrolling="no" title="Samhnik 5" src="https://www.geogebra.org/material/iframe/id/VPu26KF5/width/526/height/344/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/false/ctl/false" width="526px" height="344px" style="border:0px;"> </iframe>
+
+1. Hvað sjáið þið? Dragið til frjálsu punktana á myndinni. Hvað mælir rauða strikið? Fyrir hvað stendur lengd þess?
+
+2. Eftir umræður: 
+  * Hvað þarf til þess að geta reiknað út lengd rauða striksins? 
+  * Hvernig væri hægt að gera það?
+
+<details class="hint">
+
+<summary>Punktar</summary>
+
+Rauða strikið lýsir mælingu á fjarlægðinni milli punktanna $A$ og $B$. Ef punktarnir eru í venjulegu hnitakerfi og við skilgreinum hnit punktanna með  $A=(x_1,y_1)$ og $B=(x_2,y_2)$ þá erum við að horfa á (framsetningu) á falli $d: \mathbb{R^4} \rightarrow \mathbb{R}$, þar sem $d(x_1,y_1,x_2,y_2)=\sqrt{(x_1-x_2)^2+(y_1-y_2)^2}$ sem er ekkert annað en lengd langhliðar í rétthyrndum þríhyrningi, reiknuð með reglu Pýþagórasar. Í kennslu fer það eftir stigi nemenda hve langt er farið út í formlegar framsetningar með hnitum og föllum. Ungir nemendur geta til dæmis fengist við þetta bara út frá hugtakinu fjarlægð án þess að þurfa að geta reiknað hana út í hnitakerfi. Eldri nemendur geta glímt við að tengja fjarlægðina við Pýþagóras með eða án hnita og enn eldri nemendur geta tengt við hnitakerfið. Í efstu áföngum framhaldsskóla er hægt að skoða formlega framsetningu með fallaskilgreiningu eins og hér að ofan.  
+</details>
+
+### Samhnik 6 {#samhnik_6}
+
+<iframe scrolling="no" title="Samhnik 6" src="https://www.geogebra.org/material/iframe/id/CNh3pzGA/width/526/height/375/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/true/ctl/false" width="526px" height="375px" style="border:0px;"> </iframe>
+
+### Samhnik 7 {#samhnik_7}
+
+<iframe scrolling="no" title="Samhnik 7" src="https://www.geogebra.org/material/iframe/id/nBeC3bdS/width/525/height/410/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false" width="525px" height="410px" style="border:0px;"> </iframe>
+
+1. Hvað sjáið þið? Dragið til punktinn $A$ sem er fastur á tiltekinni línu. Þið getið líka fært til punktinn $C$. Hvað einkennir punktinn $B$? Hvar er hann?
+
+2. Eftir umræður: 
+  * (Fyrir nemendur í framhaldsskóla eða háskóla.) Ef fasta línan væri $x$-ás og punkturinn $C$ væri fastur með hnit $(p,q)$, hvernig væri þá hægt að reikna út hnit $B$? 
+
+<details class="hint">
+
+<summary>Punktar</summary>
+
+Punkturinn $B$ er á þeim stað sem er nákvæmlega jafn langt frá $A$ og $C$. Ferillinn sem slóðin myndar er **fleygbogi**. Þetta er raunar upphaflega skilgreiningin á því hvað fleygbogi er: safn þeirra punkta sem hver og einn er í sömu fjarlægð frá gefinni línu (nefnd **stýrilína**) og gefnum punkti (nefndur **brennipunktur**). Ef stýrilínan er $x$-ás í venjulegu hnitakerfi er hægt að lýsa þessu punktasafni með formúlu af gerðinni $y=ax^2+bx+c$. 
+Til þess að finna út rétta formúlu út frá brennipunktinum er hægt að setja upp jöfnu þar sem við látum aðra hlið lýsa fjarlægð brennipunktar frá $(x,0)$ og hina hliðina lýsa fjarlægð brennipunktar frá $(x,y)$. Ef brennipunkturinn er $(p,q)$ fæst með notkun Pýþagórasarreglu og algebruútreikninga formúlan $y=(\frac{1}{2q})x^2-\frac{p}{q}x+\frac{p^2+q^2}{2q}$.  
+
+</details>

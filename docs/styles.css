@@ -1,0 +1,71 @@
+/* Bil fyrir neðan töflur */
+div.quarto-float-tbl {
+  margin-bottom: 5em !important;
+}
+
+.aphorism {
+  width: 75%;
+  margin: 2.5em auto;
+  font-size: 1.1em;
+  line-height: 1.5;
+}
+
+.aphorism::before {
+  content: attr(name);
+  display: block;
+  margin-bottom: 0.5em;
+  font-size: 0.9em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.exercise {
+  margin: 2em 0;
+  font-weight: normal;
+}
+
+.exercise .theorem-title {
+  display: block;
+  margin-bottom: 0.5em;
+  font-weight: normal;
+}
+
+.exercise .theorem-title strong {
+  font-weight: 600;
+}
+
+.exercise ol {
+  list-style-type: lower-alpha;
+}
+
+.exercise ol > li::marker {
+  content: "(" counter(list-item, lower-alpha) ") ";
+}
+
+details.hint {
+  margin: 1em 0;
+  padding: 0.7em 0.9em;
+  border-left: 4px solid #999;
+  background: #f8f8f8;
+  border-radius: 4px;
+}
+
+details.hint summary {
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 0.4em;
+}
+
+.center-table table {
+  width: 40%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.center-table-70 table {
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}

@@ -1,0 +1,74 @@
+project:
+  type: book
+  output-dir: docs
+  
+lang: is-IS
+date-format: "D.M.YYYY"
+
+book:
+  title: "Nótur um stærðfræðimenntun"
+  author: "Ingólfur Gíslason"
+  date: today
+
+  repo-url: https://github.com/rafauga/staemennt
+  repo-actions: [edit]
+
+  chapters:
+    - index.qmd
+    - 002-kafli-skilningur.Rmd
+    - 003-kafli-skyn.Rmd
+    - 004-kafli-kennslutogstr.Rmd
+    - 005-kafli-thraut.Rmd
+    - 006-kafli-brot.Rmd
+    - 007-kafli-namsmat.Rmd
+    - 008-kafli-skopun.Rmd
+    - 009-kafli-gagnryni.Rmd
+    - 010-kafli-undrun.Rmd
+    - 011-kafli-naudsynleg.Rmd
+    - 012-kafli-stae-menntun-kynning.Rmd
+    - 013-kafli-starfskenning.Rmd
+    - 014-kafli-sannanir.Rmd
+    - 015-kafli-lessonplans.Rmd
+    - 016-kafli-breytileiki.Rmd
+    - 017-kafli-RME.Rmd
+    - 018-kafli-samtalsstilar.Rmd
+    - 019-kafli-samskiptanaem.Rmd
+    - 020-RCTs.Rmd
+    - 901-verkefni-lockhart.Rmd
+    - 902-verkefni-selection-bias.Rmd
+    - 903-verkefni-Wiliam-PISA.Rmd
+    - 904-verkefni-darkside.Rmd
+    - 905-verkefni-taskdesign.Rmd
+    - 906-verkefni-matsverkefni1.Rmd
+    - 907-verkefni-samhnik1.Rmd
+    - 999-references.qmd
+
+bibliography: book.bib
+csl: ritid.csl
+link-citations: true
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+  pdf:
+    documentclass: scrreprt
+
+editor: visual
+
+filters:
+  - webr
+
+crossref:
+  fig-title: "Mynd"
+  tbl-title: "Tafla"
+  eq-prefix: "Jafna"
+  exr-title: "Verkefni"
+  exr-prefix: "Verkefni"
+  
+execute:
+  echo: false
+  warning: false
+  message: false

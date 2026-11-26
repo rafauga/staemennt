@@ -20,7 +20,7 @@ Hlutbundið líkan geta verið hlutir, fingur eða skýringarmyndir. Á stigi 2 
 
 ### Dæmi {#daemi-talnaskyn}
 
-* Ef við reiknum $13-9$ með því að hugsa $13 = 10 + 3$ og notum okkur að $10-9=1$ til að sjá að $13-9 = 10 - 9 + 3 = 1 + 3 = 4$.
+* Ef við reiknum $13-9$ með því að hugsa $13 = 10 + 3$ og notum okkur að $10-9=1$ til að sjá að $13-9 = 10 - 9 + 3 = 1 + 3 = 4$. Önnur leið er að hugsa um að $9 = 10 - 1$ og þá er $13 - 9 = 13 - 10 + 1 = 3 + 1 = 4$.
 * Ef við reiknum $4 \cdot 13 = 2 \cdot 2 \cdot 13 = 2 \cdot 26 = 52$
 
 ## Táknskyn (symbol sense)  {#taknskyn}
@@ -39,7 +39,15 @@ Nemendur þurfa að átta sig á því að bókstafir fyrir breytur gegna ólík
 * eru stundum tengdar öðrum breytum
 * hafa stundum eitt tiltekið gildi, en stundum geta þær haft hvaða gildi sem er
 
-### Verkefni um táknskyn {#verkefni-taknskyn}
+### Verkefni um táknskyn nemenda {#verkefni-takn-nemenda}
+
+Nemandi útskýrir stæðuna $2a+8b$ svona: „Ég hugsa mér að $a$ tákni appelsínur og $b$ tákni banana. Þá þýðir stæðan að ég eigi 2 appelsínur og 8 banana.“
+
+(a) Hvað er athugavert við skýringu nemandans? Hvaða aðstæðum gæti stæðan lýst? Útskýrið hvað bókstafirnir (breyturnar) $a$ og $b$ standa fyrir. 
+(b) Nemendur eru nú að vinna út frá stæðunni $2a+8b=20$ þar sem $a$ og $b$ eru náttúrlegar tölur (0, 1, 2, ...). Einn nemandi segir: „Það er ekki hægt að leysa jöfnuna“. Er það rétt hjá honum? 
+(c) Segjum að $a$ og $b$ séu jákvæðar heilar tölur og $a<b$. Leysið ójöfnuna $2a+8b<20$ með sannfærandi (og réttri) röksemdafærslu. 
+
+### Alltaf-stundum-aldrei um tákn {#verkefni-taknskyn}
 
 Eftirfarandi spurningar reyna á táknskyn með ólíkum hætti. Í hverri línu er fullyrðing sem segja á hvort sé stundum, alltaf eða aldrei sönn. Við höfum áhuga á skilningi svo hér þarf að útskýra *hvers vegna* í sérhverjum lið. Við viljum líka benda á undir hvaða flokk táknskyns hér að ofan hvert dæmi reynir helst á.
 

@@ -32,7 +32,7 @@ Hvernig flokkar þú stærðfræðiverkefni, til dæmis ef þú veltir fyrir þ�
 
 <summary>Athugasemdir</summary>
 
-Ein flokkun sem kennarar beita sennilega oft (þó þeir hugsi það ekki sem formlega flokkun) er hvort verkefnið sé auðvelt eða erfitt (eða þar á milli). Fræðilegri útgáfa af þessu er í römmum um vitsmunalegar kröfur og áskoranir, sem lesa má um á íslensku í grein Jóhanns Arnar Sigurjónssonar og Berglindar Gísladóttur (2020) [@sigurjonsson2020]. Stundum flokkar fólk verkefni í annars vegar reiknisdæmi og hins vegar orðadæmi. Ein gróf flokkun sem byggir á þeim verkefnum sem raunverulega eru í kennslubókum fyrr og nú er eftirfarandi:
+Ein flokkun sem kennarar beita sennilega oft (þó þeir hugsi það ekki sem formlega flokkun) er hvort verkefnið sé *auðvelt* eða *erfitt* (eða þar á milli). Fræðilegri útgáfa af þessu er í römmum um vitsmunalegar kröfur og áskoranir, sem lesa má um á íslensku í grein Jóhanns Arnar Sigurjónssonar og Berglindar Gísladóttur (2020) [@sigurjonsson2020]. Stundum flokkar fólk verkefni í annars vegar *reiknisdæmi* og hins vegar *orðadæmi*. Ein gróf flokkun sem byggir á þeim verkefnum sem raunverulega eru í kennslubókum fyrr og nú er eftirfarandi:
 
 1.  Að endurtaka staðreyndir
 2.  Framkvæma hefðbundinn útreikning
@@ -70,7 +70,7 @@ Hvað gerum við þegar við fáumst við stærðfræði? Kannaðu þinn eigin o
 
 <summary>Athugasemdir</summary>
 
-Watson og Thompson [@watson2015a] skipta aðgerðum í fimm flokka: *grunnaðgerðir* (e. basic actions), *umbreytandi* (e. transformative), *hugtakasmíði* (e. concept-building), *þrautalausn/sanna/beita* (e. problem-solving, proving, applying) og *þverfaglegar tengingar* (e. interdisciplinary connections). Skoðið nánar á bls. 37 í kafla McGrane og McCourt, eða í kaflanum í [bók Watson og Ohtani](https://link.springer.com/chapter/10.1007/978-3-319-09629-2_5) á bls. 173. Öll þessi bók er fáanleg í opnum aðgangi. 
+Watson og Thompson [@watson2015a] skipta aðgerðum í fimm flokka: *grunnaðgerðir* (e. basic actions), *umbreytandi* (e. transformative), *hugtakasmíði* (e. concept-building), *þrautalausn/sanna/beita* (e. problem-solving, proving, applying) og *þverfaglegar tengingar* (e. interdisciplinary connections). Skoðið nánar á bls. 37 í kafla McGrane og McCourt, eða í kaflanum í [bók Watson og Ohtani](https://link.springer.com/chapter/10.1007/978-3-319-09629-2_5) á bls. 173. Sá kafli, og öll bókin líka, er fáanlegur í opnum aðgangi. 
 
 </details>
 

@@ -12,11 +12,11 @@ Auk þess eru skilgreind hæfniviðmið um Þrautalausnir undir viðmiðum fyrir
 
 > nýtt fjölbreyttar reikniaðgerðir og stærðfræðilegt samhengi til að leysa þrautir og rökstutt svör sín.
 
-Þennan texta má gagnrýna því það er óljóst hvað fjölbreyttar reikniaðgerðir eru og líka hvað það er að nota reikniaðgerðir til að rökstyðja svör. Líklega er átt við að nemendur geti leyst þrautir og rökstutt svörin og í námskrám annarra ríkja eru yfirleitt sambærileg markmið en betur orðuð. Í námskrá fyrir England segir til dæmis að markmiðið sé að „all pupils“ 
+Þennan texta má gagnrýna því það er óljóst hvað *fjölbreyttar reikniaðgerðir* eru, og líka hvað það er að *nota reikniaðgerðir til að rökstyðja svör*. Líklega er átt við að nemendur geti leyst þrautir og rökstutt svörin. Í námskrám annarra ríkja eru yfirleitt sambærileg markmið en stundum betur orðuð. Í námskrá fyrir England segir til dæmis að markmiðið sé að „all pupils“ 
 
 > can solve problems by applying their mathematics to a variety of routine and non-routine problems with increasing sophistication, including breaking down problems into a series of simpler steps and persevering in seeking solutions [National curriculum in England: mathematics programmes of study](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).
 
-Í bandaríska [Common Core staðlinum](https://www.thecorestandards.org/Math/Practice/) segir meðal annars að nemendur eigi að "make sense of problems and persevere in solving them" og í Singapúr eru þrautalausnir einskonar miðja og meginmarkmið allrar námskrárinnar: „The central focus of the mathematics curriculum is the development of mathematical problem-solving competency“, svo einhver dæmi séu nefnd. 
+Í bandaríska [Common Core staðlinum](https://www.thecorestandards.org/Math/Practice/) segir meðal annars að nemendur eigi að „make sense of problems and persevere in solving them“ og í Singapúr eru þrautalausnir einskonar miðja og meginmarkmið allrar námskrárinnar: „The central focus of the mathematics curriculum is the development of mathematical problem-solving competency“, svo einhver dæmi séu nefnd. 
 
 Þrátt fyrir að bæði stærðfræðimenntun sem fræðasvið og opinberar námskrár mælist til mikillar áherslu á að nemendur fáist við að leysa verðug verkefni er raunveruleikinn víða um heim (og meðal annars á Íslandi) sá að nemendur eyða mestum af sínum tíma í að reikna dæmi samkvæmt forskrift, herma eftir sýnidæmum, eða fylgjast með eða hlusta á kennara útskýra eitthvað. Og þá er ótalinn sá tími sem fer í hluti sem koma stærðfræðináminu ekki við.
 
@@ -30,9 +30,18 @@ Við viljum að nemendur séu áræðnir og hafi frumkvæði í námi sínu. Vi�
 
 Þegar kennslan gengur út á að nemendur fáist við verðug verkefni þjálfast þeir í því að leggja til í stað þess að taka við. 
 
-## Að kenna með og til þrautalausna
+## Að kenna með og til þrautalausna {#kennathrautir}
 
 Eins og áður er getið hér í kaflanum er nauðsynlegt að brjóta heilann til að læra stærðfræði. Þannig kennum við stærðfræði **með** því að glíma við verðug verkefni. Sum vilja ganga lengra og kenna nemendum að verða betri í því að leysa þrautir, að kenna **til** þrautalausna. 
+
+## Innra verkefni og ytra verkefni {#innra-ytra_verkefni}
+
+Ytra verkefnið er bókstaflega það sem nemendur eru beðnir að gera. Út úr því kemur afurð (e. product).
+
+Innra verkefnið er vitundin (awareness) og skilningurinn sem kennarinn vonar að nemendur muni mæta og þróa með því að vinna verkefnið. Þetta er ferli (e. process). 
+
+Nemendur geta lokið við ytra verkefninð án þess að innra verkefnið náist. Vandinn er því að gera innra verkefnið „skynjanlegt“ fyrir nemendur **án þess að sýna það beint**. Það er ekki hægt að segja nemendum fyrirfram nákvæmlega hvert innra verkefnið er vegna þess að það myndi eyðileggja það. 
+
 
 
 

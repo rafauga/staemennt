@@ -1,6 +1,6 @@
 # Enduruppgötvun með stuðningi (RME) {#rme}
 
-Þær hugmyndir sem ræddar eru hér eru byggðar á vinnu og rannsóknum hollenskra fræðimanna sem kalla nálgun sína „Realistic mathematics education“ (RME). Grunnhugmyndin er að nemendur læri stærðfræði með því að enduruppgötva hana með stuðningi. Vinnu nemenda má greina í tvo fasa (sem oft blandast saman): 
+Þær hugmyndir sem ræddar eru í þessum kafla eru byggðar á vinnu og rannsóknum hollenskra fræðimanna sem kalla nálgun sína „Realistic mathematics education“ (RME). Grunnhugmyndin er að nemendur læri stærðfræði með því að enduruppgötva hana með stuðningi. Vinnu nemenda má greina í tvo fasa (sem oft blandast saman): 
 
 1. **Lárétt stærðfræði** (e. horizontal mathematization): að finna leiðir til að setja fram aðstæður sem eru nemendum raunverulegar og skiljanlegar (þessar leiðir eru nauðsynlega stærðfræðilegar, vegna eðlis viðfangsefna og spurninga).
 1. **Lóðrétt stærðfræði** (e. vertical mathematization): að þróa stærðfræðina sem verður til, stærðfræðilega. Fókusinn færist hér frá tengslum „raunveruleikans“ við stærðfræði, yfir á stærðfræðina sjálfa. 

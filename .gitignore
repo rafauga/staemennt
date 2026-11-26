@@ -21,3 +21,6 @@ id_rsa
 id_rsa.pub
 *.pem
 *.key
+
+/.quarto/
+**/*.quarto_ipynb

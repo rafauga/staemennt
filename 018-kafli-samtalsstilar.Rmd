@@ -1,0 +1,9 @@
+# Samræðuhættir {#samtalsstilar}
+
+Í vinnslu
+
+| Tegund samræðu | Lýsing |
+|---|---|
+| **Uppsöfnunartal, flæðital** | Þátttakendur byggja á jákvæðan en gagnrýnislausan hátt á því sem aðrir hafa sagt.<br>Endurtekningar og  staðfestingar. |
+| **Þras, varnartal** | Ágreiningur og einstaklingsbundnar ákvarðanir.<br>Stutt orðaskipti, fullyrðingar og gagnfullyrðingar. |
+| **Rýnital, leitandi tal** | Þátttakendur byggja á og vinna úr röksemdafærslu hver annars.<br>Andrúmsloftið einkennist af samvinnu fremur en samkeppni.<br>Röksemdafærslan er sýnileg og þáttakendur standa bera ábyrgð á henni.<br>Gagnrýnin og uppbyggileg orðaskipti. Áskoranir eru rökstuddar og aðrar hugmyndir lagðar fram. |

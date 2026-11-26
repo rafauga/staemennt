@@ -1,0 +1,75 @@
+# Samskiptanæm stærðfræðikennsla {#samskiptanaem}
+
+Samskiptanæm stærðfræðikennsla (e. communication responsive mathematics teaching) miðar að því að styðja **alla** nemendur í glímunni við þær málkröfur sem fylgja stærðfræðinámi. Stærðfræði gerir margvíslegar málkröfur til nemenda og annarra notenda. Þar er ekki eingöngu um að ræða orðaforða stærðfræðinnar heldur líka samskiptastíla, röksemdafærslur og útskýringar sem hafa sérstök form og einkenni sem eiga sérstaklega við í stærðfræði og stærðfræðikennslustofum og eru ólíkar því sem á við í hversdagslegu máli eða í öðrum náms- og fræðigreinum. Samskiptanæm stærðfræðikennsla miðar að hugtakaskilningi jafnhliða hæfni til að tjá sig og rökræða um stærðfræði. Þessi kafli er að hluta byggður á efninu [Developing communication responsive mathematics classrooms](https://canvas.ox.ac.uk/courses/293281) hjá Oxford-háskóla. 
+
+## Nokkrar æfingar um stærðfræðilegt tungumál {#nokkrarumtungu}
+
+Nú koma nokkrar æfingar til að vekja hugsun um nokkra fleti stærðfræðilegs tungumáls. 
+
+::: {.exercise #ordanotkun-1 name="Samtengiorð"}
+
+Hér eru nokkrar setningar úr hversdagslegu máli. Veltið fyrir ykkur merkingu orðanna „og“ og „eða“. Þýða þessi orð alltaf það sama? Hvaða álitamál koma upp í ykkar huga? Merking þessara orða fer að skipta töluverðu máli í stærðfræðitextum í framhaldsskóla og síðar. 
+
+1. Jóna tók aukaspyrnu og boltinn fór í netið.
+1. Boltinn fór í netið og Jóna tók aukaspyrnu.
+1. Viltu mjólk eða sykur í kaffið?
+1. Viltu te eða kaffi?
+
+:::
+
+<details class="hint">
+
+<summary>Punktar</summary>
+
+Í fyrstu setningunni virðist „og“ hafa eitthvað að gera með það í hvaða röð hlutir gerast. Önnur setningin er hreinlega skrítin og bendir til þess að það skipti máli hvað er nefnt fyrst í orðasambandinu „X og Y“. Í stærðfræðitexta túlkum við „og“ þannig að röðin skiptir ekki máli. 
+
+Í þriðju setningu myndum við sætta okkur við svarið „já, bæði“ eða „já, hvorutveggja“, svo það virðist innbyggt í „X eða Y“ að bæði X og Y séu með. Í síðustu setningunni væri svarið „já, bæði“ skrítið, við vorum ekki að bjóða upp á þann möguleika. Í stærðfræðitexta túlkum við „eða“ þannig að hvorutveggja sé einn af möguleikunum. 
+
+Þessi dæmi eiga fyrst og fremst að vekja athygli á því að í stærðfræðilegum fræðitexta er búið að negla niður alveg nákvæmlega eina túlkun á mörgum orðum (til dæmis „og“ og „eða“) sem er ólík mörgum túlkunarmöguleikum í hversdagslegu máli. Þetta er til þess að það verði sem allra minnst hætta á að hlutir misskiljist.
+
+</details>
+
+::: {.exercise #ordanotkun-2 name="Orð um brot"}
+
+1. Hvað segirðu þegar þú lest (eða skrifar og segir um leið) $\frac{2}{3}$? 
+Á hvaða merkingar táknsins vekur hvert orðalag athygli? Með öðrum orðum: við notum $\frac{2}{3}$ til að hugsa um margs konar aðstæður og stundum endurspeglast notkunin í orðunum. 
+1. Á prófverkefni var spurningin „Finnið $\frac{1}{3}$ af $12$“. Eitt svar frá nemanda var $11 \frac{2}{3}$. Hvernig komst nemandinn að þessari niðurstöðu? Hvað gerið þið sem kennarar í framhaldinu? 
+
+:::
+
+<details class="hint">
+
+<summary>Punktar</summary>
+
+Um fyrri spurninguna: Við getum til dæmis sagt „tveir þriðju“, „tveir þriðjuhlutar“, „tveir af þremur“, „tveir á móti þremur“, „tveir deilt með þremur“ eða „tveir yfir þremur“. Tveir þriðju leggur áherslu á uppbyggingu brotsins, tvo hluti af gerðinni þriðjuhlutar (sem við getum líka kallað þriðjunga), og á töluna sem táknið vísar til. Tveir af þremur er til dæmis notað í samhengi líkinda og hlutfalla, „í tveim af þremur tilfella“, eða „tveir af hverjum þremur...“. Tveir deilt með þremur leggur áherslu á ferlið, til dæmis þegar fundin er tugabrotsframsetning eða þegar þarf að skipta einhverju á milli fólks. Tveir yfir þremur er svo bein lýsing á tákninu sjálfu.
+
+Um seinni spurninguna: Hér ætti kennarinn að átta sig á því að nemandinn hefur túlkað fyrirmælin sem fyrirmæli um frádrátt. „Takið $\frac{1}{3}$ af $12$, og hvað stendur eftir“. Í fyrsta lagi er þetta tækifæri til samtals um tungumál í stærðfræði og hvað átt er við með ýmis konar orðasamböndum og setningum. Kennarinn getur til dæmis spurt nemandann út í svarið til að staðfesta hvernig það fékkst og hugsanlega spurt í framhaldinu þannig að nemandinn átti sig á upphaflegri ætlun kennarans. Út af fyrir sig bendir svarið til þess að nemandinn hafi þann skilning á brotum sem átti að kanna með spurningunni. Þetta er gott dæmi um það þegar mjög lítils háttar breytileiki í því hvernig er talað hefur mikil áhrif á merkingu. Það er mjög algengt í stærðfræði. Dæmið er fengið úr doktorsritgerð Jónínu Völu Kristinsdóttur [@kristinsdottir2016] þar sem starfandi kennari ræddi við aðra kennara um atvikið. 
+
+</details>
+
+## Fimm stef um samskiptanæma stærðfræðikennslu {#fimmskref}
+
+Hér eru fimm lykilþættir í samskiptanæmri stærðfræðikennslu. Við ættum að hafa þá í huga við skipulagningu, kennslu og í verkefnum. Flest eru þetta atriði sem tilheyra góðri stærðfræðikennslu hvort sem er, en hér er tungumálasjónarhornið í brennidepli.
+
+### Nemendur séu virkir í fjölbreyttum og verðugum málathöfnum {#virkarathafnir}
+
+Í stærðfræði njótum við þess að **útskýra** merkingu hluta, **setja fram** stærðfræðiverkefni og stærðfræðilíkön, **greina sambönd** milli hugtaka og framsetninga, og **rökstyðja** fullyrðingar og **fylgja** rökstuðningi annarra. Þetta eru allt dæmi um verðugar málathafnir í stærðfræði. Nemendur þurfa að taka þátt í slíkum athöfnum með því að tala, hlusta, lesa og skrifa og gagnast betur í því að þróa hugtakaskilning heldur en að fara gegnum orðalista.  
+
+### Festum í sessi stærðfræðileg vinnubrögð sem styðja við beitingu tungumáls {#vinnatungumal}
+
+Kennslustundir gagna oft betur ef nemendur þekkja endurtekið vinnulag og vita til hvers er ætlast. Til eru ýmsar venjur (rútínur) til að styðja og nota í samskiptanæmri stærðfræðikennslu. Til dæmis „einn-tveir-öll“, „talað um tölur“, „unnið í hugsandi kennslustofu“, og fleiri. Aðalatriði er að í öllum þessum venjum séu nemendur undir það búnir að útskýra sín svör út frá hugtökum, rökum og tengslum stærðfræðinnar.   
+
+### Tengjum saman tungumál og framsetningar {#tengjamalogframs}
+
+Í stærðfræði notum við talað og ritað mál, sérstök skrifuð tákn, skýringamyndir, töflur, gröf og fleiri framsetningarhætti. Nemendur koma líka með sínar sérstöku leiðir til að tjá hugmyndir sínar á ólíkum tungumálum. Tengja þarf á milli þessara ólíku framsetninga og tungumála. Tengja þarf milli hversdagslegs máls og stærðfræðilegs máls. Það er ekki bara spurning um tiltekin orð heldur aðrar kröfur um nákvæmni og rökvísi. Það er líka hægt að læra af því að tengja hugmyndir stærðfræðinnar við ólík tungumál sem beina athyglinni að ólíkum eiginleikum sama stærðfræðihugtaks. Algengt er að fólk noti fleiri framsetningarhætti samhliða eða skipti á milli þeirra, en þetta er stundum ekki vel sýnilegt. Kennslan þarf að draga tengingarnar fram.     
+
+### Aukum frekar kröfur um málnotkun og málvitund en að draga úr þeim {#aukakrofurmals}
+
+Notkun tungumáls er grundvallarþáttur í því að læra stærðfræði, hugsa um hana og fást við hana. Því leiðir einföldun mállegra krafna oft til þess að stærðfræðilegt inntak er einfaldað um of eða að dregið sé úr vitsmunalegum kröfum. Þetta getur takmarkað tækifæri nemenda til að læra stærðfræði.
+
+Önnur leið er að beina athygli nemenda að þessum mállegu kröfum svo þeir verði meðvitaðri um þær, til dæmis með því að bera saman stærðfræðilega og mállega uppbyggingu, útskýringar, framsetningar og dæmi. Skoða má orð sem tilheyra sömu orðafjölskyldu, svo sem jöfn, jafna, jafngildi, og ræða hvers konar orð þetta séu. Einnig má bera saman hvernig hversdagsleg orð á borð við „gildi“, „af“ og „eða“ eru notuð í daglegu máli annars vegar og í stærðfræðilegu máli hins vegar.
+
+### Metum að verðleikum þá þekkingu, reynslu og færni sem nemendur koma með {#metaverdleika}
+
+Að meta styrkleika nemenda að verðleikum getur falið í sér að nýta fjölbreytt tungumál þeirra í verkefnavinnu, en einnig að beina sjónum að því sem nemendur geta gert í kennslustundinni. Til dæmis hvernig þeir prófuðu tilvik til að átta sig á spurningu, komu auga á takmörk í breytileika, fylgdu röksemdafærslu, tengdu saman framsetningar eða notuðu eina framsetningu til að skilja aðra, og settu lausn sína vel fram  með táknum. Þetta er í nokkurri andstöðu við viðhorf sem byggja á því að nemendur vanti eitthvað eða séu ekki nógu góðir, til dæmis viðhorf sem beina sjónum að villum eða mishugmyndum (e. misconceptions) nemenda fremur en þeim áskorunum sem felast í að tileinka sér stærðfræðileg hugtök eða aðferðir.
+

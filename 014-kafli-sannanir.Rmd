@@ -2,14 +2,13 @@
 
 Hvernig vitum við að eitthvað sé satt? 
 
-
-```{exercise, exr-hvernigveistu, name="Hvernig vitum við?"}
+::: {#exr-verkefni-breytileika1}
 
 1. Hvernig veistu að ef þú kastar bolta upp í loftið þá muni hann að lokum snúa aftur til jarðar?
-1. Hvernig veistu að sólin muni koma aftur upp á morgun?
-1. Hvernig veistu að ef þú leggur saman tvær oddatölur verði útkoman slétt tala?
+2. Hvernig veistu að sólin muni koma aftur upp á morgun?
+3. Hvernig veistu að ef þú leggur saman tvær oddatölur verði útkoman slétt tala?
 
-```
+:::
 
 <details class="hint">
 
