@@ -1,4 +1,4 @@
-# Verkefni um samhnik {#verkefnisamhnik}
+# Verkefni um sambreytingar {#verkefnisamhnik}
 
 Í þessum kafla eru nokkur verkefni sem hugsuð eru til þess að stuðla að samskiptanæmri stærðfræðikennslu. Nánar tiltekið eru verkefnin hugsuð út frá eftirfarandi atriðum (nánari útfærsla er kynnt síðar í kaflanum):
 
@@ -30,13 +30,12 @@ Vísbendingar um það hvernig hægt er að búa það til:
 1. Bætið við nýjum punkti í skjalið ykkar sem verður alltaf á milli punktanna A og B (hvernig sem maður hreyfir). Skilgreinið hann í orðum og með hnitaframsetningu. Bætið svo við enn öðrum punkti á milli A og B. Og enn öðrum.
 1. Bætið við nýjum punkti í skjalið ykkar sem er þannig að A verður á milli B og nýja punktarins (hvernig sem maður hreyfir).
 
-<details class="hint">
 
-<summary>Punktar</summary>
+::: {.callout-tip title="Athugasemd" collapse="true"}
 
 Eitt og annað.
 
-</details>
+:::
 
 ### Samhnik 2 {#samhnik_2}
 
@@ -47,13 +46,12 @@ Eitt og annað.
 2. Eftir umræður
 * Gefið að minnsta kosti **tvær** nákvæmar lýsingar á því hvernig punkturinn B er háður punktinum A.
 
-<details class="hint">
 
-<summary>Punktar</summary>
+::: {.callout-tip title="Athugasemd" collapse="true"}
 
 Eitthvað um þetta
 
-</details>
+:::
 
 ### Samhnik 3 {#samhnik_3}
 
@@ -73,12 +71,11 @@ Eitthvað um þetta
   * Hvað þarf til þess að geta reiknað út lengd rauða striksins? 
   * Hvernig væri hægt að gera það?
 
-<details class="hint">
-
-<summary>Punktar</summary>
+::: {.callout-tip title="Athugasemd" collapse="true"}
 
 Rauða strikið lýsir mælingu á fjarlægðinni milli punktanna $A$ og $B$. Ef punktarnir eru í venjulegu hnitakerfi og við skilgreinum hnit punktanna með  $A=(x_1,y_1)$ og $B=(x_2,y_2)$ þá erum við að horfa á (framsetningu) á falli $d: \mathbb{R^4} \rightarrow \mathbb{R}$, þar sem $d(x_1,y_1,x_2,y_2)=\sqrt{(x_1-x_2)^2+(y_1-y_2)^2}$ sem er ekkert annað en lengd langhliðar í rétthyrndum þríhyrningi, reiknuð með reglu Pýþagórasar. Í kennslu fer það eftir stigi nemenda hve langt er farið út í formlegar framsetningar með hnitum og föllum. Ungir nemendur geta til dæmis fengist við þetta bara út frá hugtakinu fjarlægð án þess að þurfa að geta reiknað hana út í hnitakerfi. Eldri nemendur geta glímt við að tengja fjarlægðina við Pýþagóras með eða án hnita og enn eldri nemendur geta tengt við hnitakerfið. Í efstu áföngum framhaldsskóla er hægt að skoða formlega framsetningu með fallaskilgreiningu eins og hér að ofan.  
-</details>
+
+:::
 
 ### Samhnik 6 {#samhnik_6}
 
@@ -93,11 +90,10 @@ Rauða strikið lýsir mælingu á fjarlægðinni milli punktanna $A$ og $B$. Ef
 2. Eftir umræður: 
   * (Fyrir nemendur í framhaldsskóla eða háskóla.) Ef fasta línan væri $x$-ás og punkturinn $C$ væri fastur með hnit $(p,q)$, hvernig væri þá hægt að reikna út hnit $B$? 
 
-<details class="hint">
 
-<summary>Punktar</summary>
+::: {.callout-tip title="Athugasemd" collapse="true"}
 
 Punkturinn $B$ er á þeim stað sem er nákvæmlega jafn langt frá $A$ og $C$. Ferillinn sem slóðin myndar er **fleygbogi**. Þetta er raunar upphaflega skilgreiningin á því hvað fleygbogi er: safn þeirra punkta sem hver og einn er í sömu fjarlægð frá gefinni línu (nefnd **stýrilína**) og gefnum punkti (nefndur **brennipunktur**). Ef stýrilínan er $x$-ás í venjulegu hnitakerfi er hægt að lýsa þessu punktasafni með formúlu af gerðinni $y=ax^2+bx+c$. 
 Til þess að finna út rétta formúlu út frá brennipunktinum er hægt að setja upp jöfnu þar sem við látum aðra hlið lýsa fjarlægð brennipunktar frá $(x,0)$ og hina hliðina lýsa fjarlægð brennipunktar frá $(x,y)$. Ef brennipunkturinn er $(p,q)$ fæst með notkun Pýþagórasarreglu og algebruútreikninga formúlan $y=(\frac{1}{2q})x^2-\frac{p}{q}x+\frac{p^2+q^2}{2q}$.  
 
-</details>
+:::

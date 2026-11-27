@@ -53,6 +53,7 @@ format:
       - cosmo
       - brand
     css: styles.css
+    number-sections: true
   pdf:
     documentclass: scrreprt
 
@@ -60,13 +61,22 @@ editor: visual
 
 filters:
   - webr
-
+  
 crossref:
+  sec-prefix: "Kafli"
   fig-title: "Mynd"
+  fig-prefix: "Mynd"
   tbl-title: "Tafla"
+  tbl-prefix: "Tafla"
   eq-prefix: "Jafna"
   exr-title: "Verkefni"
   exr-prefix: "Verkefni"
+  exm-title: "Dæmi"
+  exm-prefix: "Dæmi"
+  thm-title: "Setning"
+  thm-prefix: "Setning"
+  def-title: "Skilgreining"
+  def-prefix: "Skilgreining"
   
 execute:
   echo: false

@@ -2,7 +2,9 @@
 
 Hvernig vitum við að eitthvað sé satt? 
 
-::: {#exr-verkefni-breytileika1}
+::: {#exr-verkefni-satt-hvernig}
+
+## Hvernig veistu?
 
 1. Hvernig veistu að ef þú kastar bolta upp í loftið þá muni hann að lokum snúa aftur til jarðar?
 2. Hvernig veistu að sólin muni koma aftur upp á morgun?
@@ -10,17 +12,14 @@ Hvernig vitum við að eitthvað sé satt?
 
 :::
 
-<details class="hint">
-
-<summary>Vísbending</summary>
-
+::: {.callout-tip title="Athugasemd" collapse="true"}
 Bolti: Ef til vill varð þér hugsað til þyngdarlögmálsins og þekkingar sem þú hefur úr náttúruvísindanámi, en líklegra er að þú hafir einfaldlega margreynt að hlutir falla til jarðar nema þeir séu með einhverja „vél“ eins og hreyfil eða blakandi vængi.  
 
 Sólin á morgun: Hér gæti líka verið þú hafir hugsað til geimvísinda eða þinnar hversdagslegu reynslu alla daga hingað til. Eða þú gætir hafa hugleitt það hvað „á morgun“ þýðir. Kannski felst í orðinu að sólin hljóti að hafa komið upp? Svo ef sólin kæmi ekki upp á venjulegum tíma, þá væri ekki rétt að segja að það yrði komið „á morgun“. 
 
 Tölur: Kannski byggirðu þekkingu þína á reynslu af samlagningu oddatalna (eða gerðir prófanir ef þú hafðir ekki hugsað út í þetta áður). Kannski sástu fyrir þér eitthvað út frá eiginleikum oddatalna sem veldur því að útkoman verður slétt tala. Það er hægt að rökstyðja að þetta hljóti nauðsynlega að vera satt. Grunnhugmyndin er að sérhver oddatala er nákvæmlega einum hærri tala en einhver slétt tala. Fullgerð röksemdafærsla á þessu myndum við kalla sönnun. 
 
-</details>
+:::
 
 ## Hvað er sönnun? {#hvad-er-sonnun}
 

@@ -1,6 +1,6 @@
-# Sköpun og skapandi hugsun í stærðfræðimenntun {#skopun}
+# Sköpun og skapandi hugsun í stærðfræðimenntun {#sec-skopun}
 
-Nemendur geta verið skapandi í stærðfræði. Hér er fyrst og fremst átt við að nemendur séu stærðfræðilega skapandi en ekki að þeir búi til dæmis til söngtexta eða myndlist utan um fyrir fram gefna stærðfræði. Eftirfarandi umfjöllun byggir á grein Coles og Scott (2015), [Planning for the unexpected in the mathematics classroom: An account of teacher and student change. Research in Mathematics Education, 17(2), 128–147.](https://doi.org/10.1080/14794802.2015.1047787) og ...
+Nemendur geta verið skapandi í stærðfræði. Hér er fyrst og fremst átt við að nemendur séu stærðfræðilega skapandi en ekki að þeir búi til dæmis til söngtexta eða myndlist utan um fyrir fram gefna stærðfræði. Eftirfarandi umfjöllun byggir á grein Coles og Scott (2015) [@coles2015] og ...
 
 Það sem getur falist í stærðfræðilegri sköpun eru til dæmis að: 
 

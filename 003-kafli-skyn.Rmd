@@ -23,7 +23,7 @@ Hlutbundið líkan geta verið hlutir, fingur eða skýringarmyndir. Á stigi 2 
 * Ef við reiknum $13-9$ með því að hugsa $13 = 10 + 3$ og notum okkur að $10-9=1$ til að sjá að $13-9 = 10 - 9 + 3 = 1 + 3 = 4$. Önnur leið er að hugsa um að $9 = 10 - 1$ og þá er $13 - 9 = 13 - 10 + 1 = 3 + 1 = 4$.
 * Ef við reiknum $4 \cdot 13 = 2 \cdot 2 \cdot 13 = 2 \cdot 26 = 52$
 
-## Táknskyn (symbol sense)  {#taknskyn}
+## Táknskyn (symbol sense) {#taknskyn}
 
 Með táknskyni er meðal annars átt við:
 

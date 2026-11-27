@@ -1,4 +1,4 @@
-# Breytileiki {#breytileikakenning}
+# Breytileiki {#sec-breytileikakenning}
 
 Breytileikakenningin (e. variation theory) segir að nám felist í því að læra að greina mismun innan námsefnis sem við tókum áður ekki eftir. Við erum því að læra að sjá fyrirbæri á nýjan hátt. Við getum aldrei séð hlut einfaldlega eins og hann er – við sjáum alltaf einhvern þátt hans, eins og í forgrunni á bakgrunni og í samanburði við annað.
 
@@ -16,6 +16,8 @@ Stærðfræðihugtök og setningar (niðurstöður) fela oft í sér að benda �
 
 ::: {#exr-verkefni-breytileika1}
 
+## Hvað breytist og hvað er óbreytt?
+
 Segið um hverja röð hvað breytist og hvað breytist ekki. Undir hvaða hugtök falla öll dæmin (í sama lið)? Hér má nefna nokkur misjafnlega þröng hugtök. Bætið við fleiri dæmum um það sama. Það sem breytist endurspeglar breytileikavídd (hverju má breyta). Bætið svo við dæmum sem falla ekki undir þrengsta hugtakið, með öðrum orðum: búið til dæmi sem fer út fyrir eitthvað sem breytist ekki í þeim dæmum sem gefin eru. Ramminn endurspeglar breytileikamörk (hvernig má breyta).
 
 1.  $\frac{1}{2}, \frac{2}{4}, \frac{3}{6}, \frac{4}{8}$
@@ -27,6 +29,8 @@ Segið um hverja röð hvað breytist og hvað breytist ekki. Undir hvaða hugt�
 :::
 
 ::: {#exr-verkefni-breytileika2}
+
+## Hvar er breytileikinn markvissari?
 
 Hér fara á eftir tvær verkefnaraðir um frádrátt. Reiknið þær og hugleiðið svo hvaða námstækifæri hvor röðin um sig býður upp á. Önnur röðin er hönnuð út frá viðmiðum breytileikakenningar um nám. Hvor skyldi það vera, A eða B?
 

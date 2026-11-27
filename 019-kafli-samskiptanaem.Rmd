@@ -6,7 +6,9 @@ Samskiptanæm stærðfræðikennsla (e. communication responsive mathematics tea
 
 Nú koma nokkrar æfingar til að vekja hugsun um nokkra fleti stærðfræðilegs tungumáls. 
 
-::: {.exercise #ordanotkun-1 name="Samtengiorð"}
+::: {#exr-verkefni-ordanotkun-1}
+
+## Tengiorð
 
 Hér eru nokkrar setningar úr hversdagslegu máli. Veltið fyrir ykkur merkingu orðanna „og“ og „eða“. Þýða þessi orð alltaf það sama? Hvaða álitamál koma upp í ykkar huga? Merking þessara orða fer að skipta töluverðu máli í stærðfræðitextum í framhaldsskóla og síðar. 
 
@@ -17,9 +19,7 @@ Hér eru nokkrar setningar úr hversdagslegu máli. Veltið fyrir ykkur merkingu
 
 :::
 
-<details class="hint">
-
-<summary>Punktar</summary>
+::: {.callout-tip title="Athugasemd" collapse="true"}
 
 Í fyrstu setningunni virðist „og“ hafa eitthvað að gera með það í hvaða röð hlutir gerast. Önnur setningin er hreinlega skrítin og bendir til þess að það skipti máli hvað er nefnt fyrst í orðasambandinu „X og Y“. Í stærðfræðitexta túlkum við „og“ þannig að röðin skiptir ekki máli. 
 
@@ -27,9 +27,13 @@ Hér eru nokkrar setningar úr hversdagslegu máli. Veltið fyrir ykkur merkingu
 
 Þessi dæmi eiga fyrst og fremst að vekja athygli á því að í stærðfræðilegum fræðitexta er búið að negla niður alveg nákvæmlega eina túlkun á mörgum orðum (til dæmis „og“ og „eða“) sem er ólík mörgum túlkunarmöguleikum í hversdagslegu máli. Þetta er til þess að það verði sem allra minnst hætta á að hlutir misskiljist.
 
-</details>
+:::
 
-::: {.exercise #ordanotkun-2 name="Orð um brot"}
+::: {#exr-verkefni-ordanotkun-2}
+
+## Orð um brot
+
+Í þessu verkefni veltum við fyrir okkur muninum á töluðu máli og rithætti um almenn brot. 
 
 1. Hvað segirðu þegar þú lest (eða skrifar og segir um leið) $\frac{2}{3}$? 
 Á hvaða merkingar táknsins vekur hvert orðalag athygli? Með öðrum orðum: við notum $\frac{2}{3}$ til að hugsa um margs konar aðstæður og stundum endurspeglast notkunin í orðunum. 
@@ -37,15 +41,13 @@ Hér eru nokkrar setningar úr hversdagslegu máli. Veltið fyrir ykkur merkingu
 
 :::
 
-<details class="hint">
-
-<summary>Punktar</summary>
+::: {.callout-tip title="Athugasemd" collapse="true"}
 
 Um fyrri spurninguna: Við getum til dæmis sagt „tveir þriðju“, „tveir þriðjuhlutar“, „tveir af þremur“, „tveir á móti þremur“, „tveir deilt með þremur“ eða „tveir yfir þremur“. Tveir þriðju leggur áherslu á uppbyggingu brotsins, tvo hluti af gerðinni þriðjuhlutar (sem við getum líka kallað þriðjunga), og á töluna sem táknið vísar til. Tveir af þremur er til dæmis notað í samhengi líkinda og hlutfalla, „í tveim af þremur tilfella“, eða „tveir af hverjum þremur...“. Tveir deilt með þremur leggur áherslu á ferlið, til dæmis þegar fundin er tugabrotsframsetning eða þegar þarf að skipta einhverju á milli fólks. Tveir yfir þremur er svo bein lýsing á tákninu sjálfu.
 
 Um seinni spurninguna: Hér ætti kennarinn að átta sig á því að nemandinn hefur túlkað fyrirmælin sem fyrirmæli um frádrátt. „Takið $\frac{1}{3}$ af $12$, og hvað stendur eftir“. Í fyrsta lagi er þetta tækifæri til samtals um tungumál í stærðfræði og hvað átt er við með ýmis konar orðasamböndum og setningum. Kennarinn getur til dæmis spurt nemandann út í svarið til að staðfesta hvernig það fékkst og hugsanlega spurt í framhaldinu þannig að nemandinn átti sig á upphaflegri ætlun kennarans. Út af fyrir sig bendir svarið til þess að nemandinn hafi þann skilning á brotum sem átti að kanna með spurningunni. Þetta er gott dæmi um það þegar mjög lítils háttar breytileiki í því hvernig er talað hefur mikil áhrif á merkingu. Það er mjög algengt í stærðfræði. Dæmið er fengið úr doktorsritgerð Jónínu Völu Kristinsdóttur [@kristinsdottir2016] þar sem starfandi kennari ræddi við aðra kennara um atvikið. 
 
-</details>
+:::
 
 ## Fimm stef um samskiptanæma stærðfræðikennslu {#fimmskref}
 

@@ -15,7 +15,7 @@ Við þetta má svo bæta stærðfræðilegri túlkun fyrir lesendur sem hafa l�
 
 ## Sambreytni og óbreytni {#sambreytni-obreytni}
 
-Þegar tvær breytistærðir tengjast og breytast saman eftir einhverri reglu er hægt að tala um **sambreytni**. Þetta samband er til dæmis tjáð með einhverju falli, $y=f(x)$ eða einhverri jöfnu sem lýsir sambandi stærðanna. Þegar um að ræða eitthvert slíkt samband er eitthvað sem breytist ekki, nefnilega reglan sjálf, fallið, eða einhverjar fastar stærðir í jöfnunni. Við getum nefnt þær stærðir **óbreytur**. 
+Þegar tvær breytistærðir tengjast og breytast saman eftir einhverri reglu er hægt að tala um **sambreytni** (e. covariation). Þetta samband er til dæmis tjáð með einhverju falli, $y=f(x)$ eða einhverri jöfnu sem lýsir sambandi stærðanna. Þegar um að ræða eitthvert slíkt samband er eitthvað sem breytist ekki, nefnilega reglan sjálf, fallið, eða einhverjar fastar stærðir í jöfnunni. Við getum nefnt þær stærðir **óbreytur**. 
 
 ### Rétt hlutfall {#rett-hlutfall}
 

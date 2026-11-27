@@ -1,4 +1,4 @@
-# Gagnrýnin hugsun í stærðfræðimenntun {#gagnryni}
+# Gagnrýnin hugsun í stærðfræðimenntun {#sec-gagnryni}
 
 Hvað gæti gagnrýnin nálgun á stærðfræðimenntun falið í sér? Til að hefja leikinn getum við bent á eftirfarandi punkta til skoðunar: 
 

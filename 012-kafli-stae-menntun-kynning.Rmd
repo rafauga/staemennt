@@ -8,14 +8,15 @@ Um allan heim er stærðfræði skólafag. Stjórnvöld, hvort sem þau eru kosi
 
 ## Hvað finnst þér? {#thinar-astaedur}
 
-```{exercise, exr-thinar-astaedur, name="Þínar ástæður"}
+::: {#exr-verkefni-thinar-astaedur}
+
+## Þínar ástæður
 
 Hvaða ástæður eru til að kenna stærðfræði í skólum? Hvaða ástæður eru réttmætar og hverjar ekki? Skrifið hjá ykkur helstu ástæður sem koma upp í hugann. Þegar þú hefur lokið við það geturðu skoðað nokkrar ástæður í punktunum hér að neðan. Þá er rétt að ígrunda og ræða við aðra og mynda sér dýpri sýn. 
-```
 
-<details class="hint">
+:::
 
-<summary>Punktar</summary>
+::: {.callout-tip title="Athugasemd" collapse="true"}
 
 a. Stærðfræði er nauðsynleg fyrir samkeppnishæfni þjóðarinnar.
 a. Stærðfræði er nytsamleg fyrir land, þjóð og heiminn.
@@ -26,7 +27,7 @@ a. Stærðfræði þjálfar hugann.
 a. Stærðfræði geymir dýpstu og öruggustu sannindi heimsins.
 a. Stærðfræði er nauðsynleg fyrir hvern og einn til að fá góða atvinnu.
 
-</details>
+:::
 
 ## Hvernig á að kenna stærðfræði? {#hvernig-stae}
 
@@ -55,21 +56,22 @@ Til er heil grein heimspekinnar sem reynir að svara spurningunni hvað stærðf
 
 ### Hvað er stærðfræði í þínum huga? {#stae-thinum-huga}
 
-```{exercise, exr-stae-thinum-huga, name="Hvað er stærðfræði í þínum huga"}
+::: {#exr-verkefni-stae-thinum-huga}
 
-Hvað er stærðfræði í þínum huga? Hvert er hlutverk stærðfræði fyrir þig, aðra einstaklinga og samfélagið? Skráðu hjá þér þínar hugmyndir áður en þú skoðar punktana. 
-```
+## Hvað er stærðfræði í þínum huga?
 
-<details class="hint">
+Hvað er stærðfræði í þínum huga? Hvert er hlutverk stærðfræði fyrir þig, aðra einstaklinga og samfélagið? Skráðu hjá þér þínar hugmyndir áður en þú skoðar athugasemdina. 
 
-<summary>Punktar</summary>
+:::
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
 
 a. Reikningur
 a. Að setja upp stærðfræðilíkan af raunverulegum aðstæðum til þess að skilja, stjórna og spá fyrir um framvindu
 a. Að rannsaka eðli hugmynda okkar um rými, stærðir, tíma, orsakir, lögmál, regluleika
 a. Samfélag stærðfræðinga, stærðfræðinotenda, óslitinn samræðuþráður í meira en tvö þúsund ár
 
-</details>
+:::
 
 Allt það sem nefnt er hér í athugasemd fellur undir hatt stærðfræðinnar. Og kannski fannst þú eða aðrir samræðufélagar aðrar hliðar hennar. Fyrir marga er stærðfræði fyrst og fremst reikningur.
 

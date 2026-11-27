@@ -4,14 +4,15 @@ Stærðfræðiverkefni (e. mathematical task) er snertipunktur nemenda við stæ
 
 Eins og stundum í þessum nótum reynum við fyrst að gera okkur grein fyrir okkar eigin forhugmyndum og því hvernig við myndum hugsa um hlutina. Mikilvægt er að taka sér smá stund, hugleiða spurningarnar og skrá hjá sér sínar hugleiðingar.
 
-```{exercise, exr-verkefni-tilgangur, name="Til hvers að leysa stærðfræðiverkefni?"}
+::: {#exr-verkefni-tilgangur}
+
+## Til hvers að leysa stærðfræðiverkefni?
 
 Hver er tilgangurinn með því að nemendur leysi stærðfræðiverkefni? Af hverju ættu nemendur að gera það? Af hverju ætti kennari að leggja þau fyrir? 
-```
 
-<details class="hint">
+:::
 
-<summary>Athugasemdir</summary>
+::: {.callout-tip title="Athugasemd" collapse="true"}
 
 Tilgangur stærðfræðiverkefna (eftir allra fyrstu bekki grunnskóla) er almennt alls ekki sá að nemendur læri að leysa tilteknar gerðir af verkefnum sem þeir muni svo þurfa að leysa síðar í lífinu utan skólans.
 
@@ -19,18 +20,19 @@ Samkvæmt bókarkafla McGrane og McCourt (og margra stærðfræðimenntunarfræ�
 
 Í kaflanum eru fleiri tilraunir gerðar til þess að orða það hver tilgangurinn er með stærðfræðiverkefnum og undir lok kaflans birta höfundarnir ítarlegri lista.
 
-</details>
+:::
 
 Stærðfræðiverkefni geta verið af mjög ólíku tagi og ýmsar leiðir hafa verið fundnar upp til að flokka þau. 
 
-```{exercise, exr-verkefnagerd-eigin, name="Þín flokkun"}
+::: {#exr-verkefni-verkefnagerd-eigin}
+
+## Þín flokkun
 
 Hvernig flokkar þú stærðfræðiverkefni, til dæmis ef þú veltir fyrir þér hvort tiltekið verkefni henti tilteknum nemendum? Hvaða aðrar flokkanir gætu verið gagnlegar til að ræða um gerð og eiginleika verkefna? Þú getur til stuðnings þessu verkefni tekið blaðsíðu í einhverri kennslubók sem þú hefur við höndina eða litið á síðuna úr *Skala 3B* hér að neðan.   
-```
 
-<details class="hint">
+:::
 
-<summary>Athugasemdir</summary>
+::: {.callout-tip title="Athugasemd" collapse="true"}
 
 Ein flokkun sem kennarar beita sennilega oft (þó þeir hugsi það ekki sem formlega flokkun) er hvort verkefnið sé *auðvelt* eða *erfitt* (eða þar á milli). Fræðilegri útgáfa af þessu er í römmum um vitsmunalegar kröfur og áskoranir, sem lesa má um á íslensku í grein Jóhanns Arnar Sigurjónssonar og Berglindar Gísladóttur (2020) [@sigurjonsson2020]. Stundum flokkar fólk verkefni í annars vegar *reiknisdæmi* og hins vegar *orðadæmi*. Ein gróf flokkun sem byggir á þeim verkefnum sem raunverulega eru í kennslubókum fyrr og nú er eftirfarandi:
 
@@ -45,45 +47,48 @@ Ein flokkun sem kennarar beita sennilega oft (þó þeir hugsi það ekki sem fo
 
 Höfundar þessarar flokkunar töldu að fjórir síðustu flokkarnir væru sjaldséðir í kennslubókum [@pointon2003].
 
-</details>
+:::
 
 Við skoðum nú eina blaðsíðu með nokkrum verkefnum í [Skala 3B, blaðsíðu 21](https://vefir.mms.is/flettibaekur/namsefni/skali3bnem/?p=22).
 
 <img src="images/Skali_3b_4.20-4.23.png" alt="Skali 3B, bls. 21" width="500"/>
 
-```{exercise, exr-skali3b-21, name="Verkefnagerðir um annars stigs föll"}
+::: {#exr-verkefni-skali3b-21}
+
+## Verkefnagerðir um annars stigs föll
 
 Skoðið verkefnin á bls. 21 í *Skala 3B* og leysið þau sjálf. Flokkið þau svo eftir flokkunum átta hér að ofan. Um hvaða stærðfræðilegu inntaksatriði eru þessi verkefni (greinið eins fínt og þið getið, sem sagt niður í sem flest atriði). 
   
-```
+:::
 
 Í kaflanum eru birt nokkur tól til að greina verkefni. Doyle [@doyle1988]  skiptir verkefnum í fjóra undirþætti: *Útkomu* (e. product), *ferli* (e. process), *gögn* (e. resources) og *ábyrgð* (e. accountability). Útkoman getur verið skrifað svar í bók, tjáð munnlega, á töflu, og svo framvegis. Ferlið getur falist í að nota tilteknar reglur, búa til mismunandi framsetningar, og fleira. Gögnin geta verið kennslubækur, forrit, áþreifanlegir hlutir, samræður og fleira. Ábyrgðin getur verið ólík eftir því hvort lausnirnar hafa miklar afleiðingar (á mikilvægum prófum) eða litlar, hvort nemendur beri saman ábyrgð í hópum eða sem einstaklingar, og svo framvegis. Hér er því ekki verið að tala um verkefnið eins og það birtist á prentuðu blaði eða skjá heldur líka um kennsluna sjálfa og aðstæður. Doyle komst að því í sínum rannsóknum [@doyle1988] að í venjulegum bekkjum snýst verkefnavinnan nánast eingöngu um skilvirka framleiðslu á útkomum. Nemendur keppast við að klára verkefnin og miklu minni áhersla er á samræður, ígrundun, eða vitsmunalega áreynslu. Í kaflanum er á nokkrum stöðum snert á því að það skiptir öllu máli hvað er gert og hvernig þegar við hugsum um verkefni og notum þau í kennslu. Verkefnið sjálft, á blaði eða skjá, ræður ekki úrslitum eitt og sér.  
 
 Watson og Thompson [@watson2015] hafa búið til lista af þeim aðgerðum (e. actions) sem nemendur framkvæma við lausn verkefna af mismunandi gerðum. Þar er reynt að setja í orð hvað það er sem við gerum þegar við iðkum stærðfræði.
 
-```{exercise, exr-stae-adgerdir, name="Hvað gerum við í stærðfræði?"}
+::: {#exr-verkefni-stae-adgerdir}
+
+## Hvað gerum við í stærðfræði?
 
 Hvað gerum við þegar við fáumst við stærðfræði? Kannaðu þinn eigin orða og hugtakaforða! Við erum til dæmis að hugsa um að *flokka*, *bera saman*, *rökstyðja*...   
-```
 
-<details class="hint">
+:::
 
-<summary>Athugasemdir</summary>
+::: {.callout-tip title="Athugasemd" collapse="true"}
 
 Watson og Thompson [@watson2015a] skipta aðgerðum í fimm flokka: *grunnaðgerðir* (e. basic actions), *umbreytandi* (e. transformative), *hugtakasmíði* (e. concept-building), *þrautalausn/sanna/beita* (e. problem-solving, proving, applying) og *þverfaglegar tengingar* (e. interdisciplinary connections). Skoðið nánar á bls. 37 í kafla McGrane og McCourt, eða í kaflanum í [bók Watson og Ohtani](https://link.springer.com/chapter/10.1007/978-3-319-09629-2_5) á bls. 173. Sá kafli, og öll bókin líka, er fáanlegur í opnum aðgangi. 
 
-</details>
+:::
 
 Til þess að gera efnið áþreifanlegt taka McGrane og McCourt dæmi um efnisatriði, inntaksþátt í stærðfræðikennslu: annars stigs jöfnur. Þeir leggja til greiningu á því hverju nemendur eiga að ná tökum á í sambandi við annars stigs jöfnur. Í aðalnámskrá grunnskóla segir ekki mikið um annars stigs jöfnur. Þar stendur þó að nemendur eigi við lok 10. bekkjar að geta fundið skurðpunkta við ása og útskýrt tengsl við þáttun og staðalform fyrir fyrsta og annars stigs margliður. Í stuðningsefninu segir að það geti verið námsmarkmið að nemendur geti fært sig milli töflu, jöfnu og línurits fyrir línuleg og annars stigs föll. Ef námskefnið í *Skala 3B* (sem er hugsuð fyrir 10. bekk) er skoðað sést að það er meira í þessu falið. Í aðalnámskrá fyrir framhaldsskóla (frá 2012) er ekki mikið meira sagt en að nemendur hafi þekkingu á og leikni í meðferð annars stigs jafna. Sé námsefni hins vegar skoðað kemur í ljós að miklu meira er um að ræða.
 
-```{exercise, exr-annarsstigsinntak, name="Inntaksþættir annars stigs jafna"}
+::: {#exr-verkefni-annarsstigsinntak}
+
+## Inntaksþættir annars stigs ferla og annrs stigs jafna
 
 Hvað þurfa nemendur að skilja og vita til að ná hæfni og tökum á annars stigs jöfnum (að svo miklu leyti sem þær eru efni í grunnskóla og í upphafi framhaldsskóla á Íslandi)? 
-```
 
-<details class="hint">
-
-<summary>Athugasemdir</summary>
+:::
+::: {.callout-tip title="Athugasemd" collapse="true"}
 
 Á lista McGrane og McCourt er efst á lista það sama og tekið er fram í íslensku aðalnámskránni fyrir grunnskóla: að nemendur skilji og geti þýtt á milli framsetninga með algebru (jöfnum), töflu og grafs (línurits). Þetta er líklega eitt mikilvægasta þekkingaratriðið í allri grunn- og framhaldsskólastærðfræði. Næst orða þeir í raun og veru tengslin milli jöfnu og grafs: sérhvert hnit á grafinu er tilvik sem gerir jöfnuna sanna, það er að segja ef tölurnar, $x$-hnitið og $y$-hnitið, eru settar inn í jöfnuna fæst út sönn jafna. Fleiri atriði eru:
 
@@ -105,9 +110,12 @@ Fleira má nefna en það fer eftir samhenginu. Til dæmis er á framhaldsskóla
 
 Þá má ræða hvort þekking nemenda á að vera slík að þeir geti reiknað út og teiknað gröf í höndunum eða hvort þeir megi eða eigi að nota stærðfræðiforrit.
 
-</details>
+:::
 
-```{exercise, exr-skali3b-annarsstigsinntak, name="Inntak verkefna um annars stigs föll"}
+::: {#exr-verkefni-skali3b-annarsstigsinntak}
+
+## Inntak verkefna um annars stigs föll
 
 Skoðið verkefnin á bls. 21 í *Skala 3B* aftur og skráið á hvaða þætti þau reyna samkvæmt lista McGrane og McCourt hér að ofan.
-```
+
+:::
