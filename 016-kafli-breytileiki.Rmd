@@ -8,9 +8,9 @@ Samkvæmt breytileikakenningunni er breytileiki *nauðsynlegt skilyrði fyrir n�
 
 > Kenningin sem við tölum fyrir er að við greinum, eða lærum að sjá, það sem er breytilegt. Án breytileika er engin aðgreining, ekkert nám yfirleitt. [@marton2000]
 
-Kenningin rímar vel við merkinguna sem við leggjum í hugtakið [skilning](#skiln-dag-stae).
+Kenningin rímar vel við merkinguna sem við leggjum í hugtakið [skilning](#sec-skiln-dag-stae).
 
-## Breytileiki í stærðfræði {#breytileiki_stae}
+## Breytileiki í stærðfræði {#sec-breytileiki-stae}
 
 Stærðfræðihugtök og setningar (niðurstöður) fela oft í sér að benda á eitthvað sem breytist á meðan annað er óbreytt. John Mason notar hugtökin *breytileikavíddir* (dimensions of possible variation) og *breytileikamörk* (range of permissible change) til að lýsa breytileika [@mason2005]. Hægt er að breyta tilteknum hlutum í einhverju verkefni þannig að það haldi áfram að vera dæmi um það sama, en það fer alltaf eftir því hvað við hugsum um sem „það sama“ í hverju tilfelli (og getur verið mismunandi eftir samhengi). Það getur verið gagnlegt að greina hverju er hægt að breyta (hverjar eru breytileikavíddirnar) og hvernig (hver eru breytileikamörkin) þannig að nákvæmlega sama aðferð virki áfram til að leysa verkefni. Við getum líka beitt þessum hugtökum á stærðfræðileg fyrirbæri út af fyrir sig. Til dæmis eru $5+7=12$ og $4+8=12$ og við getum velt fyrir okkur breytileikavíddum og breytileikamörkum. Hvað breytist og hvað er óbreytt í þessum jöfnum? Hverju má breyta til að fá fram fleiri „eins“ jöfnur? Hvernig?
 

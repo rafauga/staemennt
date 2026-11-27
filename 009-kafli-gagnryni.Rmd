@@ -21,11 +21,11 @@ Hvorutveggja eru merkingar sem eru vissulega tengdar hugtakinu sem orðið gagnr
 
 > Heimspekingarnir hafa aðeins túlkað heiminn á mismunandi hátt. En það sem máli skiptir er að breyta honum.
 
-## Gagnrýni á stærðfræðikennslu {#gagnryni_kennslu}
+## Gagnrýni á stærðfræðikennslu {#sec-gagnryni-kennslu}
 
 Gagnrýnar nálganir á stærðfræðikennslu leiða til dæmis í ljós að stærðfræðikennsla getur valdið persónulegum skaða, getur viðhaldið ójöfnuði með hlutverki sínu sem útilokandi skólafag og hliðvörður inn á ýmsar námsbrautir og starfsferla, og getur með lúmskum hætti stuðlað að ofurvaldi *tæknilegrar rökvísi* (tæknilegrar orðræðu, e. instrumental reason). Tæknileg rökvísi/orðræða gengur út á að sjá og orða alla mannlega starfsemi og tilveru sem verkefnið að finna skilvirkustu og hagkvæmustu leiðirnar að einhverjum markmiðum án þess að hægt sé að ræða um réttmæti markmiðanna sjálfra. Stærðfræði gegnir oft veigamiklu hlutverki vegna þess að skilvirkni og hagkvæmni eru oft reiknuð út með einhverjum hætti, og metin á einhvern mælikværða. Gagnrýni getur þá falist í að afhjúpa forsendur, hagsmuni og valdatengsl sem eru byggð inn í skilgreiningar á breytistærðum, formúlum og mælikvörðum. Stærðfræði getur líka veitt skilaboðum vísindalegt, virðulegt eða fræðilegt yfirbragð, og unnið þannig sem hluti af áróðri. 
 
-## Gagnrýni á stærðfræði {#gagnryni_a_stae}
+## Gagnrýni á stærðfræði {#sec-gagnryni-a-stae}
 
 > Stærðfræðingar munu reyna að sannfæra þig um að fræði þeirra séu samfélaginu gagnleg með því að benda á dæmi þar sem þau komu að gagni, en ekki á dæmi þar sem þau voru tímasóun, eða, það sem verra er, á þau fjölmörgu tilvik þar sem hagnýting stærðfræðinnar hefur haft í för með sér mikinn samfélagslegan kostnað, vegna þess hve fjarri raunveruleikanum fágaðar stærðfræðikenningar eru. (Nassim Taleb)
 
@@ -35,7 +35,7 @@ Við sem vinnum að stærðfræðimenntun viljum þó leggja áherslu á að st�
 
 Ég dreg þetta saman svona: stærðfræði má nota bæði til góðs og ills og hún er notuð bæði til góðs og ills. En það getur verið erfitt fyrir utanaðkomandi að átta sig á því hvort er eða leggja mat á það hvort stærðfræðin (eða tæknin) gerir það sem sagt er að hún geri. Það eru pólítísk og siðferðileg álitamál í því hvernig stærðfræði er notuð, sérstaklega þegar hún er notuð til þess að gefa ákvörðunum það yfirbragð að þær séu einfaldlega stærðfræðilega rétt niðurstaða. Því það eru alltaf einhverjar tilteknar forsendur sem byggt er á og þær eru aldrei sjálfsagðar. Um þær gætu verið réttmæt átök. Stærðfræði er því pólitísk.    
 
-## Stærðfræði sem tæki til að gagnrýna með {#stae_taeki_ryni}
+## Stærðfræði sem tæki til að gagnrýna með {#sec-stae-taeki-ryni}
 
 Opinber umræða, stjórnmál og áróður fela oft í sér stærðfræðilegar upplýsingar, rök og framsetningar. Það má því segja að pólitísk umræða sé stærðfræðileg. Þá er opinber umræða líka oft um málefni sem hægt væri að öðlast betri skilning á með stærðfræði og sá skilningur ætti að geta gefið forsendur fyrir betur undirbyggðum ákvörðunum. En munum engu að síður að varast tæknilega rökvísi: stærðfræði getur ekki gefið okkur neinar vísbendingar um hvað séu rétt og góð markmið. 
 
@@ -64,7 +64,7 @@ Annað dæmi úr loftslagsumræðu þar sem stærðfræðileg þekking getur ski
 
 Eins og gagnrýnir lesendur sjá strax er margt í þessum raunverulegu átakamálum sem stærðfræðin getur ekkert hjálpað með þó að hún geti gefið skýrleika um sumt. Á endanum veltur það á afstöðu okkar til málanna hvort gildi breytistærðanna (tölurnar) og hallatala ferlanna (vaxtarhraði talnanna í tíma) skiptir máli. Lítum við á fólk sem sækir um alþjóðlega vernd sem fólk með mannréttindi eða lítum við á það sem ógn við samfélagið? Viljum við taka áhættuna á því að við í okkar landi komum vel út úr loftslagshamförum meðan önnur þurfi ef til vill að þjást eða farast? Kannski skiptir okkur bara meira máli að halda áfram að auka neyslu okkar? 
 
-## Möguleikar í kennslu {#moguleikar_kennslu}
+## Möguleikar í kennslu {#sec-moguleikar-kennslu}
 
 Renert (2011) lagði fram þrenns konar leiðir í kennslu um/í sjálfbærni: 
 
@@ -74,7 +74,7 @@ Renert (2011) lagði fram þrenns konar leiðir í kennslu um/í sjálfbærni:
 
 Kennaranemar og starfandi kennurar telja oft að þeir geti vel kennt út frá aðhæfingu og jafnvel umbótum, en umbreytingu er erfiðara að sjá fyrir sér. Kannski er ekki vel hægt að stunda svo róttæka kennsluhætti innan opinbers skólakerfis. Kannski þyrftum við að fara að dæmi Greta Thunberg og hætta í skólanum?
 
-## Heimildir {#gagnryni_heimildir}
+## Heimildir {#sec-gagnryni-heimildir}
 
 Barwell, R. (2020). Mathematics and politics? Climate change in the mathematics classroom. Í G. Ineson & H. Povey (Ritstjórar), *Debates in Mathematics Education* (2. útg.) (bls. 197–209).
 

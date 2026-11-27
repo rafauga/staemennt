@@ -1,12 +1,12 @@
-# Gagnreyndar kennsluaðferðir í stærðfræði {#gagnreyndar}
+# Gagnreyndar kennsluaðferðir í stærðfræði {#sec-gagnreyndar}
 
 Eins og nefnt er í fleiri köflum þessa verks, þá er ein togstreita stærðfræðikennslu á milli þess að útskýra fyrir nemendum hvernig eitthvað er og þess að láta nemendur sjálfa átta sig á því hvernig eitthvað er. Utan fræðasviðs stærðfræðimenntunar er ekki óalgengt að fólk freistist til að halda að það sé mögulegt að rannsaka stærðfræðikennsluaðferðir eins og lyf: það sé hægt að bera saman aðferð *A* og aðferð *B* og fá út hvor þeirra virki betur. Stundum eru gerðar stórar rannsóknir með tilraunasniði þar sem reynt er að slembivelja þátttakendur í sinn hvorn hópinn (A eða B), mæla þekkingu eða hæfni í upphafi og svo aftur í lok tilraunar og reiknað út hvort árangur (framfarir) hópanna sé ólíkur og tölfræðilega marktækur. Slíkar tilraunir hafa verið nefndar slembaðar samanburðarrannsóknir á íslensku sem er þýðing á *randomized controlled trial*, oft stytt í *RCT*. Þær eru líka gerðar innan stærðfræðimenntunar en fræðafólk á því sviði hefur þó lært að útkomurnar þarf að túlka með miklum fyrirvörum og þær segja okkur ekki hvernig best sé að kenna stærðfræði.
 
-## Kennsluaðferðir {#kennsluadferdir}
+## Kennsluaðferðir {#sec-kennsluadferdir}
 
 Hvað **er** „kennsluaðferð“? Er hún afmörkuð við eina kennslustund eða hluta úr kennslustund eða á hún við um lengri tímabil? Um þetta hafa höfundar ólíkar skilgreiningar og hugtakið er notað um kennslu og alla þætti hennar til bæði lengri og skemmri tíma. Getur inngrip (kennsluaðferð) falist í einhverju einu sem bætt er inn í aðra kennslu sem er „venjuleg“ að öðru leyti? Hér verður að skilja hugtakið kennsluaðferð út frá hverju samhengi fyrir sig. Þegar rætt er um kennslu til lengri tíma eða almenn prinsipp frekar en tiltekna hluti til að gera í kennslustund er stundum talað um **nálganir** frekar en aðferðir. Einnig er hægt að tala um að byggja upp eða skipuleggja kennsluferli (og þá er opið fyrir að nota saman ólíkar aðferðir.) 
 
-## Nokkrir fyrirvarar {#fyrirvarar}
+## Nokkrir fyrirvarar {#sec-fyrirvarar}
 
 Hvað gæti verið því til fyrirstöðu að fá gagnlegar niðurstöður úr slembuðum samanburðarrannsóknum á kennsluaðferðum í stærðfræði? Mikilvægasta mótbáran er að stærðfræðikennsla er ekki jafn vel afmörkuð athöfn og að taka inn tiltekið lyf samkvæmt einhverri áætlun eða önnur meðferðarúrræði. Það fyrsta sem veldur erfiðleikum er einfaldlega að skilgreina hvað felst í einhverri tiltekinni kennsluaðferð. 
 
@@ -36,7 +36,7 @@ Og það er mjög ólíklegt að lýsing kennsluaðferðar geti orðið nógu n�
 
 Allir þessir punktar hér að ofan ættu að gera okkur meðvituð um að kennsla er ekki eitthvað sem kennari framkvæmir einn heldur er um að ræða tengsl og nemendur hafa áhrif á ferlið. Það eru nemendur sem læra, kennarinn getur ekki gert það fyrir þá. Kennarinn býður nemendum að læra en nemendur eru manneskjur sem hafa frjálsan vilja og þeir geta hafnað náminu á ótal vegu. 
 
-## Nokkrar nefndar aðferðir {#nefndar_adferdir}
+## Nokkrar nefndar aðferðir {#sec-nefndar-adferdir}
 
 Til eru margar aðferðir eða nálganir í kennslu, sumar nánar skilgreindar en aðrar, sumar meira rannsakaðar en aðrar, fyrir misjafnlega afmörkuð efni, aldurshópa og fyrir ólík markmið. Sameiginlegt með þeim er að eftir því sem þær ná til fleiri þátta í kennslunni, eru meira rannsakaðar og árangur er mældur til lengri tíma, þeim mun minni mælist árangursbætingin. Það þýðir ekki að þær séu ekki góðar heldur er kannski frekar merki um nokkra hluti sem gott er að hafa í huga: 
 
@@ -49,7 +49,7 @@ Til eru margar aðferðir eða nálganir í kennslu, sumar nánar skilgreindar e
 
 Hér verða tvær kennsluaðferðir eða kennslunálganir nefndar. Þær eru misjafnlega vítt skilgreindar.
 
-### Stærðfræðikennsla byggð á skilningi barna (e. cognitively guided instruction, CGI) {#CGI}
+### Stærðfræðikennsla byggð á skilningi barna (e. cognitively guided instruction, CGI) {#sec-CGI}
 
 Stærðfræðikennsla byggð á skilningi barna (SKSB) er nálgun sem er vítt skilgreind. Aðferðin felst ekki í nákvæmlega skilgreindum athöfnum eða „kennsluhandriti“ heldur í því að kennarar séu þjálfaðir til að nýta sér innsæi barna og óformlega þekkingu þeirra sem grunn við að styðja við uppbyggingu formlegrar stærðfræðiþekkingar þeirra. Í þessu felst að kennarar læra um það hvernig börn skilja þrautir af mismunandi gerðum og hvernig lausnaleiðir þeirra þróast. Viðamiklar rannsóknir á 9. og 10. áratug 20. aldar sýndu fram á að börn sem fá tækifæri til að leysa þrautir með eigin aðferðum þróa með sér lausnaleiðir á svipaðan hátt. Þegar SKSB er útfærð þurfa kennarar fyrst og fremst að gefa nemendum tækifæri til þess að leysa þrautir og að vera í stöðugu samtali við nemendur (eina, í smærri hópum og með allan hópinn) um lausnaleiðir þeirra. Þetta er ekki gert út í bláinn og einhvern veginn, heldur með hliðsjón af því hvernig stærðfræðihugsun þeirra þróast út frá þeim stigum og viðmiðum sem rannsóknir hafa sýnt að hugsun barna fylgir. Þeir bregðast við hugmyndum nemenda á markvissan hátt til að beina þeim áfram í þessari þróun stærðfræðihugsunar. 
 
@@ -57,7 +57,7 @@ Hér hefur aðeins verið sagt frá útlínum SKSB og rannsóknir benda reyndar 
 
 Hvort sem kennarar hafa tök á að stunda SKSB sem heildstæða aðferð þá geta allir kennarar bætt sig með því að kynna sér hvernig skilningur barna á reikniaðgerðum þróast yfirleitt og með því að átta sig á því að börn koma ekki í skólann án þess að hafa fyrirfram ýmsan skilning og getu til að leysa verkefni og þrautir þar sem reynir á skilning á reikniaðgerðum. Allir góðir kennarar nýta sér þann skilning.
 
-### Bein/stýrð/skýr kennsla (e. Direct Instruction) {#beinkennsla}
+### Bein/stýrð/skýr kennsla (e. Direct Instruction) {#sec-beinkennsla}
 
 Bein kennsla (eða stýrð eða skýr kennsla) getur vísað til lauslega skilins kennslufyrirkomulags þar sem kennarinn útskýrir fyrst efni, þar á eftir æfa nemendur sig á stöðluðum verkefnum og að lokum fást þeir við krefjandi verkefni. Það eru líka til nákvæmari skilgreiningar sem segja fyrir um tiltekna röð efnisatriða, hvernig þau skuli brotin niður, for- og eftir-mat á árangri nemenda, kennarahandrit og fleira. Lykilatriði beinnar kennslu (í þessum skilgreinda skilningi) er að aldrei megi halda áfram með næsta skref í efninu áður en nemendur hafa náð algerum tökum á fyrra skrefi, og að samsett færni sé brotin niður í þætti sem séu þjálfaðir hver fyrir sig. Stundum er eins og kennarar sem telja sig vera að beita beinni kennslu leggi ekki nógu mikla áherslu á að fylgjast vel með því að allir nemendur hafi náð fullkomnum tökum á efnisatriði áður en haldið er áfram og það er líka eins og þeir nái ekki alltaf að fara yfir í að láta nemendur fást við krefjandi verkefni og þrautir eftir að þeir hafa náð tökum á öllum nauðsynlegum þáttum færninnar sem þarf til. 
 

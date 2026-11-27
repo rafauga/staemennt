@@ -1,4 +1,4 @@
-# Um nauðynleg sannindi og tilfallandi sannindi {#naudsyn_venjur}
+# Um nauðynleg sannindi og tilfallandi sannindi {#sec-naudsyn-venjur}
 
 Þessi kafli er byggður á hugmyndum Dave Hewitt [@hewitt1999] um eftirfarandi tvískiptingu: annars vegar það sem er óhjákvæmilegt, það er að segja rökfræðilega nauðsynlegt (e. necessary), og hins vegar það sem er tilfallandi (e. arbitrary).
 

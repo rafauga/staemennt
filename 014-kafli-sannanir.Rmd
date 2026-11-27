@@ -1,4 +1,4 @@
-# Sannanir {#sannanir}
+# Sannanir {#sec-sannanir}
 
 Hvernig vitum við að eitthvað sé satt? 
 
@@ -21,9 +21,9 @@ Tölur: Kannski byggirðu þekkingu þína á reynslu af samlagningu oddatalna (
 
 :::
 
-## Hvað er sönnun? {#hvad-er-sonnun}
+## Hvað er sönnun? {#sec-hvad-er-sonnun}
 
-Paul Lockhart (sem er stærðfræðingur) segir: (sjá meira í kafla [Sorgarsöngur stærðfræðings](#sorgarsongur))
+Paul Lockhart (sem er stærðfræðingur) segir: (sjá meira í kafla [Sorgarsöngur stærðfræðings](#sec-sorgarsongur))
 
 > Sönnun, það er að segja stærðfræðileg röksemdarfærsla, er skáldskapur, ljóð. Markmið hennar er að fullnægja. Falleg sönnun á að útskýra, og hún á að útskýra og vera skýr, djúp og glæsileg.
 

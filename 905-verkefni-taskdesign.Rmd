@@ -1,4 +1,4 @@
-# Greining, aðlögun og gerð stærðfræðiverkefna {#task-design-1}
+# Greining, aðlögun og gerð stærðfræðiverkefna {#sec-task-design-1}
 
 Stærðfræðiverkefni (e. mathematical task) er snertipunktur nemenda við stærðfræði. Fátt hefur meiri áhrif á það hvaða tækifæri nemendur fá til að læra stærðfræði en hvaða stærðfræðiverkefni þeir fást við og hvernig er unnið með þau. Í þessum nótum verður rætt út frá kafla 2, *The role of tasks* í bók McGrane og McCourt (2020) *Mathematical Tasks: The Bridge Between Teaching and Learning*.
 

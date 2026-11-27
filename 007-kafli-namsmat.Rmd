@@ -1,4 +1,4 @@
-# Um námsmat i stærðfræði {#namsmat_kafli}
+# Um námsmat i stærðfræði {#sec-namsmat-kafli}
 
 Hér eru nokkur atriði til umhugsunar úr bók Picciotto og Pemantle, með smávægilegum viðbótarútleggingum:
 

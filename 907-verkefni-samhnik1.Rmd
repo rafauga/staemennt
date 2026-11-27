@@ -1,4 +1,4 @@
-# Verkefni um sambreytingar {#verkefnisamhnik}
+# Verkefni um sambreytingar {#sec-verkefnisamhnik}
 
 Í þessum kafla eru nokkur verkefni sem hugsuð eru til þess að stuðla að samskiptanæmri stærðfræðikennslu. Nánar tiltekið eru verkefnin hugsuð út frá eftirfarandi atriðum (nánari útfærsla er kynnt síðar í kaflanum):
 
@@ -8,9 +8,9 @@
 
 Í þessum kafla, sem ætlaður er kennurum og kennaranemum, eru líka gefnar upplýsingar um möguleg svör nemenda og stærðfræðina sem er að baki. 
 
-## Verkefnin um samhnik {#samhniksverkefnin}
+## Verkefnin um samhnik {#sec-samhniksverkefnin}
 
-### Samhnik 1 {#samhnik_1}
+### Samhnik 1 {#sec-samhnik-1}
 
 <iframe scrolling="no" title="Samhnik 1 - spurningar" src="https://www.geogebra.org/material/iframe/id/q5dYSKxM/width/400/height/333/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/true/ld/false/sdz/true/ctl/false" width="400px" height="333px" style="border:0px;"> </iframe>
 
@@ -37,7 +37,7 @@ Eitt og annað.
 
 :::
 
-### Samhnik 2 {#samhnik_2}
+### Samhnik 2 {#sec-samhnik-2}
 
 <iframe scrolling="no" title="Samhnik 2" src="https://www.geogebra.org/material/iframe/id/tRxXqkJZ/width/400/height/333/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/true/ld/false/sdz/false/ctl/false" width="400px" height="333px" style="border:0px;"> </iframe>
 
@@ -53,15 +53,15 @@ Eitthvað um þetta
 
 :::
 
-### Samhnik 3 {#samhnik_3}
+### Samhnik 3 {#sec-samhnik-3}
 
 <iframe scrolling="no" title="Samhnik 3" src="https://www.geogebra.org/material/iframe/id/KBzrhFUR/width/400/height/263/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false" width="400px" height="263px" style="border:0px;"> </iframe>
 
-### Samhnik 4 {#samhnik_4}
+### Samhnik 4 {#sec-samhnik-4}
 
 <iframe scrolling="no" title="Samhnik 4" src="https://www.geogebra.org/material/iframe/id/zvjm4s8m/width/400/height/263/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false" width="400px" height="263px" style="border:0px;"> </iframe>
 
-### Samhnik 5 {#samhnik_5}
+### Samhnik 5 {#sec-samhnik-5}
 
 <iframe scrolling="no" title="Samhnik 5" src="https://www.geogebra.org/material/iframe/id/VPu26KF5/width/526/height/344/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/false/ctl/false" width="526px" height="344px" style="border:0px;"> </iframe>
 
@@ -77,11 +77,11 @@ Rauða strikið lýsir mælingu á fjarlægðinni milli punktanna $A$ og $B$. Ef
 
 :::
 
-### Samhnik 6 {#samhnik_6}
+### Samhnik 6 {#sec-samhnik-6}
 
 <iframe scrolling="no" title="Samhnik 6" src="https://www.geogebra.org/material/iframe/id/CNh3pzGA/width/526/height/375/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/true/ctl/false" width="526px" height="375px" style="border:0px;"> </iframe>
 
-### Samhnik 7 {#samhnik_7}
+### Samhnik 7 {#sec-samhnik-7}
 
 <iframe scrolling="no" title="Samhnik 7" src="https://www.geogebra.org/material/iframe/id/nBeC3bdS/width/525/height/410/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false" width="525px" height="410px" style="border:0px;"> </iframe>
 

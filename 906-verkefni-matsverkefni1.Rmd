@@ -1,4 +1,4 @@
-# Verkefni til að bera saman {#verkefnisamanbera}
+# Verkefni til að bera saman {#sec-verkefnisamanbera}
 
 Í þessum kafla er hver undirkafli tekin undir mismunandi útgáfur verkefna sem að einhverju leyti eru um sama inntak. Spurningin fyrir lesendur er: hvaða togstreitur er um að ræða þegar verkefni eru samin, til dæmis fyrir námsmat? Hvaða „málamiðlanir“ eru gerðar í hverju tilviki? Markmið fyrir stærðfræðiverkefni geta verið, meðal annars að það sé: 
 
@@ -8,14 +8,14 @@
 * Allir nemendur fá tækifæri til að sýna eitthvað sem þeir kunna eða geta
 * Verkefnið snúist að einhverju leyti um stærðfræðilega röksemdafærslu (ekki bara reikning)
 
-## Línulegar jöfnur {#linulegarjofnur}
+## Línulegar jöfnur {#sec-linulegarjofnur}
 
 a. Finnið $x$ ef $3x+2=14$.
 a. Jafnan $\square x+\square=14$ hefur lausnina $x=4$. Hvaða tölur gætu verið í auðu reitunum? Sýnið þrjú dæmi, fullreiknuð.
 a. Búið til þrjár jöfnur þar sem svarið er $x=4$. Útskýrið hvernig þið gætuð búið til fleiri jöfnur.
 a. Beina línan $y=x-4$ fer gegnum $(4,0)$. Teiknið tvær aðrar beinar línur í hnitakerfið sem fara gegnum $(4,0)$ og skrifið jöfnur þeirra á forminu $y=ax+b$. Hvernig tengjast $a$ og $b$?
 
-## Flatarmál rétthyrnings {#flatarm_retth}
+## Flatarmál rétthyrnings {#sec-flatarm-retth}
 
 a. Finnið flatarmál rétthyrnings með hliðarlengdir $4$ og $6$.
 a. Flatarmál rétthyrnings er $24$. Gefið að minnsta kosti þrjú dæmi um það hverjar hliðarlengdirnar gætu verið. Sýnið fram á að dæmin ykkar séu rétt.

@@ -1,4 +1,4 @@
-# Enduruppgötvun með stuðningi (RME) {#rme}
+# Enduruppgötvun með stuðningi (RME) {#sec-rme}
 
 Þær hugmyndir sem ræddar eru í þessum kafla eru byggðar á vinnu og rannsóknum hollenskra fræðimanna sem kalla nálgun sína „Realistic mathematics education“ (RME). Grunnhugmyndin er að nemendur læri stærðfræði með því að enduruppgötva hana með stuðningi. Vinnu nemenda má greina í tvo fasa (sem oft blandast saman): 
 

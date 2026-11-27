@@ -1,4 +1,4 @@
-# Undirbúningur kennslu og kennsluáætlanir {#lessonplans}
+# Undirbúningur kennslu og kennsluáætlanir {#sec-lessonplans}
 
 Einn mikilvægur þáttur í starfi kennara er undirbúningur fyrir kennslu. En í hverju felst slíkur undirbúningur? Til hvers er hann?
 

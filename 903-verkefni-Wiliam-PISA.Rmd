@@ -1,4 +1,4 @@
-# Samanburður milli landa í stærðfræði {#samanburdur}
+# Samanburður milli landa í stærðfræði {#sec-samanburdur}
 
 Í þessum kafla er unnið með og út frá kafla Dylan Wiliam, *Learning about mathematics teaching from other countries* sem er að finna í bókinni *Debates in Mathematics Education, second edition* sem var ritstýrt af Ineson og Povey 2020.
 

@@ -1,4 +1,4 @@
-# Nokkrar túlkanir á brotum og sambreytni {#brot-hlutfoll}
+# Nokkrar túlkanir á brotum og sambreytni {#sec-brot-hlutfoll}
 
 Við notum brot og ræðar tölur til þess að skilja og leysa ýmiskonar verkefni. Stundum eru þessi fyrirbæri útskýrð með framsetningum eins og sneiðum af hring (pítsusneiðar), á talnalínu, sem jöfn skipting, endurtekinn frádráttur, og margt fleira. Vandinn er að engin ein „áþreifanleg“ framsetning gefur eðlilega merkingu fyrir allar hliðar hugtaksins. Til dæmis: ef brot táknar hluta af pítsu, hvernig útskýrum við margföldun tveggja brota (án þess að skipta um túlkun á því hvað brot er)? 
 Hér eru tekin saman nokkur sjónarhorn eða túlkanir á brotum:
@@ -13,11 +13,11 @@ a. **Tala** (number): ræð tala sem hefur ákveðna staðsetningu á talnalínu
 
 Við þetta má svo bæta stærðfræðilegri túlkun fyrir lesendur sem hafa lært um abstrakt algebru: Gerum ráð fyrir að við höfum mengi talna sem inniheldur margföldunarhlutleysuna $1$ og mengið er þannig að sérhver tala í menginu (nema $0$, ef $0$ tilheyrir menginu) eigi sér margföldunarandhverfu í menginu. Þá getum við litið svo á að $\frac{a}{b}$ tákni $a\cdot b^{-1}$, svo brotið $\frac{a}{b}$ er margfeldi staksins $a$ og margföldunarandhverfu staksins $b$. Önnur leið til að segja það sama er að brotið $\frac{a}{b}$ sé tala, $x$, sem leysir jöfnuna $bx=a$. Hér þarf að bæta því við að mörg pör af tölum geta táknað „sama brotið“: brotin $\frac{a}{b}$ og $\frac{c}{d}$ eru jafngild ef og aðeins ef $ad=bc$. Við sjáum til dæmis að bæði $\frac{3}{4}$ og $\frac{9}{12}$ leysa jöfnuna $4x=3$. 
 
-## Sambreytni og óbreytni {#sambreytni-obreytni}
+## Sambreytni og óbreytni {#sec-sambreytni-obreytni}
 
 Þegar tvær breytistærðir tengjast og breytast saman eftir einhverri reglu er hægt að tala um **sambreytni** (e. covariation). Þetta samband er til dæmis tjáð með einhverju falli, $y=f(x)$ eða einhverri jöfnu sem lýsir sambandi stærðanna. Þegar um að ræða eitthvert slíkt samband er eitthvað sem breytist ekki, nefnilega reglan sjálf, fallið, eða einhverjar fastar stærðir í jöfnunni. Við getum nefnt þær stærðir **óbreytur**. 
 
-### Rétt hlutfall {#rett-hlutfall}
+### Rétt hlutfall {#sec-rett-hlutfall}
 
 Mikilvægt dæmi um sambreytni á grunnskólastigi eru stærðir sem eru **í réttu hlutfalli** hvor við aðra. Dæmi um það kemur fram í forsendum verkefna eins og eftirfarandi.
 
@@ -51,13 +51,13 @@ Að sjálfsögðu geta stærðir tengst á annan hátt en með réttu hlutfalli.
 * Öfugt hlutfall: $x \cdot y$ er fasti, eða $y = \frac{k}{x}$ þar sem $k$ er fasti.  
 * Fastur mismunur: $x - y$ er fasti, eða $y = x - k$ þar sem $k$ er fasti.
 
-### Verkefni um sambreytni {#verkefni-sambreytni}
+### Verkefni um sambreytni {#sec-verkefni-sambreytni}
 
 a. Látum $x$ og $y$ vera í réttu hlutfalli hvor við aðra, $\frac{y}{x}=30$. Hvernig breytist $y$ ef $x$ þrefaldast. Hvernig breytist $y$ ef $x$ hækkar um $10\%$?
 a. Látum $x$ og $y$ vera í öfugu hlutfalli hvor við aðra, $x \cdot y=30$. Hvernig breytist $y$ ef $x$ þrefaldast? Hvernig breytist $y$ ef $x$ hækkar um $10\%$?  
 a. Látum $x$ og $y$ vera með fastan mismun, $x - y = 30$. Hvernig breytist $y$ ef $x$ þrefaldast? Hvernig breytist $y$ ef $x$ hækkar um $10\%$?  
 
-### Bein upplifun af kvikri sambreytni {#ggb-sambreytni_1}
+### Bein upplifun af kvikri sambreytni {#sec-ggb-sambreytni-1}
 
 Stærðfræðiforrit eins og GeoGebra geta verið leið til að nemendur skynji kvika sambreytni. Það þýðir að sjá hvernig breyting á einni stærð hefur áhrif á aðra stærð, um leið. Hér hefur GeoGebruforrit verið fellt inn í textann, og verkefnið er að finna út og setja fram með nákvæmum hætti, hvernig punktarnir eru háðir og hvernig breyting á staðsetningu eins punktar breytir staðsetningu annars punktar. 
 

@@ -1,8 +1,8 @@
-# Talnaskyn, táknskyn, aðgerðaskyn {#skyn}
+# Talnaskyn, táknskyn, aðgerðaskyn {#sec-skyn}
 
 Orðið skyn á hér að fela í sér bæði skilning og skynjun. 
 
-## Talnaskyn (number sense) {#talnaskyn}
+## Talnaskyn (number sense) {#sec-talnaskyn}
 
 Með talnaskyni er meðal annars átt við að hve miklu leyti við getum reiknað í huganum, tengt saman talnastaðreyndir sem við þekkjum og áttað okkur á stæðarsamanburði talna. Ef við höfum gott talnaskyn, höfum við „tengslahugsun“ um tölur og reikning, og notum okkur staðreyndir um tölur og talnasambönd til að leysa verkefni, og við áttum okkur á samanburði talna (líka brota) út frá eiginleikum (en þurfum ekki endilega að „reikna þær út“, sjáum til dæmis að $\frac{9}{14}$ er örugglega stærri tala en $\frac{1}{2}$, vegna þess að $9>7$).
 
@@ -18,12 +18,12 @@ Með talnaskyni er meðal annars átt við að hve miklu leyti við getum reikna
 
 Hlutbundið líkan geta verið hlutir, fingur eða skýringarmyndir. Á stigi 2 er líkanið í huganum -- börnin þurfa ekki lengur að hafa hlutbundna framsetningu á tölu. Það þýðir þó ekki að þau noti ekki til dæmis fingur eða skýringamyndir. Á stigi 3 getum við unnið með tölur á sveigjanlegan hátt og nýtt staðreyndir um tölur og talnasambönd.   
 
-### Dæmi {#daemi-talnaskyn}
+### Dæmi {#sec-daemi-talnaskyn}
 
 * Ef við reiknum $13-9$ með því að hugsa $13 = 10 + 3$ og notum okkur að $10-9=1$ til að sjá að $13-9 = 10 - 9 + 3 = 1 + 3 = 4$. Önnur leið er að hugsa um að $9 = 10 - 1$ og þá er $13 - 9 = 13 - 10 + 1 = 3 + 1 = 4$.
 * Ef við reiknum $4 \cdot 13 = 2 \cdot 2 \cdot 13 = 2 \cdot 26 = 52$
 
-## Táknskyn (symbol sense) {#taknskyn}
+## Táknskyn (symbol sense) {#sec-taknskyn}
 
 Með táknskyni er meðal annars átt við:
 
@@ -39,7 +39,7 @@ Nemendur þurfa að átta sig á því að bókstafir fyrir breytur gegna ólík
 * eru stundum tengdar öðrum breytum
 * hafa stundum eitt tiltekið gildi, en stundum geta þær haft hvaða gildi sem er
 
-### Verkefni um táknskyn nemenda {#verkefni-takn-nemenda}
+### Verkefni um táknskyn nemenda {#sec-verkefni-takn-nemenda}
 
 Nemandi útskýrir stæðuna $2a+8b$ svona: „Ég hugsa mér að $a$ tákni appelsínur og $b$ tákni banana. Þá þýðir stæðan að ég eigi 2 appelsínur og 8 banana.“
 
@@ -47,7 +47,7 @@ Nemandi útskýrir stæðuna $2a+8b$ svona: „Ég hugsa mér að $a$ tákni app
 (b) Nemendur eru nú að vinna út frá stæðunni $2a+8b=20$ þar sem $a$ og $b$ eru náttúrlegar tölur (0, 1, 2, ...). Einn nemandi segir: „Það er ekki hægt að leysa jöfnuna“. Er það rétt hjá honum? 
 (c) Segjum að $a$ og $b$ séu jákvæðar heilar tölur og $a<b$. Leysið ójöfnuna $2a+8b<20$ með sannfærandi (og réttri) röksemdafærslu. 
 
-### Alltaf-stundum-aldrei um tákn {#verkefni-taknskyn}
+### Alltaf-stundum-aldrei um tákn {#sec-verkefni-taknskyn}
 
 Eftirfarandi spurningar reyna á táknskyn með ólíkum hætti. Í hverri línu er fullyrðing sem segja á hvort sé stundum, alltaf eða aldrei sönn. Við höfum áhuga á skilningi svo hér þarf að útskýra *hvers vegna* í sérhverjum lið. Við viljum líka benda á undir hvaða flokk táknskyns hér að ofan hvert dæmi reynir helst á.
 
@@ -65,11 +65,11 @@ Eftirfarandi spurningar reyna á táknskyn með ólíkum hætti. Í hverri línu
 
 Táknskyn er ekki eitthvað sem kemur fljótt eða sjálfkrafa. Það þarf að kenna nemendum að vinna með tákn. 
 
-## Aðgerðaskyn (operation sense) {#adgerda-skyn}
+## Aðgerðaskyn (operation sense) {#sec-adgerda-skyn}
 
 Sameiginlegt með talnaskyni og táknskyni er aðgerðaskyn. Þá er átt við að skilja reikniaðgerðir, ólíka eiginleika þeirra og tengsl þeirra á milli, auk þess að hafa vit á því að nota þær við viðeigandi aðstæður og verkefnum.
 
-### Dæmi {#daemi-adgerdaskyn}
+### Dæmi {#sec-daemi-adgerdaskyn}
 
 Skoðum rununa $5, 8, 11, 14, 17...$ Hvað er í gangi hér?
 
@@ -78,7 +78,7 @@ Skoðum rununa $5, 8, 11, 14, 17...$ Hvað er í gangi hér?
 
 Við viljum meðal annars að nemendur skilji að endurtekna samlagningu má reikna með margföldun, og átti sig á og geti notað dreifiregluna $a(b+c)=ab+ac$ í sinni talnahugsun og hugarreikningi.
 
-### Verkefni: Víxlregla {#verkefni-vixlregla}
+### Verkefni: Víxlregla {#sec-verkefni-vixlregla}
 
 Víxlregla um samlagningu segir að jafnan $a+b = b+a$ sé alltaf sönn. 
 
@@ -87,7 +87,7 @@ Víxlregla um samlagningu segir að jafnan $a+b = b+a$ sé alltaf sönn.
 1. Gildir víxlregla um margföldun? 
 1. Gildir víxlregla um deilingu? 
 
-### Verkefni: Börn leysa verkefni um margföldun {#verkefni-myndband-talnaskyn}
+### Verkefni: Börn leysa verkefni um margföldun {#sec-verkefni-myndband-talnaskyn}
 
 Skoðið greinina [„Ég leysi stundum vandamálið með svona hringjum“ - Hugsun barna um margföldun](https://skolathraedir.is/2021/04/21/eg-leysi-stundum-vandamalid-med-svona-hringjum-hugsun-barna-um-margfoldun/). Beinum athygli okkar að talnaskyni barnanna. 
 
@@ -95,7 +95,7 @@ a. Horfið á Óðin leysa verkefnið „Sólveig keypti 4 poka af gulrótum. Í
 
 a. Horfið á Torfa leysa sama verkefni.  [Youtube-hlekkur](https://youtu.be/OEZPAQegt9o?si=7VloBBZ5PemM2v_u). Hvaða hæfni nýtir hann sér og hvað bendir til þess að talnaskyn hans sé á þessum punkti þróaðra heldur en hjá Óðni? (Hafið vel í huga að við erum ekki að bera saman nemendurna sjálfa heldur einungis hvað kemur fram í þessum tilteknu lausnum.) 
 
-### Verkefni: Að túlka margföldun og deilingu {#verkefni-tulka-margf-deiling}
+### Verkefni: Að túlka margföldun og deilingu {#sec-verkefni-tulka-margf-deiling}
 
 Fyllið fyrst inn í eftirfarandi töflu. Það er búið að gera fyrstu röðina. Skýringamyndir eiga að sýna inntak verkefnisins. Útreikningur á að sýna eina margföldun eða deilingu.
 
@@ -119,20 +119,20 @@ Eftirfarandi er listi af algengum vandræðum. Verkefni ykkar er að útskýra �
 
 Verkefnið er að finna (ásamt fleiri verkefnum og ítarlegum kennsluleiðbeiningum) í kennslueiningunni  [Interpreting Multiplication and Division](https://www.map.mathshell.org/lessons.php?unit=6115&collection=8) á vefnum [Mathematics Assessment Project](https://www.map.mathshell.org/)
 
-### Verkefni: Jafngild brot {#verkefni-jafngild}
+### Verkefni: Jafngild brot {#sec-verkefni-jafngild}
 
 Hvaða heilu tölur má setja inn fyrir bókstafina $x$ og $y$ þannig að brotin verði jafngild?
 
-\[
+$$
  \dfrac{x}{30} = \dfrac{2}{y} 
-\]
+$$
 
 a. Hve mörg jafngild brot er hægt að finna?
 a. Breytið tölunum 2 og 30. Hvaða áhrif hefur það á fjölda jafngildra brota sem hægt er að finna? 
 a. Finnið tvær tölur sem gefa meira en 20 jafngild brot. 
 a. Almenna verkefnið: hvernig getum við sagt, út frá tölunum (sem voru upphaflega 2 og 30) hve mörg jafngild brot við fáum?
 
-### Verkefni: Hraði á hjóli {#verkefni-hradi-hjol}
+### Verkefni: Hraði á hjóli {#sec-verkefni-hradi-hjol}
 
 Þú þarft að hjóla upp hæð, 12 km langan vegarkafla og líka niður hinu megin, sem er líka 12 km langur kafli. Segjum að þú getir hjólað upp hæðina á hraðanum 6 km/klst.
 

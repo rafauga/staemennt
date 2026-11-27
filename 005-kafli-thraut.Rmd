@@ -1,4 +1,4 @@
-# Þrautalausnir og verkefni {#thrautir-verkefni}
+# Þrautalausnir og verkefni {#sec-thrautir-verkefni}
 
 Sígilt sannleikskorn um stærðfræðinám er það að til þess að læra stærðfræði verði fólk að **brjóta heilann**. Stærðfræðinám gengur ekki fyrst og fremst út á að læra að fylgja reikniaðferðum heldur að geta fengist við verkefni sem er ekki augljóst fyrirfram hvernig hægt er að leysa.
 
@@ -22,7 +22,7 @@ Auk þess eru skilgreind hæfniviðmið um Þrautalausnir undir viðmiðum fyrir
 
 Kennarar geta gert margskonar hluti til að auka vægi vinnu með verðugum verkefnum. Sumar kennsluaðferðir eru sérstaklega hannaðar til þess og fela í sér róttækar breytingar frá hefðbundnum kennsluháttum. Ein þeirra, sem hefur náð nokkurri útbreiðslu er **Hugsandi kennslustofa** þar sem nemendum er skipt, sýnilega, í slembna hópa sem vinna saman að lausn verkefna á lóðréttum útstrokanlegum fleti (eins og tússtöflu). Lykilatriði í þeirri kennsluaðferð er að kennari kynni verkefnið fyrst munnlega með nemendum og hugi vel að því að taka saman lausnir og lærdóm af verkefnavinnunni ásamt því að gefa nemendum tíma til að kanna eigin skilning með einstaklingsverkefnum á eftir þessari vinnu. Um þessa aðferð má lesa í stuttri grein, [Hvatt til hugsunar í stærðfræði](https://skolathraedir.is/2019/11/15/hvatt-til-hugsunar-i-staerdfraedi/) og kynna sér svo betur með lestri bókarinnar [Hugsandi skólastofa í stærðfræði – Bók fyrir kennara á öllum skólastigum](https://haskolautgafan.is/en/products/hugsandi-skolastofa-i-staerdfraedi-bok-fyrir-kennara-a-ollum-skolastigum). 
 
-## Eignarhald og tileinkun {#eignarhald}
+## Eignarhald og tileinkun {#sec-eignarhald}
 
 Við segjum að nemandi hafi **tileinkað** sér efni eða **gert það að sínu** ef það hefur **merkingu** fyrir honum. Í því felst að nemandinn skilur ný hugtök í gegnum þau sem hann hafði áður gert að sínum, og að hann sjái að hann hefur, eða hefði getað, uppgötvað þau sjálfur. Hann skilur þau svo vel að hann getur endurbyggt þau þó að hann gleymi þeim. Efnið er orðið eign hans og samofið honum, eins og nemandinn sjálfur sé höfundur efnisins. Á ensku er talað um **ownership** sem þýðir beinlínis **eignarhald**. Það er segin saga að hugmyndir sem maður er höfundur að sjálfur eru fastari í sessi heldur en þær sem maður þiggur frá öðrum. Þess vegna stefnum við að því að nemendur upplifi sjálfa sig sem höfunda stærðfræðinnar sjálfrar eins mikið og mögulegt er. 
 
@@ -30,11 +30,11 @@ Við viljum að nemendur séu áræðnir og hafi frumkvæði í námi sínu. Vi�
 
 Þegar kennslan gengur út á að nemendur fáist við verðug verkefni þjálfast þeir í því að leggja til í stað þess að taka við. 
 
-## Að kenna með og til þrautalausna {#kennathrautir}
+## Að kenna með og til þrautalausna {#sec-kennathrautir}
 
 Eins og áður er getið hér í kaflanum er nauðsynlegt að brjóta heilann til að læra stærðfræði. Þannig kennum við stærðfræði **með** því að glíma við verðug verkefni. Sum vilja ganga lengra og kenna nemendum að verða betri í því að leysa þrautir, að kenna **til** þrautalausna. 
 
-## Innra verkefni og ytra verkefni {#innra-ytra_verkefni}
+## Innra verkefni og ytra verkefni {#sec-innra-ytra-verkefni}
 
 Ytra verkefnið er bókstaflega það sem nemendur eru beðnir að gera. Út úr því kemur afurð (e. product).
 

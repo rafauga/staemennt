@@ -1,8 +1,8 @@
-# Skilningur {#skilning}
+# Skilningur {#sec-skilning}
 
 Hvað er skilningur? Hvað er skilningur í stærðfræði?
 
-## Venslaskilningur og tækniskilningur {#vensla-taekni}
+## Venslaskilningur og tækniskilningur {#sec-vensla-taekni}
 
 Við getum rifjað upp tvígreiningu Richard Skemps í venslaskilning og tækniskilning [@skemp1976]. Í örstuttu máli drögum við þessi hugtök saman:
 
@@ -11,7 +11,7 @@ Við getum rifjað upp tvígreiningu Richard Skemps í venslaskilning og tæknis
 
 Í bók Picciotto og Pemantle er *skilningur* nokkurn veginn það sama og Skemp kallar venslaskilning.
 
-## Skilningur í daglegu máli og í stærðfræði {#skiln-dag-stae}
+## Skilningur í daglegu máli og í stærðfræði {#sec-skiln-dag-stae}
 
 Til frekari dýptar getum við velt fyrir okkur hvað orðið skilningur eiginlega merkir. Í skáldsögu Fríðu Ísberg, *Merking* [@isberg2021] (annað mikilvægt hugtak!) segir:
 
@@ -35,14 +35,19 @@ Við bætum við eftirfarandi (sem geta þó líklega átt við sem sértilfelli
 
 Einn stærsti vandinn við stærðfræðikennslu til skilnings er að það er ómögulegt að veita einhverjum skilning með því einu að útskýra.
 
-## Framsetningar {#framsetningar}
+## Framsetningar {#sec-framsetningar}
+
 Einn skilningurinn á því hvað það er að skilja hugmynd, er maður geti tjáð hana á ólíka vegu til þess að leggja áherslu á ólíkar hliðar þess og geti tengt eða þýtt á milli þessara ólíku birtingarmynda. Eins og sást í listanum hér að ofan notum við hugtakið *framsetning* (e. representation) til að halda utan um þetta. 
 
-### Verkefni um dreifireglu {#verkefni-dreifiregla}
+### Verkefni um dreifireglu {#sec-verkefni-dreifiregla-1}
+
+::: {#exr-verkefni-drefiregla-1}
+
+## Af hverju?
 
 Hugsum okkur spurninguna
 
-> Af hverju er $2(x+3) = 2x + 6$?
+Af hverju er $2(x+3) = 2x + 6$?
 
 Hvaða ályktanir um skilning nemanda getum dregið út frá eftirfarandi „svörum“, og hvernig gætum við brugðist við svörunum til að kanna skilninginn betur:
 
@@ -53,6 +58,8 @@ Hvaða ályktanir um skilning nemanda getum dregið út frá eftirfarandi „sv�
 ```{r reitir, echo=FALSE, fig.cap="Rétthyrningur með reitum af breidd $x$ og $3$ og hæð $2$.", fig.width=6, fig.height=2}
 teikna_reiti(n = 4, m = 3, h = 2)
 ```
+
+:::
 
 Meira um skilning út frá hugmyndinni um að greina sundur, sjá hvað er líkt og hvað ólíkt má finna í kaflanum [Breytileiki](#breytileikakenning).
 

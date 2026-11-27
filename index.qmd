@@ -9,13 +9,13 @@ title: "Nótur um stærðfræðimenntun"
 source("R/figures.R")
 ```
 
-# Um textann {#umtextann}
+# Um textann {#sec-umtextann}
 
 Þetta safn af nótum eða köflum er verk í vinnslu. Nóturnar eru um stærðfræðimenntun, einkum kennslu og nám, og hlutverk stærðfræði í samfélaginu og menntakerfinu. Safnið er ekki skipulagt sem ein heild og margar nóturnar eru í raun og veru stuðningsefni fyrir lestur á öðrum textum (greinum og bókaköflum) og eru skrifaðar jafn óðum eftir þörfum. Þær eru meðal annars hugsaðar sem kennsluefni í námskeiðum um stærðfræðikennslu og -nám við Menntavísindasvið Háskóla Íslands. Þær gætu þó nýst nemendum í öðrum námskeiðum og starfandi kennurum. 
 
 Sumar nóturnar gera ráð fyrir því að lesendur hafi bók Henri Picciotto og Robin Pemantle, *There Is No One Way to Teach Math* [@picciotto2025] til hliðsjónar því það er víða vísað í hana og textarnir eiga meðal annars að þjóna sem stuðningur og dýpkun við lestur og notkun þeirrar bókar. Marga kafla er þó óhætt að lesa sjálfstætt frá bók Picciotto og Pemantle. Svo eru líka aðrir kaflar þar sem gengið er út frá einhverju öðru lesefni, sér í lagi greinasafni sem ritsýrt er af Gwen Ineson og Hilary Povey, *Debates in Mathematics Education* [@ineson2020]. 
 
-## Um lestur og nám {#lestur_nam}
+## Um lestur og nám {#sec-lestur-nam}
 
 Gengið er út frá því að lesendur vinni bæði saman og með kennara, en áhugasamar manneskjur utan slíks samhengis gætu ef til vill nýtt sér textann líka. Nám (að minnsta kosti akademískt bóknám) er virkt ferli sem felur í sér að brjóta heilann, skapa merkingu og eiga í samskiptum. Mikilvægur hluti þess að lesa texta er að eiga í innri samræðum við hann og um hann. Við erum ekki tómt blað þegar við komum að einhverju námsefni. Við höfum alls konar hugmyndir fyrirfram sem stundum eru nefndar *forhugmyndir*. Í náminu felst meðal annars að láta forhugmyndirnar mæta nýjum hugmyndum og endurmóta hugmyndir okkar í ljósi þeirra. Þess vegna eru í þessum nótum ýmis *verkefni* þar sem lesanda er bent á að kanna sínar eigin hugmyndir um efnið sem til umræðu er. Mikilvægt er að hugsa sjálfstætt um spurningarnar og láta til dæmis ekki spjallmenni um að svara þeim. Gagnsemi þessa er mest þegar lesandinn skráir sínar hugleiðingar (í tölvu eða handvirkt). Önnur verkefni reyna svo á það hvort lesandinn hefur raunverulega gert hugmyndir textana að sínum (með sínum eigin áherslum, gagnrýni, tilfinningum og tengingum) og geti notað þær, til dæmis til að leysa stærðfræðiverkefni, greina stærðfræðikennslu eða leggja fram rökstutt álit á kennsluefni. Aftur er ítrekað að til að gagn sé að þarf lesandinn sjálfur að leggja á sig vinnuna en láti ekki vélar eða annað fólk gera það fyrir sig. Mikilvægt er að ljúka öllum verkefnum með fullgerðri lausn, þannig að hver sem er geti lesið og skilið. Ekki síst lesandinn sjálfur seinna þegar hann hefur gleymt því hvað hann var að hugsa. Yfirleitt er þó mjög gagnlegt að ræða lausnir við aðra eftirá og svo er hægt að endurskoða svör sín í ljósi þeirra samskipta. Mörg verkefni eru sett fram á eftirfarandi hátt, með athugasemdum/vísbendingum á eftir sem hægt er að opna með því að smella:
 
@@ -36,7 +36,7 @@ Hvað gerum við þegar við lesum texta? Hvers vegna er mikilvægt að skrifa o
 
 :::
 
-## Notkun bókar og tungumál {#notkun-tungumal}
+## Notkun bókar og tungumál {#sec-notkun-tungumal}
 
 Ég ávarpa lesanda textans ýmist sem nemanda (hann), lesanda (hann), en stundum nota ég „þau“, „öll“, og önnur orð til að gefa til kynna að öll eru velkomin að lesa og læra af þessum texta, og persónur í verkefnatextum geta verið af ólíku kyni.
 
