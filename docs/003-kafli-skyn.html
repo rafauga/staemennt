@@ -283,7 +283,7 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./020-RCTs.html" class="sidebar-item-text sidebar-link">
+  <a href="./020-kafli-RCTs.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Gagnreyndar kennsluaðferðir í stærðfræði</span></span></a>
   </div>
 </li>
@@ -347,24 +347,15 @@ window.Quarto = {
   <ul>
   <li><a href="#sec-talnaskyn" id="toc-sec-talnaskyn" class="nav-link active" data-scroll-target="#sec-talnaskyn"><span class="header-section-number">3.1</span> Talnaskyn (number sense)</a>
   <ul class="collapse">
-  <li><a href="#sec-daemi-talnaskyn" id="toc-sec-daemi-talnaskyn" class="nav-link" data-scroll-target="#sec-daemi-talnaskyn"><span class="header-section-number">3.1.1</span> Dæmi</a></li>
+  <li><a href="#sec-daemi-talnaskyn" id="toc-sec-daemi-talnaskyn" class="nav-link" data-scroll-target="#sec-daemi-talnaskyn"><span class="header-section-number">3.1.1</span> Dæmi um notkun talnaskyns</a></li>
   </ul></li>
   <li><a href="#sec-taknskyn" id="toc-sec-taknskyn" class="nav-link" data-scroll-target="#sec-taknskyn"><span class="header-section-number">3.2</span> Táknskyn (symbol sense)</a>
   <ul class="collapse">
   <li><a href="#sec-verkefni-takn-nemenda" id="toc-sec-verkefni-takn-nemenda" class="nav-link" data-scroll-target="#sec-verkefni-takn-nemenda"><span class="header-section-number">3.2.1</span> Verkefni um táknskyn nemenda</a></li>
-  <li><a href="#sec-verkefni-taknskyn" id="toc-sec-verkefni-taknskyn" class="nav-link" data-scroll-target="#sec-verkefni-taknskyn"><span class="header-section-number">3.2.2</span> Alltaf-stundum-aldrei um tákn</a></li>
   </ul></li>
-  <li><a href="#sec-adgerda-skyn" id="toc-sec-adgerda-skyn" class="nav-link" data-scroll-target="#sec-adgerda-skyn"><span class="header-section-number">3.3</span> Aðgerðaskyn (operation sense)</a>
-  <ul class="collapse">
-  <li><a href="#sec-daemi-adgerdaskyn" id="toc-sec-daemi-adgerdaskyn" class="nav-link" data-scroll-target="#sec-daemi-adgerdaskyn"><span class="header-section-number">3.3.1</span> Dæmi</a></li>
-  <li><a href="#sec-verkefni-vixlregla" id="toc-sec-verkefni-vixlregla" class="nav-link" data-scroll-target="#sec-verkefni-vixlregla"><span class="header-section-number">3.3.2</span> Verkefni: Víxlregla</a></li>
-  <li><a href="#sec-verkefni-myndband-talnaskyn" id="toc-sec-verkefni-myndband-talnaskyn" class="nav-link" data-scroll-target="#sec-verkefni-myndband-talnaskyn"><span class="header-section-number">3.3.3</span> Verkefni: Börn leysa verkefni um margföldun</a></li>
-  <li><a href="#sec-verkefni-tulka-margf-deiling" id="toc-sec-verkefni-tulka-margf-deiling" class="nav-link" data-scroll-target="#sec-verkefni-tulka-margf-deiling"><span class="header-section-number">3.3.4</span> Verkefni: Að túlka margföldun og deilingu</a></li>
-  <li><a href="#sec-verkefni-jafngild" id="toc-sec-verkefni-jafngild" class="nav-link" data-scroll-target="#sec-verkefni-jafngild"><span class="header-section-number">3.3.5</span> Verkefni: Jafngild brot</a></li>
-  <li><a href="#sec-verkefni-hradi-hjol" id="toc-sec-verkefni-hradi-hjol" class="nav-link" data-scroll-target="#sec-verkefni-hradi-hjol"><span class="header-section-number">3.3.6</span> Verkefni: Hraði á hjóli</a></li>
-  </ul></li>
+  <li><a href="#sec-adgerda-skyn" id="toc-sec-adgerda-skyn" class="nav-link" data-scroll-target="#sec-adgerda-skyn"><span class="header-section-number">3.3</span> Aðgerðaskyn (operation sense)</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/rafauga/staemennt/edit/main/003-kafli-skyn.Rmd" class="toc-action"><i class="bi bi-github"></i>Breyta þessari síðu</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/rafauga/staemennt/edit/main/003-kafli-skyn.qmd" class="toc-action"><i class="bi bi-github"></i>Breyta þessari síðu</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -393,25 +384,27 @@ window.Quarto = {
 <h2 data-number="3.1" class="anchored" data-anchor-id="sec-talnaskyn"><span class="header-section-number">3.1</span> Talnaskyn (number sense)</h2>
 <p>Með talnaskyni er meðal annars átt við að hve miklu leyti við getum reiknað í huganum, tengt saman talnastaðreyndir sem við þekkjum og áttað okkur á stæðarsamanburði talna. Ef við höfum gott talnaskyn, höfum við „tengslahugsun“ um tölur og reikning, og notum okkur staðreyndir um tölur og talnasambönd til að leysa verkefni, og við áttum okkur á samanburði talna (líka brota) út frá eiginleikum (en þurfum ekki endilega að „reikna þær út“, sjáum til dæmis að <span class="math inline">\(\frac{9}{14}\)</span> er örugglega stærri tala en <span class="math inline">\(\frac{1}{2}\)</span>, vegna þess að <span class="math inline">\(9&gt;7\)</span>).</p>
 <p>Í rannsóknum á stærðfræðikennslu byggða á skilningi barna (cognitively guided instruction) kemur í ljós:<span class="citation" data-cites="kristinsdottir2021"><a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></span></p>
-<blockquote class="blockquote">
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
 <p>að börn sem fá tækifæri til að leysa þrautir með eigin aðferðum þróa með sér lausnaleiðir sem ákvarðast af fyrri reynslu þeirra og þroskastigi. Þetta ferli er líkt hjá öllum börnum og skiptist í þrjú meginstig:</p>
-</blockquote>
-<blockquote class="blockquote">
 <p>Stig 1 — hlutbundið líkan sem fylgir söguþræði</p>
-</blockquote>
-<blockquote class="blockquote">
 <p>Stig 2 — talning</p>
-</blockquote>
-<blockquote class="blockquote">
 <p>Stig 3 — tengslahugsun og nýting talnastaðreynda</p>
-</blockquote>
+</div>
+</div>
+</div>
 <p>Hlutbundið líkan geta verið hlutir, fingur eða skýringarmyndir. Á stigi 2 er líkanið í huganum – börnin þurfa ekki lengur að hafa hlutbundna framsetningu á tölu. Það þýðir þó ekki að þau noti ekki til dæmis fingur eða skýringamyndir. Á stigi 3 getum við unnið með tölur á sveigjanlegan hátt og nýtt staðreyndir um tölur og talnasambönd.</p>
 <section id="sec-daemi-talnaskyn" class="level3" data-number="3.1.1">
-<h3 data-number="3.1.1" class="anchored" data-anchor-id="sec-daemi-talnaskyn"><span class="header-section-number">3.1.1</span> Dæmi</h3>
-<ul>
-<li>Ef við reiknum <span class="math inline">\(13-9\)</span> með því að hugsa <span class="math inline">\(13 = 10 + 3\)</span> og notum okkur að <span class="math inline">\(10-9=1\)</span> til að sjá að <span class="math inline">\(13-9 = 10 - 9 + 3 = 1 + 3 = 4\)</span>. Önnur leið er að hugsa um að <span class="math inline">\(9 = 10 - 1\)</span> og þá er <span class="math inline">\(13 - 9 = 13 - 10 + 1 = 3 + 1 = 4\)</span>.</li>
-<li>Ef við reiknum <span class="math inline">\(4 \cdot 13 = 2 \cdot 2 \cdot 13 = 2 \cdot 26 = 52\)</span></li>
-</ul>
+<h3 data-number="3.1.1" class="anchored" data-anchor-id="sec-daemi-talnaskyn"><span class="header-section-number">3.1.1</span> Dæmi um notkun talnaskyns</h3>
+<p>Við getum reiknað <span class="math inline">\(13-9\)</span> með því að hugsa <span class="math inline">\(13 = 10 + 3\)</span> og notum okkur að <span class="math inline">\(10-9=1\)</span> til að sjá að</p>
+<p><span class="math display">\[13-9 = 10 - 9 + 3 = 1 + 3 = 4\]</span></p>
+<p>Önnur leið er að hugsa um að <span class="math inline">\(9 = 10 - 1\)</span> og þá er</p>
+<p><span class="math display">\[13 - 9 = 13 - (10 - 1) = 13 - 10 + 1 = 4\]</span> Takið eftir því að í þessari leið værum við að fara eftir reglunni <span class="math inline">\(-(-1) = 1\)</span> (yfirleitt án vitundar um það).</p>
+<p>Annað dæmi væri að reikna <span class="math display">\[4 \cdot 13 = (2 \cdot 2) \cdot 13 = 2 \cdot (2 \cdot 13) = 2 \cdot 26 = 52\]</span> þar sem við nýtum okkur tengireglu um margföldun: <span class="math inline">\(a (bc) = (ab) c\)</span>. Þetta gerir fólk án þess að vera meðvitað um að fylgja þeirri reglu og hugsar það stundum þannig að það sé að helminga aðra töluna (4) í margfeldinu en tvöfalda hina töluna (13) á móti.</p>
 </section>
 </section>
 <section id="sec-taknskyn" class="level2" data-number="3.2">
@@ -432,16 +425,16 @@ window.Quarto = {
 </ul>
 <section id="sec-verkefni-takn-nemenda" class="level3" data-number="3.2.1">
 <h3 data-number="3.2.1" class="anchored" data-anchor-id="sec-verkefni-takn-nemenda"><span class="header-section-number">3.2.1</span> Verkefni um táknskyn nemenda</h3>
-<p>Nemandi útskýrir stæðuna <span class="math inline">\(2a+8b\)</span> svona: „Ég hugsa mér að <span class="math inline">\(a\)</span> tákni appelsínur og <span class="math inline">\(b\)</span> tákni banana. Þá þýðir stæðan að ég eigi 2 appelsínur og 8 banana.“</p>
+<div id="exr-verkefni-takn-nemenda" class="theorem exercise">
+<p><span class="theorem-title"><strong>Verkefni 3.1 (Stæður og breytistærðir)</strong></span> Nemandi útskýrir stæðuna <span class="math inline">\(2a+8b\)</span> svona: „Ég hugsa mér að <span class="math inline">\(a\)</span> tákni appelsínur og <span class="math inline">\(b\)</span> tákni banana. Þá þýðir stæðan að ég eigi 2 appelsínur og 8 banana.“</p>
 <ol type="a">
 <li>Hvað er athugavert við skýringu nemandans? Hvaða aðstæðum gæti stæðan lýst? Útskýrið hvað bókstafirnir (breyturnar) <span class="math inline">\(a\)</span> og <span class="math inline">\(b\)</span> standa fyrir.</li>
 <li>Nemendur eru nú að vinna út frá stæðunni <span class="math inline">\(2a+8b=20\)</span> þar sem <span class="math inline">\(a\)</span> og <span class="math inline">\(b\)</span> eru náttúrlegar tölur (0, 1, 2, …). Einn nemandi segir: „Það er ekki hægt að leysa jöfnuna“. Er það rétt hjá honum?</li>
 <li>Segjum að <span class="math inline">\(a\)</span> og <span class="math inline">\(b\)</span> séu jákvæðar heilar tölur og <span class="math inline">\(a&lt;b\)</span>. Leysið ójöfnuna <span class="math inline">\(2a+8b&lt;20\)</span> með sannfærandi (og réttri) röksemdafærslu.</li>
 </ol>
-</section>
-<section id="sec-verkefni-taknskyn" class="level3" data-number="3.2.2">
-<h3 data-number="3.2.2" class="anchored" data-anchor-id="sec-verkefni-taknskyn"><span class="header-section-number">3.2.2</span> Alltaf-stundum-aldrei um tákn</h3>
-<p>Eftirfarandi spurningar reyna á táknskyn með ólíkum hætti. Í hverri línu er fullyrðing sem segja á hvort sé stundum, alltaf eða aldrei sönn. Við höfum áhuga á skilningi svo hér þarf að útskýra <em>hvers vegna</em> í sérhverjum lið. Við viljum líka benda á undir hvaða flokk táknskyns hér að ofan hvert dæmi reynir helst á.</p>
+</div>
+<div id="exr-verkefni-takn-nemenda" class="theorem exercise">
+<p><span class="theorem-title"><strong>Verkefni 3.2 (Alltaf-stundum-aldrei um tákn)</strong></span> Eftirfarandi spurningar reyna á táknskyn með ólíkum hætti. Í hverri línu er fullyrðing sem segja á hvort sé stundum, alltaf eða aldrei sönn. Við höfum áhuga á skilningi svo hér þarf að útskýra <em>hvers vegna</em> í sérhverjum lið. Við viljum líka benda á undir hvaða flokk táknskyns hér að ofan hvert dæmi reynir helst á.</p>
 <p><strong>Alltaf, stundum eða aldrei satt:</strong></p>
 <ul>
 <li><span class="math inline">\(x+2 &lt; 2x\)</span></li>
@@ -454,42 +447,61 @@ window.Quarto = {
 <li>Ef þú margfaldar þrjár tölur sem standa saman í talnaröðinni (eins og <span class="math inline">\(13\)</span>, <span class="math inline">\(14\)</span> og <span class="math inline">\(15\)</span>) verður útkoman alltaf margfeldi af <span class="math inline">\(6\)</span> (með öðrum orðum: <span class="math inline">\(6\)</span> gengur upp í henni).</li>
 <li>Ef <span class="math inline">\(3\)</span> gengur upp í þversummu tölu þá gengur <span class="math inline">\(3\)</span> gengur upp í tölunni.</li>
 </ul>
+</div>
 <p>Táknskyn er ekki eitthvað sem kemur fljótt eða sjálfkrafa. Það þarf að kenna nemendum að vinna með tákn.</p>
 </section>
 </section>
 <section id="sec-adgerda-skyn" class="level2" data-number="3.3">
 <h2 data-number="3.3" class="anchored" data-anchor-id="sec-adgerda-skyn"><span class="header-section-number">3.3</span> Aðgerðaskyn (operation sense)</h2>
-<p>Sameiginlegt með talnaskyni og táknskyni er aðgerðaskyn. Þá er átt við að skilja reikniaðgerðir, ólíka eiginleika þeirra og tengsl þeirra á milli, auk þess að hafa vit á því að nota þær við viðeigandi aðstæður og verkefnum.</p>
-<section id="sec-daemi-adgerdaskyn" class="level3" data-number="3.3.1">
-<h3 data-number="3.3.1" class="anchored" data-anchor-id="sec-daemi-adgerdaskyn"><span class="header-section-number">3.3.1</span> Dæmi</h3>
-<p>Skoðum rununa <span class="math inline">\(5, 8, 11, 14, 17...\)</span> Hvað er í gangi hér?</p>
+<p>Sameiginlegt með talnaskyni og táknskyni er aðgerðaskyn. Þá er átt við að skilja reikniaðgerðir, ólíka eiginleika þeirra og tengsl þeirra á milli, auk þess að hafa vit á því að nota þær við viðeigandi aðstæður og verkefnum. Við viljum meðal annars að nemendur skilji að endurtekna samlagningu má reikna með margföldun, og átti sig á og geti notað dreifiregluna <span class="math inline">\(a(b+c)=ab+ac\)</span> í sinni talnahugsun og hugarreikningi.</p>
+<div id="exr-verkefni-daemi-adgerdaskyn" class="theorem exercise">
+<p><span class="theorem-title"><strong>Verkefni 3.3 (Runa)</strong></span> Skoðum rununa <span class="math inline">\(5, 8, 11, 14, 17...\)</span> Hvað er gæti verið í gangi hér? Hvernig væri hægt að mynda þessa runu?</p>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Ábending</span>Athugasemd
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Hér er hægt að taka eftir:</p>
 <ul>
-<li>Endurtekin samlagning, <span class="math inline">\(5, 5+3, 5+3+3, ...\)</span> sem hægt er að tjá með margföldun</li>
-<li>Táknað með <span class="math inline">\(5 + 3n\)</span> og tengist framsetningu á línu <span class="math inline">\(y = 3x+5\)</span></li>
+<li>Hver tala eftir fyrstu töluna er 3 hærri en talan á undan.</li>
+<li>Endurtekinni samlagningu, <span class="math inline">\(5, 5+3, 5+3+3, ...\)</span> sem hægt er að tjá með margföldun og tákna með <span class="math inline">\(5 + 3n\)</span> og tengist framsetningu á línu <span class="math inline">\(y = 3x+5\)</span></li>
 </ul>
-<p>Við viljum meðal annars að nemendur skilji að endurtekna samlagningu má reikna með margföldun, og átti sig á og geti notað dreifiregluna <span class="math inline">\(a(b+c)=ab+ac\)</span> í sinni talnahugsun og hugarreikningi.</p>
-</section>
-<section id="sec-verkefni-vixlregla" class="level3" data-number="3.3.2">
-<h3 data-number="3.3.2" class="anchored" data-anchor-id="sec-verkefni-vixlregla"><span class="header-section-number">3.3.2</span> Verkefni: Víxlregla</h3>
-<p>Víxlregla um samlagningu segir að jafnan <span class="math inline">\(a+b = b+a\)</span> sé alltaf sönn.</p>
+<p>Athugið að hér er ekki spurt að því hvernig runan hljóti að halda áfram. Það er alltaf hægt að hugsa sér aðrar reglur en þær sem hér hafa verið nefndar.</p>
+</div>
+</div>
+</div>
+<div id="exr-verkefni-vixlregla" class="theorem exercise">
+<p><span class="theorem-title"><strong>Verkefni 3.4 (Víxlregla)</strong></span> Víxlregla um samlagningu segir að jafnan <span class="math inline">\(a+b = b+a\)</span> sé alltaf sönn.</p>
 <ol type="1">
 <li>Gildir víxlregla um frádrátt? Er hægt að segja eitthvað um tölurnar <span class="math inline">\(a\)</span> og <span class="math inline">\(b\)</span> ef <span class="math inline">\(a-b = b-a\)</span>?</li>
 <li>Er einhver regla á því hvað gerist ef liðum er víxlað í frádrætti? Hvað gerist?</li>
 <li>Gildir víxlregla um margföldun?</li>
 <li>Gildir víxlregla um deilingu?</li>
 </ol>
-</section>
-<section id="sec-verkefni-myndband-talnaskyn" class="level3" data-number="3.3.3">
-<h3 data-number="3.3.3" class="anchored" data-anchor-id="sec-verkefni-myndband-talnaskyn"><span class="header-section-number">3.3.3</span> Verkefni: Börn leysa verkefni um margföldun</h3>
-<p>Skoðið greinina <a href="https://skolathraedir.is/2021/04/21/eg-leysi-stundum-vandamalid-med-svona-hringjum-hugsun-barna-um-margfoldun/">„Ég leysi stundum vandamálið með svona hringjum“ - Hugsun barna um margföldun</a>. Beinum athygli okkar að talnaskyni barnanna.</p>
+</div>
+<div id="exr-verkefni-myndband-talnaskyn" class="theorem exercise">
+<p><span class="theorem-title"><strong>Verkefni 3.5 (Börn leysa verkefni um margföldun)</strong></span> Skoðið greinina <a href="https://skolathraedir.is/2021/04/21/eg-leysi-stundum-vandamalid-med-svona-hringjum-hugsun-barna-um-margfoldun/">„Ég leysi stundum vandamálið með svona hringjum“ - Hugsun barna um margföldun</a>. Beinum athygli okkar að talnaskyni barnanna.</p>
 <ol type="a">
 <li><p>Horfið á Óðin leysa verkefnið „Sólveig keypti 4 poka af gulrótum. Í hverjum poka voru 6 gulrætur. Hvað keypti Sólveig margar gulrætur samtals?“ <a href="https://youtu.be/rqlU-PLoxOs?si=U6lG57jxB6EKkLsn">Youtube-hlekkur</a>. Gerið grein fyrir talnaskyni og aðgerðaskyni í lausn Óðins. Til dæmis: Hvaða talnasambönd þekkir hann og hvaða eiginleika margföldunar og samlagningar nýtir hann sér?</p></li>
 <li><p>Horfið á Torfa leysa sama verkefni. <a href="https://youtu.be/OEZPAQegt9o?si=7VloBBZ5PemM2v_u">Youtube-hlekkur</a>. Hvaða hæfni nýtir hann sér og hvað bendir til þess að talnaskyn hans sé á þessum punkti þróaðra heldur en hjá Óðni? (Hafið vel í huga að við erum ekki að bera saman nemendurna sjálfa heldur einungis hvað kemur fram í þessum tilteknu lausnum.)</p></li>
 </ol>
-</section>
-<section id="sec-verkefni-tulka-margf-deiling" class="level3" data-number="3.3.4">
-<h3 data-number="3.3.4" class="anchored" data-anchor-id="sec-verkefni-tulka-margf-deiling"><span class="header-section-number">3.3.4</span> Verkefni: Að túlka margföldun og deilingu</h3>
-<p>Fyllið fyrst inn í eftirfarandi töflu. Það er búið að gera fyrstu röðina. Skýringamyndir eiga að sýna inntak verkefnisins. Útreikningur á að sýna eina margföldun eða deilingu.</p>
+</div>
+<div id="exr-verkefni-tulka-margf-deiling" class="theorem exercise">
+<p><span class="theorem-title"><strong>Verkefni 3.6 (Að túlka margföldun og deilingu (brota))</strong></span> Fyllið fyrst inn í eftirfarandi töflu. Það er búið að gera fyrstu röðina. Skýringamyndir eiga að sýna inntak verkefnisins. Útreikningur á að sýna eina margföldun eða deilingu.</p>
+<div id="tbl-taflabrota" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-taflabrota-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tafla&nbsp;3.1: Tafla með ólíkum framsetningum
+</figcaption>
+<div aria-describedby="tbl-taflabrota-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -508,7 +520,7 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td><strong>1.</strong> Ég kaupi þrjár samstæður (fernur) af fjórum jógúrtdollum. Hve margar dollur af jógúrt kaupi ég alls?</td>
-<td>Ég reikna þrjá hópa af fjórum.<br><br><img src="images/4x3_box.png" alt="Þrjár fernur með fjórum jógúrtum í hverri" width="180"></td>
+<td>Ég reikna þrjá hópa af fjórum.<br><br><img src="images/4x3_box.png" alt="Þrjár fernur með fjórum jógúrtum í hverri" width="180" class="figure-img"></td>
 <td>3 × 4<br>eða<br>4 × 3</td>
 <td><strong>12</strong></td>
 </tr>
@@ -538,6 +550,9 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
+</div>
+</figure>
+</div>
 <p>Eftirfarandi er listi af algengum vandræðum. Verkefni ykkar er að útskýra í hverju vandræðin felast, og stinga upp á spurningum eða vísbendingum fyrir nemanda sem lendir í vandanum.</p>
 <ol type="1">
 <li>Nemandinn reiknar <span class="math inline">\(5 \div 2\)</span> í spurningu 2.</li>
@@ -548,11 +563,10 @@ window.Quarto = {
 <li>Nemandinn á erfitt með að gera skýringamynd.</li>
 <li>Nemandinn klárar verkefnið og þarf útvíkkun og áskorun.</li>
 </ol>
-<p>Verkefnið er að finna (ásamt fleiri verkefnum og ítarlegum kennsluleiðbeiningum) í kennslueiningunni <a href="https://www.map.mathshell.org/lessons.php?unit=6115&amp;collection=8">Interpreting Multiplication and Division</a> á vefnum <a href="https://www.map.mathshell.org/">Mathematics Assessment Project</a></p>
-</section>
-<section id="sec-verkefni-jafngild" class="level3" data-number="3.3.5">
-<h3 data-number="3.3.5" class="anchored" data-anchor-id="sec-verkefni-jafngild"><span class="header-section-number">3.3.5</span> Verkefni: Jafngild brot</h3>
-<p>Hvaða heilu tölur má setja inn fyrir bókstafina <span class="math inline">\(x\)</span> og <span class="math inline">\(y\)</span> þannig að brotin verði jafngild?</p>
+<p>Verkefnið er að finna (ásamt fleiri verkefnum og ítarlegum kennsluleiðbeiningum) í kennslueiningunni <a href="https://www.map.mathshell.org/lessons.php?unit=6115&amp;collection=8">Interpreting Multiplication and Division</a> á vefnum <a href="https://www.map.mathshell.org/">Mathematics Assessment Project</a>.</p>
+</div>
+<div id="exr-verkefni-jafngild" class="theorem exercise">
+<p><span class="theorem-title"><strong>Verkefni 3.7 (Jafngild brot)</strong></span> Hvaða heilu tölur má setja inn fyrir bókstafina <span class="math inline">\(x\)</span> og <span class="math inline">\(y\)</span> þannig að brotin verði jafngild?</p>
 <p><span class="math display">\[
 \dfrac{x}{30} = \dfrac{2}{y}
 \]</span></p>
@@ -562,23 +576,22 @@ window.Quarto = {
 <li>Finnið tvær tölur sem gefa meira en 20 jafngild brot.</li>
 <li>Almenna verkefnið: hvernig getum við sagt, út frá tölunum (sem voru upphaflega 2 og 30) hve mörg jafngild brot við fáum?</li>
 </ol>
-</section>
-<section id="sec-verkefni-hradi-hjol" class="level3" data-number="3.3.6">
-<h3 data-number="3.3.6" class="anchored" data-anchor-id="sec-verkefni-hradi-hjol"><span class="header-section-number">3.3.6</span> Verkefni: Hraði á hjóli</h3>
-<p>Þú þarft að hjóla upp hæð, 12 km langan vegarkafla og líka niður hinu megin, sem er líka 12 km langur kafli. Segjum að þú getir hjólað upp hæðina á hraðanum 6 km/klst.</p>
+</div>
+<div id="exr-verkefni-hradi-hjol" class="theorem exercise">
+<p><span class="theorem-title"><strong>Verkefni 3.8 (Hraði á hjóli)</strong></span> Þú þarft að hjóla upp hæð, 12 km langan vegarkafla og líka niður hinu megin, sem er líka 12 km langur kafli. Segjum að þú getir hjólað upp hæðina á hraðanum 6 km/klst.</p>
 <ol type="a">
 <li>Ef þú hjólar niður á hraðanum 20 km/klst, hve lengi ertu að hjóla alla leiðina?</li>
 <li>Hve hratt þarftu að hjóla niður hinu megin til þess að meðalhraði þinn verði 12 km/klst alla leiðina?</li>
 <li>Ef þú hjólar upp á hraðanum <span class="math inline">\(x\)</span> km/klst og niður á hraðanum <span class="math inline">\(y\)</span> km/klst, hve lengi ertu þá á leiðinni og hver er meðalhraði þinn?</li>
 </ol>
+</div>
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
 <div id="ref-kristinsdottir2021" class="csl-entry" role="listitem">
-Kristinsdóttir, Jónína Vala, Guðbjörg Pálsdóttir, og Ólöf Björg Steinþórsdóttir. <span>„<span>„Ég leysi stundum vandamálið með svona hringjum“ - Hugsun barna um margföldun</span>“</span>, <em>Skólaþræðir</em>, 2021.
+Jónína Vala Kristinsdóttir, Guðbjörg Pálsdóttir, og Ólöf Björg Steinþórsdóttir. <span>„<span>„Ég leysi stundum vandamálið með svona hringjum“ - Hugsun barna um margföldun</span>“</span>, <em>Skólaþræðir</em>, 2021.
 </div>
 </div>
-</section>
 </section>
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr>
@@ -1081,4 +1094,4 @@ Kristinsdóttir, Jónína Vala, Guðbjörg Pálsdóttir, og Ólöf Björg Stein�
 
 
 
-<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/rafauga/staemennt/edit/main/003-kafli-skyn.Rmd" class="toc-action"><i class="bi bi-github"></i>Breyta þessari síðu</a></li></ul></div></div></div></footer></body></html>
+<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/rafauga/staemennt/edit/main/003-kafli-skyn.qmd" class="toc-action"><i class="bi bi-github"></i>Breyta þessari síðu</a></li></ul></div></div></div></footer></body></html>

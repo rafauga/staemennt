@@ -1,0 +1,68 @@
+# Gagnreyndar kennsluaðferðir í stærðfræði {#sec-gagnreyndar}
+
+Eins og nefnt er í fleiri köflum þessa verks, þá er ein togstreita stærðfræðikennslu á milli þess að útskýra fyrir nemendum hvernig eitthvað er og þess að láta nemendur sjálfa átta sig á því hvernig eitthvað er. Utan fræðasviðs stærðfræðimenntunar er ekki óalgengt að fólk freistist til að halda að það sé mögulegt að rannsaka stærðfræðikennsluaðferðir eins og lyf: það sé hægt að bera saman aðferð *A* og aðferð *B* og fá út hvor þeirra virki betur. Stundum eru gerðar stórar rannsóknir með tilraunasniði þar sem reynt er að slembivelja þátttakendur í sinn hvorn hópinn (A eða B), mæla þekkingu eða hæfni í upphafi og svo aftur í lok tilraunar og reiknað út hvort árangur (framfarir) hópanna sé ólíkur og tölfræðilega marktækur. Slíkar tilraunir hafa verið nefndar slembaðar samanburðarrannsóknir á íslensku sem er þýðing á *randomized controlled trial*, oft stytt í *RCT*. Þær eru líka gerðar innan stærðfræðimenntunar en fræðafólk á því sviði hefur þó lært að útkomurnar þarf að túlka með miklum fyrirvörum og þær segja okkur ekki hvernig best sé að kenna stærðfræði.
+
+## Kennsluaðferðir {#sec-kennsluadferdir}
+
+Hvað **er** „kennsluaðferð“? Er hún afmörkuð við eina kennslustund eða hluta úr kennslustund eða á hún við um lengri tímabil? Um þetta hafa höfundar ólíkar skilgreiningar og hugtakið er notað um kennslu og alla þætti hennar til bæði lengri og skemmri tíma. Getur inngrip (kennsluaðferð) falist í einhverju einu sem bætt er inn í aðra kennslu sem er „venjuleg“ að öðru leyti? Hér verður að skilja hugtakið kennsluaðferð út frá hverju samhengi fyrir sig. Þegar rætt er um kennslu til lengri tíma eða almenn prinsipp frekar en tiltekna hluti til að gera í kennslustund er stundum talað um **nálganir** frekar en aðferðir. Einnig er hægt að tala um að byggja upp eða skipuleggja kennsluferli (og þá er opið fyrir að nota saman ólíkar aðferðir.)
+
+## Nokkrir fyrirvarar {#sec-fyrirvarar}
+
+Hvað gæti verið því til fyrirstöðu að fá gagnlegar niðurstöður úr slembuðum samanburðarrannsóknum á kennsluaðferðum í stærðfræði? Mikilvægasta mótbáran er að stærðfræðikennsla er ekki jafn vel afmörkuð athöfn og að taka inn tiltekið lyf samkvæmt einhverri áætlun eða önnur meðferðarúrræði. Það fyrsta sem veldur erfiðleikum er einfaldlega að skilgreina hvað felst í einhverri tiltekinni kennsluaðferð.
+
+- Hvaða *inntak* á að kenna? Hvaða reglur, hvaða aðferðir, hvaða hugtök, hvers konar verkefni, hvað teljast góðar eða réttar lausnir...
+- Hvernig á kennari að bregðast við mismunandi hegðun, spurningum, mistökum, tillögum, hugmyndum frá nemendum? Er búið að ákveða það?
+- Hvernig er kennslustofan skipulögð? Hvar eru sæti, borð, töflur, hvar eru nemendur, hvar er kennari, hvaða gögn eru notuð, hvaða tækni (tölvur, reiknivélar,...)? Á að skipta nemendum eftir getu á einhvern hátt?
+- Hvað með heimanám? Er sagt hvernig því er hagað? Hvað með samskipti við foreldra?
+- Hvers konar tengsl á kennari að hafa við nemendur? Á hann að þekkja hópinn vel fyrirfram eða ekkert? Á hann að sýna þeim virðingu (hvernig?), á hann að beita húmor, á hann að vera strangur?
+- Hvert er markmið aðferðarinnar út frá gildum stærðfræðinnar? Er markmiðið að auka hugtakaskilning, að auka færni í tilteknum reikniaðferðum, að auka hæfni í stærðfræðilegri rökhugsun, að auka hæfni í stærðfræðilegri tjáningu, ritaðri eða munnlegri, að auka getu til að búa til stærðfræðileg líkön, að auka yfirfærslugetu (að geta notað stærðfræði á nýjum sviðum), að auka skilning á uppbyggingu stærðfræðinnar, að auka áhuga á stærðfræði, að auka ánægju í stærðfræðitímum?
+- Hvers konar meðferð fær samanburðarhópurinn? Hvaða kennsluaðferð er beitt til þess að ná nákvæmlega sömu markmiðum en er samt ekki sama aðferðin?
+- Ein kennsluaðferð felur yfirleitt í sér marga þætti. Hvernig ætlum við að álykta út frá niðurstöðum hvaða þættir það eru sem skipta máli og bæta árangur?
+
+Þegar aðferðin hefur verið skilgreind standa eftir önnur vandamál, eins og að tryggja að „allt annað“ sé sambærilegt. Eru kennararnir jafn góðir (hafa þeir sambærilega þekkingu og reynslu, eru þeir jafn áhugasamir, starfa þeir í jafn vel stöddum skólum). Ef það er tryggt, hvernig er tryggt að kennararnir fari eftir þeim aðferðum sem fyrir þá er lagt? Ef rannsóknir eru til lengri tíma flækist málið svo enn meira. Nemendur koma og fara úr skólum og það sama á við um kennara. Stefnum er líka breytt, stjórnendur geta ákveðið að hætta að taka þátt eða skorið niður stuðning sem gert er ráð fyrir. Og ef allt væri þrátt fyrir allt nógu vel tryggt, og hópur *A* nær meiri framförum en hópur *B*, hvernig er þá hægt að útiloka að ástæðurnar geti falið í sér:
+
+- Að kennarar í *A* hafi orðið betri vegna þess að þeir fengu einhverja aukamenntun eða þjálfun í ferlinu sem hefði líka gert þá betri sem kennara í samanburðarhópinum.
+- Að kennsluefnið hafi verið betra á einhvern hátt sem er ekki endilega tengdur aðferðinni sem slíkri.
+- Að kennararnir hafi kennt betur vegna áhuga og eldmóði á því að gera eitthvað nýtt en það sé ekki endilega tengd þessari tilteknu aðferð.
+
+Ef við samþykkjum að öll ofangreind atriði séu vel afgreidd og sannfærandi stendur enn margt eftir: til dæmis gæti aðferðin bent til þess að tiltekin aðferð virki betur en önnur til að auka getu 11 ára nemenda til að margfalda saman náttúrlegar tölur. (Lítum burt frá öllum efasemdum um ólíka nemendahópa og ólík markmið með stærðfræði og hvort um er að ræða árangur sem dugar til lengri tíma). Hvað gæti þessi niðurstaða sagt okkur um það hvernig vænlegt væri að kenna nemendum að leysa jöfnur? Það er ákaflega margt sem skiptir máli um nákvæmlega hvaða efni verið er að kenna í stærðfræði.
+
+Og það er mjög ólíklegt að lýsing kennsluaðferðar geti orðið nógu nákvæm til að segja kennara hvað hann á svo að gera í kennslunni:
+
+- Hvernig á kennari að taka eftir því hvort og hvaða nemendur þurfa annað sýnidæmi eða áþreifanlegt dæmi um hugtak?
+- Hvernig veit hann hvort það borgar sig að útskýra eitthvað eða leggja fram nýja spurningu sem myndi hjálpa nemendum áfram?
+- Hvenær er gott að nemendur fái aðeins að sitja með óvissu eða heilabrot?
+- Hvenær er sniðugt að ræða óvæntar hugmyndir eða aðferðir nemenda?
+
+Allir þessir punktar hér að ofan ættu að gera okkur meðvituð um að kennsla er ekki eitthvað sem kennari framkvæmir einn heldur er um að ræða tengsl og nemendur hafa áhrif á ferlið. Það eru nemendur sem læra, kennarinn getur ekki gert það fyrir þá. Kennarinn býður nemendum að læra en nemendur eru manneskjur sem hafa frjálsan vilja og þeir geta hafnað náminu á ótal vegu.
+
+## Nokkrar nefndar aðferðir {#sec-nefndar-adferdir}
+
+Til eru margar aðferðir eða nálganir í kennslu, sumar nánar skilgreindar en aðrar, sumar meira rannsakaðar en aðrar, fyrir misjafnlega afmörkuð efni, aldurshópa og fyrir ólík markmið. Sameiginlegt með þeim er að eftir því sem þær ná til fleiri þátta í kennslunni, eru meira rannsakaðar og árangur er mældur til lengri tíma, þeim mun minni mælist árangursbætingin. Það þýðir ekki að þær séu ekki góðar heldur er kannski frekar merki um nokkra hluti sem gott er að hafa í huga:
+
+- Ótal margt annað hefur áhrif á stærðfræðinám heldur en kennsla í stærðfræðitímum. Stærðfræðitímar eru lítið brot af tilverunni. Nemendur hafa um margt annað að hugsa og fást og hafa misjafnar aðstæður.
+- Hægt er að framkvæma skilgreinda kennsluaðferð misjafnlega vel.
+- Stærðfræðikennsla á sér árþúsunda langa sögu og meira en hálfa öld af rannsóknum í stærðfræðimenntun. Kennsluaðferðir eiga yfirleitt eitthvað sameiginlegt og eitthvað sameiginlegt með góðri stærðfræðikennslu burt séð frá tilteknum skilgreindum aðferðum.
+- Stundum hefur ný aðferð góð áhrif fyrst um sinn vegna þess að það fæst aukin kraftur við að prófa nýjungar en svo dvína áhrifin til lengri tíma. Það er líka eitt að vinna samkvæmt aðferð innan verkefnis þar sem hópur kennara er að vinna saman undir handleiðslu og með stuðningi og annað þegar stakir kennarar eða skólar vinna sjálfstætt eftir einhverri aðferð.
+
+Það væri í raun og veru mjög skrítið að ein kennsluaðferð hefði mjög mikil áhrif umfram alla aðra stærðfræðikennslu.
+
+Hér verða tvær kennsluaðferðir eða kennslunálganir nefndar. Þær eru misjafnlega vítt skilgreindar.
+
+### Stærðfræðikennsla byggð á skilningi barna (e. cognitively guided instruction, CGI) {#sec-CGI}
+
+Stærðfræðikennsla byggð á skilningi barna (SKSB) er nálgun sem er vítt skilgreind. Aðferðin felst ekki í nákvæmlega skilgreindum athöfnum eða „kennsluhandriti“ heldur í því að kennarar séu þjálfaðir til að nýta sér innsæi barna og óformlega þekkingu þeirra sem grunn við að styðja við uppbyggingu formlegrar stærðfræðiþekkingar þeirra. Í þessu felst að kennarar læra um það hvernig börn skilja þrautir af mismunandi gerðum og hvernig lausnaleiðir þeirra þróast. Viðamiklar rannsóknir á 9. og 10. áratug 20. aldar sýndu fram á að börn sem fá tækifæri til að leysa þrautir með eigin aðferðum þróa með sér lausnaleiðir á svipaðan hátt. Þegar SKSB er útfærð þurfa kennarar fyrst og fremst að gefa nemendum tækifæri til þess að leysa þrautir og að vera í stöðugu samtali við nemendur (eina, í smærri hópum og með allan hópinn) um lausnaleiðir þeirra. Þetta er ekki gert út í bláinn og einhvern veginn, heldur með hliðsjón af því hvernig stærðfræðihugsun þeirra þróast út frá þeim stigum og viðmiðum sem rannsóknir hafa sýnt að hugsun barna fylgir. Þeir bregðast við hugmyndum nemenda á markvissan hátt til að beina þeim áfram í þessari þróun stærðfræðihugsunar.
+
+Hér hefur aðeins verið sagt frá útlínum SKSB og rannsóknir benda reyndar til þess að það taki kennara yfirleitt um þrjú ár að tileinka sér þessa nálgun svo vel sé. Stórar langtíma slembaðar samanburðarrannsóknir benda til þess að árangur af SKSB sé góður og umfram „venjulega kennslu“ en eðli málsins samkvæmt ekki þannig að hægt sé að tryggja undur og stórmerki. Hægt er að lesa aðeins meira um SKSB á íslensku í greininni [„Ég leysi stundum vandamálið með svona hringjum“: Hugsun barna um margföldun](https://skolathraedir.is/2021/04/21/eg-leysi-stundum-vandamalid-med-svona-hringjum-hugsun-barna-um-margfoldun/) en það er einnig hægt að kynna sér nýlegar erlendar rannsóknir á áhrifamætti aðferðarinnar [@schoen2026; @ramaila2025].
+
+Hvort sem kennarar hafa tök á að stunda SKSB sem heildstæða aðferð þá geta allir kennarar bætt sig með því að kynna sér hvernig skilningur barna á reikniaðgerðum þróast yfirleitt og með því að átta sig á því að börn koma ekki í skólann án þess að hafa fyrirfram ýmsan skilning og getu til að leysa verkefni og þrautir þar sem reynir á skilning á reikniaðgerðum. Allir góðir kennarar nýta sér þann skilning.
+
+### Bein/stýrð/skýr kennsla (e. Direct Instruction) {#sec-beinkennsla}
+
+Bein kennsla (eða stýrð eða skýr kennsla) getur vísað til lauslega skilins kennslufyrirkomulags þar sem kennarinn útskýrir fyrst efni, þar á eftir æfa nemendur sig á stöðluðum verkefnum og að lokum fást þeir við krefjandi verkefni. Það eru líka til nákvæmari skilgreiningar sem segja fyrir um tiltekna röð efnisatriða, hvernig þau skuli brotin niður, for- og eftir-mat á árangri nemenda, kennarahandrit og fleira. Lykilatriði beinnar kennslu (í þessum skilgreinda skilningi) er að aldrei megi halda áfram með næsta skref í efninu áður en nemendur hafa náð algerum tökum á fyrra skrefi, og að samsett færni sé brotin niður í þætti sem séu þjálfaðir hver fyrir sig. Stundum er eins og kennarar sem telja sig vera að beita beinni kennslu leggi ekki nógu mikla áherslu á að fylgjast vel með því að allir nemendur hafi náð fullkomnum tökum á efnisatriði áður en haldið er áfram og það er líka eins og þeir nái ekki alltaf að fara yfir í að láta nemendur fást við krefjandi verkefni og þrautir eftir að þeir hafa náð tökum á öllum nauðsynlegum þáttum færninnar sem þarf til.
+
+Í umfjöllun um beina kennslu er áhersla lögð á að útskýringar þurfi að vera mjög góðar. Þetta er talið svo mikilvægt að í ritum um beina kennslu er oft lagt til að kennari fari nákvæmlega eftir handriti um skýringar og sé ekki að reyna að búa til sínar eigin. Einnig er í skrifum um beina kennslu talið algert aðalatriði að reyna að halda öllum óþarfa upplýsingum frá í öllum skýringunum og verkefnum. Ekkert aukaálag á að vera sem truflar nemendur í að hugsa eingöngu um það atriði sem þeir eiga að læra. Þessi hugmynd hefur verið þróuð í svonefndri kenningu um vitsmunalegt álag (e. cognitive load theory).
+
+## Sýn stærðfræðimenntunar {#sec-syn_math_ed}
+
+Það er hægt að kenna stærðfræði vel á marga mismunandi vegu og merkimiðar á kennsluaðferðir ná ekki utan um það hvað góð kennsla er. Það sem stærðfræðimenntun sem rannsóknarsvið er sammála um er að öllu máli skipti að stærðfræðilegt inntak kennslunnar sé í röklegu samhengi þar sem áherslan sé á hugtakaskilning umfram reiknitækni og að nemendur þurfi að fást við krefjandi efni og verkefni. Þetta hljómar kannski sjálfsagt en er þó ekki endilega algengt. Víða er stærðfræðin kynnt sem safn af ótengdum reikniaðferðum og nemendur fást nánast eingöngu við að beita reiknitækni á stöðluð dæmi. Í slíkri kennslu er inntakið ekki í röklegu samhengi, áherslan er ekki á hugtakaskilning og nemendur fást ekki við krefjandi efni eða verkefni. Þá skiptir ekki miklu máli hver kennsluaðferðin er.

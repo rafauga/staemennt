@@ -15,32 +15,32 @@ book:
 
   chapters:
     - index.qmd
-    - 002-kafli-skilningur.Rmd
-    - 003-kafli-skyn.Rmd
-    - 004-kafli-kennslutogstr.Rmd
-    - 005-kafli-thraut.Rmd
-    - 006-kafli-brot.Rmd
-    - 007-kafli-namsmat.Rmd
-    - 008-kafli-skopun.Rmd
-    - 009-kafli-gagnryni.Rmd
-    - 010-kafli-undrun.Rmd
-    - 011-kafli-naudsynleg.Rmd
-    - 012-kafli-stae-menntun-kynning.Rmd
-    - 013-kafli-starfskenning.Rmd
-    - 014-kafli-sannanir.Rmd
-    - 015-kafli-lessonplans.Rmd
-    - 016-kafli-breytileiki.Rmd
-    - 017-kafli-RME.Rmd
-    - 018-kafli-samtalsstilar.Rmd
-    - 019-kafli-samskiptanaem.Rmd
-    - 020-RCTs.Rmd
-    - 901-verkefni-lockhart.Rmd
-    - 902-verkefni-selection-bias.Rmd
-    - 903-verkefni-Wiliam-PISA.Rmd
-    - 904-verkefni-darkside.Rmd
-    - 905-verkefni-taskdesign.Rmd
-    - 906-verkefni-matsverkefni1.Rmd
-    - 907-verkefni-samhnik1.Rmd
+    - 002-kafli-skilningur.qmd
+    - 003-kafli-skyn.qmd
+    - 004-kafli-kennslutogstr.qmd
+    - 005-kafli-thraut.qmd
+    - 006-kafli-brot.qmd
+    - 007-kafli-namsmat.qmd
+    - 008-kafli-skopun.qmd
+    - 009-kafli-gagnryni.qmd
+    - 010-kafli-undrun.qmd
+    - 011-kafli-naudsynleg.qmd
+    - 012-kafli-stae-menntun-kynning.qmd
+    - 013-kafli-starfskenning.qmd
+    - 014-kafli-sannanir.qmd
+    - 015-kafli-lessonplans.qmd
+    - 016-kafli-breytileiki.qmd
+    - 017-kafli-RME.qmd
+    - 018-kafli-samtalsstilar.qmd
+    - 019-kafli-samskiptanaem.qmd
+    - 020-kafli-RCTs.qmd
+    - 901-verkefni-lockhart.qmd
+    - 902-verkefni-selection-bias.qmd
+    - 903-verkefni-Wiliam-PISA.qmd
+    - 904-verkefni-darkside.qmd
+    - 905-verkefni-taskdesign.qmd
+    - 906-verkefni-matsverkefni1.qmd
+    - 907-verkefni-samhnik1.qmd
     - 999-references.qmd
 
 bibliography: book.bib

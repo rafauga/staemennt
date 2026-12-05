@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="is-IS" xml:lang="is-IS"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>20&nbsp; Gagnreyndar kennsluaðferðir í stærðfræði – Nótur um stærðfræðimenntun</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./901-verkefni-lockhart.html" rel="next">
+<link href="./019-kafli-samskiptanaem.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-01a495efc5497ac6e3f5457e7ed18e65.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Engar niðurstöður",
+    "search-matching-documents-text": "Skjöl sem passa",
+    "search-copy-link-title": "Afrita krækju í leitarglugga",
+    "search-hide-matches-text": "Fela aðrar samsvarandi niðurstöður",
+    "search-more-match-text": "önnur samsvörun í þessu skjali",
+    "search-more-matches-text": "aðrar samsvaranir í þessu skjali",
+    "search-clear-button-title": "Eyða",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Hætta við",
+    "search-submit-button-title": "Senda inn",
+    "search-label": "Leita"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Verkfærastika">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Víxla hliðarslá" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Brauðmolaslóð"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./020-kafli-RCTs.html"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Gagnreyndar kennsluaðferðir í stærðfræði</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Leita" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Vefur">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Nótur um stærðfræðimenntun</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/rafauga/staemennt" title="Frumkóði" class="quarto-navigation-tool px-1" aria-label="Frumkóði"><i class="bi bi-github"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Leita"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Nótur um stærðfræðimenntun</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./002-kafli-skilningur.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Skilningur</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./003-kafli-skyn.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Talnaskyn, táknskyn, aðgerðaskyn</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./004-kafli-kennslutogstr.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Kennslunálganir og stærðfræðistríð</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./005-kafli-thraut.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Þrautalausnir og verkefni</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./006-kafli-brot.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Nokkrar túlkanir á brotum og sambreytni</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./007-kafli-namsmat.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Um námsmat i stærðfræði</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./008-kafli-skopun.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Sköpun og skapandi hugsun í stærðfræðimenntun</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./009-kafli-gagnryni.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Gagnrýnin hugsun í stærðfræðimenntun</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./010-kafli-undrun.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Undrun</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./011-kafli-naudsynleg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Um nauðynleg sannindi og tilfallandi sannindi</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./012-kafli-stae-menntun-kynning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Forsendur stærðfræðimenntunar</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./013-kafli-starfskenning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Starfskenning stærðfræðikennarans</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./014-kafli-sannanir.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Sannanir</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./015-kafli-lessonplans.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Undirbúningur kennslu og kennsluáætlanir</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./016-kafli-breytileiki.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Breytileiki</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./017-kafli-RME.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Enduruppgötvun með stuðningi (RME)</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./018-kafli-samtalsstilar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Samræðuhættir</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./019-kafli-samskiptanaem.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Samskiptanæm stærðfræðikennsla</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./020-kafli-RCTs.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Gagnreyndar kennsluaðferðir í stærðfræði</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./901-verkefni-lockhart.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Sorgarsöngur stærðfræðings</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./902-verkefni-selection-bias.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Valbjögun: val eftir útkomunni</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./903-verkefni-Wiliam-PISA.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Samanburður milli landa í stærðfræði</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./904-verkefni-darkside.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Skuggahliðar stærðfræðinnar</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./905-verkefni-taskdesign.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Greining, aðlögun og gerð stærðfræðiverkefna</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./906-verkefni-matsverkefni1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Verkefni til að bera saman</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./907-verkefni-samhnik1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Verkefni um sambreytingar</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./999-references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Heimildir</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Efnisyfirlit</h2>
+   
+  <ul>
+  <li><a href="#sec-kennsluadferdir" id="toc-sec-kennsluadferdir" class="nav-link active" data-scroll-target="#sec-kennsluadferdir"><span class="header-section-number">20.1</span> Kennsluaðferðir</a></li>
+  <li><a href="#sec-fyrirvarar" id="toc-sec-fyrirvarar" class="nav-link" data-scroll-target="#sec-fyrirvarar"><span class="header-section-number">20.2</span> Nokkrir fyrirvarar</a></li>
+  <li><a href="#sec-nefndar-adferdir" id="toc-sec-nefndar-adferdir" class="nav-link" data-scroll-target="#sec-nefndar-adferdir"><span class="header-section-number">20.3</span> Nokkrar nefndar aðferðir</a>
+  <ul class="collapse">
+  <li><a href="#sec-CGI" id="toc-sec-CGI" class="nav-link" data-scroll-target="#sec-CGI"><span class="header-section-number">20.3.1</span> Stærðfræðikennsla byggð á skilningi barna (e. cognitively guided instruction, CGI)</a></li>
+  <li><a href="#sec-beinkennsla" id="toc-sec-beinkennsla" class="nav-link" data-scroll-target="#sec-beinkennsla"><span class="header-section-number">20.3.2</span> Bein/stýrð/skýr kennsla (e. Direct Instruction)</a></li>
+  </ul></li>
+  <li><a href="#sec-syn_math_ed" id="toc-sec-syn_math_ed" class="nav-link" data-scroll-target="#sec-syn_math_ed"><span class="header-section-number">20.4</span> Sýn stærðfræðimenntunar</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/rafauga/staemennt/edit/main/020-kafli-RCTs.qmd" class="toc-action"><i class="bi bi-github"></i>Breyta þessari síðu</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-gagnreyndar" class="quarto-section-identifier"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Gagnreyndar kennsluaðferðir í stærðfræði</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Eins og nefnt er í fleiri köflum þessa verks, þá er ein togstreita stærðfræðikennslu á milli þess að útskýra fyrir nemendum hvernig eitthvað er og þess að láta nemendur sjálfa átta sig á því hvernig eitthvað er. Utan fræðasviðs stærðfræðimenntunar er ekki óalgengt að fólk freistist til að halda að það sé mögulegt að rannsaka stærðfræðikennsluaðferðir eins og lyf: það sé hægt að bera saman aðferð <em>A</em> og aðferð <em>B</em> og fá út hvor þeirra virki betur. Stundum eru gerðar stórar rannsóknir með tilraunasniði þar sem reynt er að slembivelja þátttakendur í sinn hvorn hópinn (A eða B), mæla þekkingu eða hæfni í upphafi og svo aftur í lok tilraunar og reiknað út hvort árangur (framfarir) hópanna sé ólíkur og tölfræðilega marktækur. Slíkar tilraunir hafa verið nefndar slembaðar samanburðarrannsóknir á íslensku sem er þýðing á <em>randomized controlled trial</em>, oft stytt í <em>RCT</em>. Þær eru líka gerðar innan stærðfræðimenntunar en fræðafólk á því sviði hefur þó lært að útkomurnar þarf að túlka með miklum fyrirvörum og þær segja okkur ekki hvernig best sé að kenna stærðfræði.</p>
+<section id="sec-kennsluadferdir" class="level2" data-number="20.1">
+<h2 data-number="20.1" class="anchored" data-anchor-id="sec-kennsluadferdir"><span class="header-section-number">20.1</span> Kennsluaðferðir</h2>
+<p>Hvað <strong>er</strong> „kennsluaðferð“? Er hún afmörkuð við eina kennslustund eða hluta úr kennslustund eða á hún við um lengri tímabil? Um þetta hafa höfundar ólíkar skilgreiningar og hugtakið er notað um kennslu og alla þætti hennar til bæði lengri og skemmri tíma. Getur inngrip (kennsluaðferð) falist í einhverju einu sem bætt er inn í aðra kennslu sem er „venjuleg“ að öðru leyti? Hér verður að skilja hugtakið kennsluaðferð út frá hverju samhengi fyrir sig. Þegar rætt er um kennslu til lengri tíma eða almenn prinsipp frekar en tiltekna hluti til að gera í kennslustund er stundum talað um <strong>nálganir</strong> frekar en aðferðir. Einnig er hægt að tala um að byggja upp eða skipuleggja kennsluferli (og þá er opið fyrir að nota saman ólíkar aðferðir.)</p>
+</section>
+<section id="sec-fyrirvarar" class="level2" data-number="20.2">
+<h2 data-number="20.2" class="anchored" data-anchor-id="sec-fyrirvarar"><span class="header-section-number">20.2</span> Nokkrir fyrirvarar</h2>
+<p>Hvað gæti verið því til fyrirstöðu að fá gagnlegar niðurstöður úr slembuðum samanburðarrannsóknum á kennsluaðferðum í stærðfræði? Mikilvægasta mótbáran er að stærðfræðikennsla er ekki jafn vel afmörkuð athöfn og að taka inn tiltekið lyf samkvæmt einhverri áætlun eða önnur meðferðarúrræði. Það fyrsta sem veldur erfiðleikum er einfaldlega að skilgreina hvað felst í einhverri tiltekinni kennsluaðferð.</p>
+<ul>
+<li>Hvaða <em>inntak</em> á að kenna? Hvaða reglur, hvaða aðferðir, hvaða hugtök, hvers konar verkefni, hvað teljast góðar eða réttar lausnir…</li>
+<li>Hvernig á kennari að bregðast við mismunandi hegðun, spurningum, mistökum, tillögum, hugmyndum frá nemendum? Er búið að ákveða það?</li>
+<li>Hvernig er kennslustofan skipulögð? Hvar eru sæti, borð, töflur, hvar eru nemendur, hvar er kennari, hvaða gögn eru notuð, hvaða tækni (tölvur, reiknivélar,…)? Á að skipta nemendum eftir getu á einhvern hátt?</li>
+<li>Hvað með heimanám? Er sagt hvernig því er hagað? Hvað með samskipti við foreldra?</li>
+<li>Hvers konar tengsl á kennari að hafa við nemendur? Á hann að þekkja hópinn vel fyrirfram eða ekkert? Á hann að sýna þeim virðingu (hvernig?), á hann að beita húmor, á hann að vera strangur?</li>
+<li>Hvert er markmið aðferðarinnar út frá gildum stærðfræðinnar? Er markmiðið að auka hugtakaskilning, að auka færni í tilteknum reikniaðferðum, að auka hæfni í stærðfræðilegri rökhugsun, að auka hæfni í stærðfræðilegri tjáningu, ritaðri eða munnlegri, að auka getu til að búa til stærðfræðileg líkön, að auka yfirfærslugetu (að geta notað stærðfræði á nýjum sviðum), að auka skilning á uppbyggingu stærðfræðinnar, að auka áhuga á stærðfræði, að auka ánægju í stærðfræðitímum?</li>
+<li>Hvers konar meðferð fær samanburðarhópurinn? Hvaða kennsluaðferð er beitt til þess að ná nákvæmlega sömu markmiðum en er samt ekki sama aðferðin?</li>
+<li>Ein kennsluaðferð felur yfirleitt í sér marga þætti. Hvernig ætlum við að álykta út frá niðurstöðum hvaða þættir það eru sem skipta máli og bæta árangur?</li>
+</ul>
+<p>Þegar aðferðin hefur verið skilgreind standa eftir önnur vandamál, eins og að tryggja að „allt annað“ sé sambærilegt. Eru kennararnir jafn góðir (hafa þeir sambærilega þekkingu og reynslu, eru þeir jafn áhugasamir, starfa þeir í jafn vel stöddum skólum). Ef það er tryggt, hvernig er tryggt að kennararnir fari eftir þeim aðferðum sem fyrir þá er lagt? Ef rannsóknir eru til lengri tíma flækist málið svo enn meira. Nemendur koma og fara úr skólum og það sama á við um kennara. Stefnum er líka breytt, stjórnendur geta ákveðið að hætta að taka þátt eða skorið niður stuðning sem gert er ráð fyrir. Og ef allt væri þrátt fyrir allt nógu vel tryggt, og hópur <em>A</em> nær meiri framförum en hópur <em>B</em>, hvernig er þá hægt að útiloka að ástæðurnar geti falið í sér:</p>
+<ul>
+<li>Að kennarar í <em>A</em> hafi orðið betri vegna þess að þeir fengu einhverja aukamenntun eða þjálfun í ferlinu sem hefði líka gert þá betri sem kennara í samanburðarhópinum.</li>
+<li>Að kennsluefnið hafi verið betra á einhvern hátt sem er ekki endilega tengdur aðferðinni sem slíkri.</li>
+<li>Að kennararnir hafi kennt betur vegna áhuga og eldmóði á því að gera eitthvað nýtt en það sé ekki endilega tengd þessari tilteknu aðferð.</li>
+</ul>
+<p>Ef við samþykkjum að öll ofangreind atriði séu vel afgreidd og sannfærandi stendur enn margt eftir: til dæmis gæti aðferðin bent til þess að tiltekin aðferð virki betur en önnur til að auka getu 11 ára nemenda til að margfalda saman náttúrlegar tölur. (Lítum burt frá öllum efasemdum um ólíka nemendahópa og ólík markmið með stærðfræði og hvort um er að ræða árangur sem dugar til lengri tíma). Hvað gæti þessi niðurstaða sagt okkur um það hvernig vænlegt væri að kenna nemendum að leysa jöfnur? Það er ákaflega margt sem skiptir máli um nákvæmlega hvaða efni verið er að kenna í stærðfræði.</p>
+<p>Og það er mjög ólíklegt að lýsing kennsluaðferðar geti orðið nógu nákvæm til að segja kennara hvað hann á svo að gera í kennslunni:</p>
+<ul>
+<li>Hvernig á kennari að taka eftir því hvort og hvaða nemendur þurfa annað sýnidæmi eða áþreifanlegt dæmi um hugtak?</li>
+<li>Hvernig veit hann hvort það borgar sig að útskýra eitthvað eða leggja fram nýja spurningu sem myndi hjálpa nemendum áfram?</li>
+<li>Hvenær er gott að nemendur fái aðeins að sitja með óvissu eða heilabrot?</li>
+<li>Hvenær er sniðugt að ræða óvæntar hugmyndir eða aðferðir nemenda?</li>
+</ul>
+<p>Allir þessir punktar hér að ofan ættu að gera okkur meðvituð um að kennsla er ekki eitthvað sem kennari framkvæmir einn heldur er um að ræða tengsl og nemendur hafa áhrif á ferlið. Það eru nemendur sem læra, kennarinn getur ekki gert það fyrir þá. Kennarinn býður nemendum að læra en nemendur eru manneskjur sem hafa frjálsan vilja og þeir geta hafnað náminu á ótal vegu.</p>
+</section>
+<section id="sec-nefndar-adferdir" class="level2" data-number="20.3">
+<h2 data-number="20.3" class="anchored" data-anchor-id="sec-nefndar-adferdir"><span class="header-section-number">20.3</span> Nokkrar nefndar aðferðir</h2>
+<p>Til eru margar aðferðir eða nálganir í kennslu, sumar nánar skilgreindar en aðrar, sumar meira rannsakaðar en aðrar, fyrir misjafnlega afmörkuð efni, aldurshópa og fyrir ólík markmið. Sameiginlegt með þeim er að eftir því sem þær ná til fleiri þátta í kennslunni, eru meira rannsakaðar og árangur er mældur til lengri tíma, þeim mun minni mælist árangursbætingin. Það þýðir ekki að þær séu ekki góðar heldur er kannski frekar merki um nokkra hluti sem gott er að hafa í huga:</p>
+<ul>
+<li>Ótal margt annað hefur áhrif á stærðfræðinám heldur en kennsla í stærðfræðitímum. Stærðfræðitímar eru lítið brot af tilverunni. Nemendur hafa um margt annað að hugsa og fást og hafa misjafnar aðstæður.</li>
+<li>Hægt er að framkvæma skilgreinda kennsluaðferð misjafnlega vel.</li>
+<li>Stærðfræðikennsla á sér árþúsunda langa sögu og meira en hálfa öld af rannsóknum í stærðfræðimenntun. Kennsluaðferðir eiga yfirleitt eitthvað sameiginlegt og eitthvað sameiginlegt með góðri stærðfræðikennslu burt séð frá tilteknum skilgreindum aðferðum.</li>
+<li>Stundum hefur ný aðferð góð áhrif fyrst um sinn vegna þess að það fæst aukin kraftur við að prófa nýjungar en svo dvína áhrifin til lengri tíma. Það er líka eitt að vinna samkvæmt aðferð innan verkefnis þar sem hópur kennara er að vinna saman undir handleiðslu og með stuðningi og annað þegar stakir kennarar eða skólar vinna sjálfstætt eftir einhverri aðferð.</li>
+</ul>
+<p>Það væri í raun og veru mjög skrítið að ein kennsluaðferð hefði mjög mikil áhrif umfram alla aðra stærðfræðikennslu.</p>
+<p>Hér verða tvær kennsluaðferðir eða kennslunálganir nefndar. Þær eru misjafnlega vítt skilgreindar.</p>
+<section id="sec-CGI" class="level3" data-number="20.3.1">
+<h3 data-number="20.3.1" class="anchored" data-anchor-id="sec-CGI"><span class="header-section-number">20.3.1</span> Stærðfræðikennsla byggð á skilningi barna (e. cognitively guided instruction, CGI)</h3>
+<p>Stærðfræðikennsla byggð á skilningi barna (SKSB) er nálgun sem er vítt skilgreind. Aðferðin felst ekki í nákvæmlega skilgreindum athöfnum eða „kennsluhandriti“ heldur í því að kennarar séu þjálfaðir til að nýta sér innsæi barna og óformlega þekkingu þeirra sem grunn við að styðja við uppbyggingu formlegrar stærðfræðiþekkingar þeirra. Í þessu felst að kennarar læra um það hvernig börn skilja þrautir af mismunandi gerðum og hvernig lausnaleiðir þeirra þróast. Viðamiklar rannsóknir á 9. og 10. áratug 20. aldar sýndu fram á að börn sem fá tækifæri til að leysa þrautir með eigin aðferðum þróa með sér lausnaleiðir á svipaðan hátt. Þegar SKSB er útfærð þurfa kennarar fyrst og fremst að gefa nemendum tækifæri til þess að leysa þrautir og að vera í stöðugu samtali við nemendur (eina, í smærri hópum og með allan hópinn) um lausnaleiðir þeirra. Þetta er ekki gert út í bláinn og einhvern veginn, heldur með hliðsjón af því hvernig stærðfræðihugsun þeirra þróast út frá þeim stigum og viðmiðum sem rannsóknir hafa sýnt að hugsun barna fylgir. Þeir bregðast við hugmyndum nemenda á markvissan hátt til að beina þeim áfram í þessari þróun stærðfræðihugsunar.</p>
+<p>Hér hefur aðeins verið sagt frá útlínum SKSB og rannsóknir benda reyndar til þess að það taki kennara yfirleitt um þrjú ár að tileinka sér þessa nálgun svo vel sé. Stórar langtíma slembaðar samanburðarrannsóknir benda til þess að árangur af SKSB sé góður og umfram „venjulega kennslu“ en eðli málsins samkvæmt ekki þannig að hægt sé að tryggja undur og stórmerki. Hægt er að lesa aðeins meira um SKSB á íslensku í greininni <a href="https://skolathraedir.is/2021/04/21/eg-leysi-stundum-vandamalid-med-svona-hringjum-hugsun-barna-um-margfoldun/">„Ég leysi stundum vandamálið með svona hringjum“: Hugsun barna um margföldun</a> en það er einnig hægt að kynna sér nýlegar erlendar rannsóknir á áhrifamætti aðferðarinnar.<span class="citation" data-cites="schoen2026 ramaila2025"><a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></span></p>
+<p>Hvort sem kennarar hafa tök á að stunda SKSB sem heildstæða aðferð þá geta allir kennarar bætt sig með því að kynna sér hvernig skilningur barna á reikniaðgerðum þróast yfirleitt og með því að átta sig á því að börn koma ekki í skólann án þess að hafa fyrirfram ýmsan skilning og getu til að leysa verkefni og þrautir þar sem reynir á skilning á reikniaðgerðum. Allir góðir kennarar nýta sér þann skilning.</p>
+</section>
+<section id="sec-beinkennsla" class="level3" data-number="20.3.2">
+<h3 data-number="20.3.2" class="anchored" data-anchor-id="sec-beinkennsla"><span class="header-section-number">20.3.2</span> Bein/stýrð/skýr kennsla (e. Direct Instruction)</h3>
+<p>Bein kennsla (eða stýrð eða skýr kennsla) getur vísað til lauslega skilins kennslufyrirkomulags þar sem kennarinn útskýrir fyrst efni, þar á eftir æfa nemendur sig á stöðluðum verkefnum og að lokum fást þeir við krefjandi verkefni. Það eru líka til nákvæmari skilgreiningar sem segja fyrir um tiltekna röð efnisatriða, hvernig þau skuli brotin niður, for- og eftir-mat á árangri nemenda, kennarahandrit og fleira. Lykilatriði beinnar kennslu (í þessum skilgreinda skilningi) er að aldrei megi halda áfram með næsta skref í efninu áður en nemendur hafa náð algerum tökum á fyrra skrefi, og að samsett færni sé brotin niður í þætti sem séu þjálfaðir hver fyrir sig. Stundum er eins og kennarar sem telja sig vera að beita beinni kennslu leggi ekki nógu mikla áherslu á að fylgjast vel með því að allir nemendur hafi náð fullkomnum tökum á efnisatriði áður en haldið er áfram og það er líka eins og þeir nái ekki alltaf að fara yfir í að láta nemendur fást við krefjandi verkefni og þrautir eftir að þeir hafa náð tökum á öllum nauðsynlegum þáttum færninnar sem þarf til.</p>
+<p>Í umfjöllun um beina kennslu er áhersla lögð á að útskýringar þurfi að vera mjög góðar. Þetta er talið svo mikilvægt að í ritum um beina kennslu er oft lagt til að kennari fari nákvæmlega eftir handriti um skýringar og sé ekki að reyna að búa til sínar eigin. Einnig er í skrifum um beina kennslu talið algert aðalatriði að reyna að halda öllum óþarfa upplýsingum frá í öllum skýringunum og verkefnum. Ekkert aukaálag á að vera sem truflar nemendur í að hugsa eingöngu um það atriði sem þeir eiga að læra. Þessi hugmynd hefur verið þróuð í svonefndri kenningu um vitsmunalegt álag (e. cognitive load theory).</p>
+</section>
+</section>
+<section id="sec-syn_math_ed" class="level2" data-number="20.4">
+<h2 data-number="20.4" class="anchored" data-anchor-id="sec-syn_math_ed"><span class="header-section-number">20.4</span> Sýn stærðfræðimenntunar</h2>
+<p>Það er hægt að kenna stærðfræði vel á marga mismunandi vegu og merkimiðar á kennsluaðferðir ná ekki utan um það hvað góð kennsla er. Það sem stærðfræðimenntun sem rannsóknarsvið er sammála um er að öllu máli skipti að stærðfræðilegt inntak kennslunnar sé í röklegu samhengi þar sem áherslan sé á hugtakaskilning umfram reiknitækni og að nemendur þurfi að fást við krefjandi efni og verkefni. Þetta hljómar kannski sjálfsagt en er þó ekki endilega algengt. Víða er stærðfræðin kynnt sem safn af ótengdum reikniaðferðum og nemendur fást nánast eingöngu við að beita reiknitækni á stöðluð dæmi. Í slíkri kennslu er inntakið ekki í röklegu samhengi, áherslan er ekki á hugtakaskilning og nemendur fást ekki við krefjandi efni eða verkefni. Þá skiptir ekki miklu máli hver kennsluaðferðin er.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-ramaila2025" class="csl-entry" role="listitem">
+Ramaila, Sam. <span>„Cognitively Guided Instruction in Education: A Review of Research Trends and Classroom Applications“</span>, <em>Cogent Education</em> 12:1/2025, bls. 2550619. <a href="https://doi.org/10.1080/2331186X.2025.2550619">https://doi.org/10.1080/2331186X.2025.2550619</a>.
+</div>
+<div id="ref-schoen2026" class="csl-entry" role="listitem">
+Schoen, Robert C., Christopher Rhoads, Alexandra Lane Perez, Amanda M. Tazaz, og Walter G. Secada. <span>„Impact of <span>Cognitively Guided Instruction</span> on <span>Elementary School Mathematics Achievement</span>: <span>Five Years After</span> the <span>Initial Opportunity</span>“</span>, <em>Journal of Research on Educational Effectiveness</em> 19:1/2026, bls. 23–48. <a href="https://doi.org/10.1080/19345747.2024.2419396">https://doi.org/10.1080/19345747.2024.2419396</a>.
+</div>
+</div>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><a href="#ref-schoen2026" role="doc-biblioref">Robert C. Schoen o.fl., <span>„Impact of <span>Cognitively Guided Instruction</span> on <span>Elementary School Mathematics Achievement</span>: <span>Five Years After</span> the <span>Initial Opportunity</span>“</span>, <em>Journal of Research on Educational Effectiveness</em> 19:1/2026, bls. 23–48, <span>https://doi.org/10.1080/19345747.2024.2419396</span></a>; <a href="#ref-ramaila2025" role="doc-biblioref">Sam Ramaila, <span>„Cognitively Guided Instruction in Education: A Review of Research Trends and Classroom Applications“</span>, <em>Cogent Education</em> 12:1/2025, bls. 2550619, <span>https://doi.org/10.1080/2331186X.2025.2550619</span></a>.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Afritað!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Afritað!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Skrunanlegur kóði","output":"Skrunanlegt frálag"};
+  </script>
+<nav class="page-navigation" aria-label="Síða">
+  <div class="nav-page nav-page-previous">
+      <a href="./019-kafli-samskiptanaem.html" class="pagination-link" aria-label="Samskiptanæm stærðfræðikennsla">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Samskiptanæm stærðfræðikennsla</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./901-verkefni-lockhart.html" class="pagination-link" aria-label="Sorgarsöngur stærðfræðings">
+        <span class="nav-page-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Sorgarsöngur stærðfræðings</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/rafauga/staemennt/edit/main/020-kafli-RCTs.qmd" class="toc-action"><i class="bi bi-github"></i>Breyta þessari síðu</a></li></ul></div></div></div></footer></body></html>
